@@ -1,0 +1,12 @@
+{
+  "cripto_top_volume": 50,
+  "cripto_extras": [],
+  "b3": ["^BVSP", "PETR4", "VALE3", "ITUB4", "BBAS3", "BBDC4", "WEGE3", "ABEV3", "B3SA3", "MGLU3"],
+  "eua": ["^GSPC", "^IXIC", "^DJI", "SPY", "QQQ", "AAPL", "MSFT", "NVDA", "AMZN", "GOOGL", "META", "TSLA"],
+  "diario_sobrecompra_acima_de": 80,
+  "diario_sobrevenda_abaixo_de": 20,
+  "4h_1h_15m_sobrecompra_acima_de": 70,
+  "4h_1h_15m_sobrevenda_abaixo_de": 30,
+  "resumo_diario_hora": 9,
+  "cripto_reserva_yahoo": ["BTC-USD", "ETH-USD", "BNB-USD", "SOL-USD", "XRP-USD", "DOGE-USD", "ADA-USD", "TRX-USD", "AVAX-USD", "LINK-USD", "DOT-USD", "LTC-USD", "BCH-USD", "XLM-USD", "SHIB-USD", "UNI7083-USD", "NEAR-USD", "APT21794-USD", "SUI20947-USD", "PEPE24478-USD"]
+}
