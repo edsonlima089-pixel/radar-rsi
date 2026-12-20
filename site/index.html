@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Radar RSI</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#10191e);--ink:light-dark(#121212,#e8eef1);--mute:light-dark(#5b6670,#93a3ad);--rule:light-dark(#d5dde2,#2a3a43);--panel:light-dark(#e3ecf0,#1a2a32);--red:#e3120b;--redS:light-dark(#fde3e1,#4a1714);--blue:light-dark(#2e6f8e,#5fb0d6);--blueS:light-dark(#dcebf3,#143746);--sel:light-dark(#f4f7f9,#16242b);--up:light-dark(#178a4c,#4cc38a)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Source Serif 4",Georgia,serif;font-weight:600;line-height:1.08;margin:0}
+.wrap{max-width:1240px;margin:0 auto;padding:0 16px}
+button,input{font:inherit;color:inherit}
+button{min-height:44px;padding:0 14px;border:1px solid var(--rule);background:var(--bg);border-radius:8px;cursor:pointer;font-weight:600}
+button:hover{background:var(--sel)}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+input{min-height:44px;font-size:16px;padding:0 12px;border:1px solid var(--rule);border-radius:8px;background:var(--bg)}
+.scroll{overflow-x:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{border-bottom:1px solid var(--rule)}
+.tab{display:inline-block;background:var(--red);color:#fff;font-weight:700;padding:6px 14px;font-size:14px}
+.hero{padding:18px 0 20px}
+.hero h1{font-size:clamp(28px,4.4vw,48px);max-width:900px}
+.sub{color:var(--mute);margin:8px 0 0;font-size:15px}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));border-top:1px solid var(--rule)}
+.fig{padding:14px 16px 16px 0;background:none;border:0;border-radius:0;text-align:left;min-height:auto;font-weight:400}
+.fig b{display:block;font:600 38px/1 "Source Serif 4",Georgia,serif}
+.fig span{font-size:14px;color:var(--mute)}
+.fig.r b{color:var(--red)}.fig.b b{color:var(--blue)}
+</style>
+<header class="top">
+ <div class="wrap">
+  <span class="tab">Radar RSI</span>
+  <div class="hero">
+   <h1 id="headline">Carregando os ativos…</h1>
+   <p class="sub" id="status">Buscando os dados da última verificação.</p>
+  </div>
+  <div class="figs">
+   <button type="button" class="fig r" data-go="maxc"><b id="nMaxC">–</b><span>alerta máximo de sobrecompra</span></button>
+   <button type="button" class="fig b" data-go="maxv"><b id="nMaxV">–</b><span>alerta máximo de sobrevenda</span></button>
+   <button type="button" class="fig r" data-go="c"><b id="nC">–</b><span id="lC">sobrecompra no diário</span></button>
+   <button type="button" class="fig b" data-go="v"><b id="nV">–</b><span id="lV">sobrevenda no diário</span></button>
+  </div>
+ </div>
+</header>
+
+<style>
+.alerts{background:var(--panel);padding:18px 0}
+.alerts h2{font-size:22px;margin-bottom:10px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;max-height:340px;overflow:auto}
+.chip{border:0;min-height:44px;border-radius:8px;padding:6px 12px;text-align:left;font-weight:500;line-height:1.25;font-size:14px}
+.chip b{font-size:15px}
+.chip.c{background:var(--redS)}.chip.v{background:var(--blueS)}
+.chip.maxc{background:var(--red);color:#fff}.chip.maxv{background:var(--blue);color:#fff}
+.empty{color:var(--mute);margin:0}
+details{margin-top:14px}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+.log{list-style:none;padding:0;margin:6px 0 0;max-height:300px;overflow:auto;font-size:14px}
+.log li{padding:6px 0;border-bottom:1px solid var(--rule)}
+.log time{color:var(--mute);margin-right:8px}
+</style>
+<section class="alerts">
+ <div class="wrap">
+  <h2>Em alerta agora</h2>
+  <div class="chips" id="chips"></div>
+  <details><summary>Histórico de alertas enviados (<span id="nLog">0</span>)</summary><ol class="log" id="log"></ol></details>
+ </div>
+</section>
+
+<style>
+.ctl{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;padding:18px 0 10px}
+.seg{display:flex;flex-wrap:wrap;gap:6px}
+.seg button{font-weight:500}.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+#q{width:220px}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+th{font-size:13px;color:var(--mute);font-weight:600;text-align:right;padding:8px 10px;border-bottom:2px solid var(--ink);white-space:nowrap;cursor:pointer;user-select:none;position:sticky;top:0;background:var(--bg)}
+th:first-child,td:first-child{text-align:left}
+th[aria-sort]::after{content:" ▾"}th[aria-sort=ascending]::after{content:" ▴"}
+td{padding:8px 10px;border-bottom:1px solid var(--rule);text-align:right;white-space:nowrap}
+tbody tr{cursor:pointer}tbody tr:hover{background:var(--sel)}
+.sym b{font-weight:700}
+.mk{display:inline-block;font-size:12px;color:var(--mute);border:1px solid var(--rule);border-radius:4px;padding:0 5px;margin-left:6px}
+.up{color:var(--up)}.dn{color:var(--red)}
+.r{display:inline-block;min-width:44px;padding:2px 6px;border-radius:6px;text-align:center;font-weight:600}
+.r.h2{background:var(--red);color:#fff}.r.h1{background:var(--redS)}.r.l2{background:var(--blue);color:#fff}.r.l1{background:var(--blueS)}.r.na{color:var(--mute);font-weight:400}
+td.sig{text-align:left;font-size:13px}
+.sig .maxc,.sig .maxv{font-weight:700}.sig .maxc,.sig .c{color:var(--red)}.sig .maxv,.sig .v{color:var(--blue)}
+.more{display:flex;justify-content:center;padding:16px 0}
+.note{font-size:13px;color:var(--mute);margin:10px 0 0}
+#tbl{max-height:75vh;overflow:auto}
+@media(max-width:700px){.hide-s{display:none}td,th{padding:7px 5px}#q{width:100%}.r{min-width:38px;padding:2px 4px}}
+</style>
+<main class="wrap">
+ <div class="ctl">
+  <div class="seg" id="seg">
+   <button type="button" data-f="all" aria-pressed="true">Todos</button>
+   <button type="button" data-f="alert" aria-pressed="false">Em alerta</button>
+   <button type="button" data-f="perto" aria-pressed="false">Perto da zona</button>
+   <button type="button" data-f="Cripto" aria-pressed="false">Cripto</button>
+   <button type="button" data-f="B3" aria-pressed="false">B3</button>
+   <button type="button" data-f="EUA" aria-pressed="false">EUA</button>
+  </div>
+  <input id="q" type="search" placeholder="Buscar ativo (ex.: BTC, PETR4)" aria-label="Buscar ativo">
+ </div>
+ <div class="scroll" id="tbl">
+  <table>
+   <thead><tr>
+    <th data-s="n">Ativo</th><th data-s="p">Preço</th><th data-s="v" class="hide-s">Var. dia</th>
+    <th data-s="0">RSI 1D</th><th data-s="1">4h</th><th data-s="2">1h</th><th data-s="3">15m</th><th data-s="e" class="hide-s" style="text-align:left">Sinal</th>
+   </tr></thead>
+   <tbody id="rows"></tbody>
+  </table>
+ </div>
+ <div class="more" id="moreW" hidden><button type="button" id="more">Mostrar mais</button></div>
+ <p class="note" id="count"></p>
+ <p class="note">Clique em um ativo para abrir o gráfico com o RSI. "Perto da zona" mostra quem está com RSI diário acima de 70 ou abaixo de 30. Os dados vêm do robô no GitHub, que verifica tudo a cada 15 minutos; esta página se atualiza sozinha. Não é recomendação de investimento.</p>
+</main>
+
+<style>
+.how{border-top:1px solid var(--rule);margin-top:32px;padding:24px 0 44px}
+.how h2{font-size:24px;margin-bottom:12px}
+.lvl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:8px}
+.lvl div{padding:10px 12px;border-radius:8px;font-size:14px}
+#avisos{font-size:13px;color:var(--mute)}
+</style>
+<section class="how">
+ <div class="wrap">
+  <h2>Os quatro níveis de alerta</h2>
+  <div class="lvl" id="lvl"></div>
+  <details id="avisosW" hidden><summary>Avisos da última verificação (<span id="nAv">0</span>)</summary><ul id="avisos"></ul></details>
+ </div>
+</section>
+
+<style>
+dialog{border:0;border-radius:12px;padding:0;background:var(--bg);color:var(--ink);width:min(1100px,96vw);max-height:94vh}
+dialog::backdrop{background:rgb(0 0 0/.55)}
+.dh{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;padding:12px 16px;border-bottom:1px solid var(--rule)}
+.dh h2{font-size:22px}
+.dsub{font-size:14px;color:var(--mute);padding:8px 16px 0}
+.dsub a{color:var(--blue)}
+#tv{height:min(70vh,620px);margin:8px 0 0}
+</style>
+<dialog id="chart">
+ <div class="dh"><h2 id="cTitle">Gráfico</h2>
+  <div class="seg" id="tfSeg">
+   <button type="button" data-tf="D" aria-pressed="true">1D</button><button type="button" data-tf="240" aria-pressed="false">4h</button><button type="button" data-tf="60" aria-pressed="false">1h</button><button type="button" data-tf="15" aria-pressed="false">15m</button>
+   <button type="button" id="cClose">Fechar</button>
+  </div>
+ </div>
+ <div class="dsub" id="cSub"></div>
+ <div id="tv"></div>
+</dialog>
+
+<script>
+{
+const $=function(s){return document.querySelector(s)};
+const esc=function(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})};
+const TFN=['1D','4h','1h','15m'];
+const ST={maxc:'Alerta máximo de sobrecompra',maxv:'Alerta máximo de sobrevenda',c:'Sobrecompra no diário',v:'Sobrevenda no diário','':''};
+const RANK={maxc:3,maxv:3,c:2,v:2,'':0};
+let D=null, filter='all', sortK='e', sortAsc=false, shown=200, curA=null, curTf='D', tvReady=null;
+const LS=function(k,v){try{if(v===undefined)return JSON.parse(localStorage.getItem('rr_'+k));localStorage.setItem('rr_'+k,JSON.stringify(v))}catch(e){return null}};
+const saved=LS('f'); if(saved){filter=saved.filter||'all';sortK=saved.sortK||'e';sortAsc=!!saved.sortAsc}
+
+const fmtP=function(p){if(p==null)return '–';if(p>=1000)return p.toLocaleString('pt-BR',{maximumFractionDigits:2});if(p>=1)return p.toLocaleString('pt-BR',{minimumFractionDigits:2,maximumFractionDigits:4});return p.toLocaleString('pt-BR',{maximumSignificantDigits:4})};
+const f1=function(x){return x==null?'–':x.toLocaleString('pt-BR',{minimumFractionDigits:1,maximumFractionDigits:1})};
+function rCell(x,i){
+ if(x==null)return '<span class="r na">–</span>';
+ const L=D.limites, hi=i===0?L.hiD:L.hiL, lo=i===0?L.loD:L.loL;
+ const c=x>hi?'h2':x>=70?'h1':x<lo?'l2':x<=30?'l1':'';
+ return '<span class="r '+c+'">'+f1(x)+'</span>';
+}
+function dist(a){return a.r[0]==null?-1:Math.abs(a.r[0]-50)}
+
+function render(){
+ if(!D)return;
+ const A=D.ativos, L=D.limites, cnt={maxc:0,maxv:0,c:0,v:0};
+ A.forEach(function(a){if(a.e)cnt[a.e]++});
+ $('#nMaxC').textContent=cnt.maxc;$('#nMaxV').textContent=cnt.maxv;$('#nC').textContent=cnt.c;$('#nV').textContent=cnt.v;
+ $('#lC').textContent='sobrecompra no diário (RSI > '+L.hiD+')';$('#lV').textContent='sobrevenda no diário (RSI < '+L.loD+')';
+ const tot=cnt.maxc+cnt.maxv+cnt.c+cnt.v, mx=cnt.maxc+cnt.maxv;
+ $('#headline').textContent=tot===0?'Nenhum dos '+A.length+' ativos está em alerta agora':(mx?mx+(mx>1?' ativos':' ativo')+' em alerta máximo e '+tot+' em alerta no total, entre '+A.length:tot+(tot>1?' ativos':' ativo')+' em alerta no diário, entre '+A.length+' monitorados');
+ const t=new Date(D.atualizado), mins=Math.round((Date.now()-t)/60000);
+ $('#status').textContent='Última verificação às '+t.toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit'})+' de '+t.toLocaleDateString('pt-BR')+' ('+(mins<1?'agora':'há '+mins+' min')+') · '+A.filter(function(a){return a.m==='Cripto'}).length+' criptos, '+A.filter(function(a){return a.m==='B3'}).length+' da B3, '+A.filter(function(a){return a.m==='EUA'}).length+' dos EUA'+(mins>45?' · atenção: a verificação está atrasada':'');
+ // chips
+ const al=A.filter(function(a){return a.e}).sort(function(a,b){return RANK[b.e]-RANK[a.e]||dist(b)-dist(a)});
+ $('#chips').innerHTML=al.length?al.map(function(a){return '<button type="button" class="chip '+a.e+'" data-n="'+esc(a.m+'|'+a.n)+'"><b>'+esc(a.n)+'</b> · '+ST[a.e]+'<br>RSI 1D '+f1(a.r[0])+' · 4h '+f1(a.r[1])+' · 1h '+f1(a.r[2])+' · 15m '+f1(a.r[3])+'</button>'}).join(''):'<p class="empty">Nenhum ativo nas zonas de alerta.</p>';
+ const H=D.historico||[];
+ $('#nLog').textContent=H.length;
+ $('#log').innerHTML=H.map(function(h){const d=new Date(h.t);return '<li><time>'+d.toLocaleString('pt-BR',{day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'})+'</time><b>'+esc(h.n)+'</b> ('+esc(h.m)+') · '+ST[h.e]+' · RSI 1D '+f1(h.r[0])+' | 4h '+f1(h.r[1])+' | 1h '+f1(h.r[2])+' | 15m '+f1(h.r[3])+'</li>'}).join('');
+ // tabela
+ const q=$('#q').value.trim().toUpperCase();
+ let rows=A.filter(function(a){
+  if(q&&a.n.toUpperCase().indexOf(q)<0)return false;
+  if(filter==='all')return true; if(filter==='alert')return !!a.e;
+  if(filter==='perto')return a.r[0]!=null&&(a.r[0]>=70||a.r[0]<=30);
+  if(ST[filter]!==undefined&&filter.length<=4)return a.e===filter;
+  return a.m===filter;
+ });
+ const key=function(a){if(sortK==='n')return a.n;if(sortK==='p')return a.p;if(sortK==='v')return a.v;if(sortK==='e')return RANK[a.e]*1000+dist(a);return a.r[+sortK]};
+ rows.sort(function(a,b){const x=key(a),y=key(b);if(x==null&&y==null)return 0;if(x==null)return 1;if(y==null)return -1;const r=typeof x==='string'?x.localeCompare(y):x-y;return (sortAsc?r:-r)||(b.q-a.q)});
+ document.querySelectorAll('th[data-s]').forEach(function(th){if(th.dataset.s===sortK)th.setAttribute('aria-sort',sortAsc?'ascending':'descending');else th.removeAttribute('aria-sort')});
+ const vis=rows.slice(0,shown);
+ $('#rows').innerHTML=vis.map(function(a){return '<tr data-n="'+esc(a.m+'|'+a.n)+'"><td class="sym"><b>'+esc(a.n)+'</b><span class="mk">'+esc(a.m)+'</span></td><td>'+fmtP(a.p)+'</td><td class="hide-s '+(a.v>0?'up':a.v<0?'dn':'')+'">'+(a.v==null?'–':(a.v>0?'+':'')+a.v.toLocaleString('pt-BR',{minimumFractionDigits:2,maximumFractionDigits:2})+'%')+'</td>'+a.r.map(function(x,i){return '<td>'+rCell(x,i)+'</td>'}).join('')+'<td class="sig hide-s">'+(a.e?'<span class="'+a.e+'">'+ST[a.e]+'</span>':'')+'</td></tr>'}).join('')||'<tr><td colspan="8" class="empty">Nenhum ativo neste filtro.</td></tr>';
+ $('#moreW').hidden=rows.length<=shown;
+ $('#count').textContent='Mostrando '+vis.length+' de '+rows.length+' ativos.';
+ // níveis e avisos
+ $('#lvl').innerHTML='<div style="background:var(--redS)"><b>Sobrecompra:</b> RSI 14 do diário acima de '+L.hiD+'.</div><div style="background:var(--red);color:#fff"><b>Alerta máximo de sobrecompra:</b> diário acima de '+L.hiD+' e 4h, 1h e 15m acima de '+L.hiL+'.</div><div style="background:var(--blueS)"><b>Sobrevenda:</b> RSI 14 do diário abaixo de '+L.loD+'.</div><div style="background:var(--blue);color:#fff"><b>Alerta máximo de sobrevenda:</b> diário abaixo de '+L.loD+' e 4h, 1h e 15m abaixo de '+L.loL+'.</div>';
+ const av=D.avisos||[]; $('#avisosW').hidden=!av.length; $('#nAv').textContent=av.length; $('#avisos').innerHTML=av.map(function(x){return '<li>'+esc(x)+'</li>'}).join('');
+ LS('f',{filter:filter,sortK:sortK,sortAsc:sortAsc});
+}
+
+async function load(){
+ try{
+  const r=await fetch('dados.json?t='+Date.now(),{cache:'no-store'}); if(!r.ok)throw new Error('HTTP '+r.status);
+  D=await r.json(); render();
+ }catch(e){ if(!D){$('#headline').textContent='Ainda não há dados';$('#status').textContent='O robô ainda não publicou a primeira verificação, ou houve um erro ('+e.message+'). Tente de novo em alguns minutos.'} }
+}
+
+/* gráfico TradingView */
+function loadTV(){
+ if(!tvReady)tvReady=new Promise(function(res,rej){const s=document.createElement('script');s.src='https://s3.tradingview.com/tv.js';s.onload=res;s.onerror=rej;document.head.appendChild(s)});
+ return tvReady;
+}
+async function drawTV(){
+ document.querySelectorAll('#tfSeg [data-tf]').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.tf===curTf)});
+ $('#tv').innerHTML='<div id="tvw" style="height:100%"></div>';
+ try{await loadTV()}catch(e){$('#tv').innerHTML='<p class="empty" style="padding:16px">Não consegui carregar o gráfico do TradingView.</p>';return}
+ const dark=matchMedia('(prefers-color-scheme: dark)').matches;
+ new TradingView.widget({autosize:true,symbol:curA.tv,interval:curTf,timezone:'America/Sao_Paulo',theme:dark?'dark':'light',style:'1',locale:'br',enable_publishing:false,allow_symbol_change:false,hide_side_toolbar:true,save_image:false,studies:['RSI@tv-basicstudies'],container_id:'tvw'});
+}
+function openChart(key){
+ const a=D.ativos.find(function(x){return x.m+'|'+x.n===key}); if(!a)return; curA=a; curTf='D';
+ $('#cTitle').textContent=a.n+' · '+fmtP(a.p);
+ $('#cSub').innerHTML=(a.e?'<b>'+ST[a.e]+'</b> · ':'')+'RSI 1D '+f1(a.r[0])+' · 4h '+f1(a.r[1])+' · 1h '+f1(a.r[2])+' · 15m '+f1(a.r[3])+' · <a href="https://www.tradingview.com/chart/?symbol='+encodeURIComponent(a.tv)+'" target="_blank" rel="noopener">abrir no TradingView</a>';
+ $('#chart').showModal(); drawTV();
+}
+
+/* eventos */
+document.querySelectorAll('#seg button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.f===filter)});
+$('#seg').addEventListener('click',function(e){const b=e.target.closest('[data-f]');if(!b)return;filter=b.dataset.f;shown=200;document.querySelectorAll('#seg button').forEach(function(x){x.setAttribute('aria-pressed',x===b)});render()});
+document.querySelector('.figs').addEventListener('click',function(e){const b=e.target.closest('[data-go]');if(!b)return;filter=b.dataset.go;shown=200;document.querySelectorAll('#seg button').forEach(function(x){x.setAttribute('aria-pressed','false')});render();var t=$("#tbl");if(t.scrollIntoView)t.scrollIntoView({behavior:"smooth"})});
+let qt=0;$('#q').addEventListener('input',function(){clearTimeout(qt);qt=setTimeout(function(){shown=200;render()},150)});
+document.querySelector('thead').addEventListener('click',function(e){const th=e.target.closest('[data-s]');if(!th)return;const k=th.dataset.s;if(sortK===k)sortAsc=!sortAsc;else{sortK=k;sortAsc=k==='n'};render()});
+$('#more').addEventListener('click',function(){shown+=300;render()});
+$('#rows').addEventListener('click',function(e){const tr=e.target.closest('tr[data-n]');if(tr)openChart(tr.dataset.n)});
+$('#chips').addEventListener('click',function(e){const b=e.target.closest('[data-n]');if(b)openChart(b.dataset.n)});
+$('#tfSeg').addEventListener('click',function(e){const b=e.target.closest('[data-tf]');if(b&&curA){curTf=b.dataset.tf;drawTV()}});
+$('#cClose').addEventListener('click',function(){$('#chart').close()});
+$('#chart').addEventListener('close',function(){$('#tv').innerHTML='';curA=null});
+
+load(); setInterval(load,300000);
+document.addEventListener('visibilitychange',function(){if(!document.hidden)load()});
+}
+</script>
+</body>
+</html>
