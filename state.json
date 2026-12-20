@@ -1,0 +1,9 @@
+{
+ "alertas": {
+  "cripto:INITUSDT": "c",
+  "cripto:PNUTUSDT": "v"
+ },
+ "iniciado": true,
+ "resumo": "2026-12-20",
+ "semana": "2026-51"
+}
