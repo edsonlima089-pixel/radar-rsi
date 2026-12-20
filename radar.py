@@ -67,6 +67,41 @@ def rsi(closes, p=14):
     return 100.0 if l == 0 else 100 - 100 / (1 + g / l)
 
 
+def rsi_series(c, p=14):
+    """Série completa do RSI, com None nas primeiras velas."""
+    out = [None] * len(c)
+    if len(c) < p + 1:
+        return out
+    g = l = 0.0
+    for i in range(1, p + 1):
+        d = c[i] - c[i - 1]
+        g += max(d, 0)
+        l += max(-d, 0)
+    g /= p
+    l /= p
+    out[p] = 100.0 if l == 0 else 100 - 100 / (1 + g / l)
+    for i in range(p + 1, len(c)):
+        d = c[i] - c[i - 1]
+        g = (g * (p - 1) + max(d, 0)) / p
+        l = (l * (p - 1) + max(-d, 0)) / p
+        out[i] = 100.0 if l == 0 else 100 - 100 / (1 + g / l)
+    return out
+
+
+VELAS = 120
+
+
+def pack(candles):
+    """Últimas velas para o gráfico do site: [tempo, abertura, máxima, mínima, fechamento, rsi]."""
+    if not candles:
+        return []
+    rs = rsi_series([x[4] for x in candles])
+    out = []
+    for x, r in list(zip(candles, rs))[-VELAS:]:
+        out.append([int(x[0])] + [float(f"{v:.6g}") for v in x[1:5]] + [None if r is None else round(r, 1)])
+    return out
+
+
 def state_of(r):
     d = r.get("1d")
     if d is None:
@@ -155,11 +190,16 @@ def crypto_binance():
             want.append(s)
 
     def one(sym):
-        r = {tf: rsi([k[4] for k in bn("klines", {"symbol": sym, "interval": tf, "limit": 250})]) for tf in TFS}
+        r, g = {}, {}
+        for tf in TFS:
+            ks = bn("klines", {"symbol": sym, "interval": tf, "limit": 250})
+            cs = [[k[0] // 1000, float(k[1]), float(k[2]), float(k[3]), float(k[4])] for k in ks]
+            r[tf] = rsi([x[4] for x in cs])
+            g[tf] = pack(cs)
         t = by_sym[sym]
         return {"id": "cripto:" + sym, "nome": sym[:-4], "mercado": "Cripto", "tv": "BINANCE:" + sym,
                 "preco": float(t["lastPrice"]), "var": float(t["priceChangePercent"]),
-                "vol": float(t["quoteVolume"]), "rsi": r}
+                "vol": float(t["quoteVolume"]), "rsi": r, "graf": g}
 
     out = []
     with ThreadPoolExecutor(8) as ex:
@@ -177,13 +217,25 @@ TV_IDX = {"^BVSP": "BMFBOVESPA:IBOV", "^GSPC": "SP:SPX", "^IXIC": "NASDAQ:IXIC",
           "^NDX": "NASDAQ:NDX", "^RUT": "TVC:RUT", "^VIX": "TVC:VIX", "^SOX": "NASDAQ:SOX"}
 
 
-def four_h(series):
-    """Junta candles de 1h em blocos de 4h contados a partir da abertura de cada dia."""
-    closes = []
-    for _, day in series.groupby(series.index.date):
-        v = day.tolist()
-        closes += [v[min(i + 3, len(v) - 1)] for i in range(0, len(v), 4)]
-    return closes
+def to_list(df):
+    """DataFrame do Yahoo -> [[tempo, abertura, máxima, mínima, fechamento], ...]"""
+    if df is None:
+        return []
+    return [[int(ts.timestamp()), float(o), float(h), float(l), float(c)]
+            for ts, o, h, l, c in zip(df.index, df["Open"], df["High"], df["Low"], df["Close"])]
+
+
+def four_h(df):
+    """Junta velas de 1h em blocos de 4h contados a partir da abertura de cada dia."""
+    out = []
+    if df is None:
+        return out
+    for _, day in df.groupby(df.index.date):
+        v = to_list(day)
+        for i in range(0, len(v), 4):
+            b = v[i:i + 4]
+            out.append([b[0][0], b[0][1], max(x[2] for x in b), min(x[3] for x in b), b[-1][4]])
+    return out
 
 
 def yahoo(items):
@@ -208,7 +260,7 @@ def yahoo(items):
             for t in part:
                 try:
                     sub = df[t] if isinstance(df.columns, pd.MultiIndex) else df
-                    s = sub["Close"].dropna()
+                    s = sub[["Open", "High", "Low", "Close"]].dropna()
                     res[t] = s if len(s) else None
                 except Exception:  # noqa: BLE001
                     res[t] = None
@@ -223,16 +275,13 @@ def yahoo(items):
         if sd is None or len(sd) < 15:
             errs.append(f"{it['nome']}: sem dados no Yahoo")
             continue
-        r = {
-            "1d": rsi(sd.tolist()),
-            "4h": rsi(four_h(sh)) if sh is not None else None,
-            "1h": rsi(sh.tolist()) if sh is not None else None,
-            "15m": rsi(sm.tolist()) if sm is not None else None,
-        }
-        preco = float(sd.iloc[-1])
-        var = (preco / float(sd.iloc[-2]) - 1) * 100 if len(sd) > 1 else None
+        cs = {"1d": to_list(sd), "4h": four_h(sh), "1h": to_list(sh), "15m": to_list(sm)}
+        r = {tf: rsi([x[4] for x in cs[tf]]) for tf in TFS}
+        preco = cs["1d"][-1][4]
+        var = (preco / cs["1d"][-2][4] - 1) * 100 if len(cs["1d"]) > 1 else None
         out.append({"id": f"{it['mercado']}:{it['nome']}", "nome": it["nome"], "mercado": it["mercado"],
-                    "tv": it["tv"], "preco": preco, "var": var, "vol": 0, "rsi": r})
+                    "tv": it["tv"], "preco": preco, "var": var, "vol": 0, "rsi": r,
+                    "graf": {tf: pack(cs[tf]) for tf in TFS}})
     return out, errs
 
 
@@ -309,6 +358,12 @@ def card(a):
 
 def linha_curta(a):
     return f"• {a['nome']} ({a['mercado']}) RSI 1D {num(a['rsi']['1d'], 1)}"
+
+
+def arquivo(x):
+    """Nome de arquivo seguro para o gráfico de um ativo."""
+    base = (x["mercado"] + "_" + x["nome"]).lower()
+    return "".join(ch if ch.isalnum() else "_" for ch in base)
 
 
 def r1(x):
@@ -433,7 +488,12 @@ def main():
         "historico": hist[:150],
         "avisos": erros[:60],
     }
-    os.makedirs(os.path.join(ROOT, "site"), exist_ok=True)
+    os.makedirs(os.path.join(ROOT, "site", "g"), exist_ok=True)
+    for x, item in zip(ativos, dados["ativos"]):
+        nome = arquivo(x)
+        item["g"] = nome
+        with open(os.path.join(ROOT, "site", "g", nome + ".json"), "w", encoding="utf-8") as f:
+            json.dump(x.get("graf", {}), f, separators=(",", ":"))
     with open(os.path.join(ROOT, "site", "dados.json"), "w", encoding="utf-8") as f:
         json.dump(dados, f, ensure_ascii=False, separators=(",", ":"))
 
