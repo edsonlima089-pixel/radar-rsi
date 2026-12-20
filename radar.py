@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Radar RSI — verifica o RSI 14 (1D, 4h, 1h, 15m) e avisa no Telegram.
+"""Radar RSI — verifica o RSI 14 (1D, 4h, 1h, 15m), avisa no Telegram e gera os dados do site.
 
 Roda sozinho no GitHub Actions a cada 15 minutos. As listas de ativos e os
 limites ficam em config.json. O token do Telegram e o chat ID ficam nos
@@ -8,6 +8,8 @@ limites ficam em config.json. O token do Telegram e o chat ID ficam nos
 import datetime as dt
 import json
 import os
+import threading
+import time
 from concurrent.futures import ThreadPoolExecutor
 
 import requests
@@ -41,7 +43,8 @@ TG_TOKEN = os.environ.get("TELEGRAM_TOKEN", "").strip()
 TG_CHAT = os.environ.get("TELEGRAM_CHAT_ID", "").strip()
 
 HTTP = requests.Session()
-HTTP.headers["User-Agent"] = "radar-rsi/1.0"
+HTTP.headers["User-Agent"] = "radar-rsi/2.0"
+HTTP.mount("https://", requests.adapters.HTTPAdapter(pool_connections=16, pool_maxsize=16))
 
 
 # ---------------------------------------------------------------- RSI
@@ -78,20 +81,45 @@ def state_of(r):
 
 # ---------------------------------------------------------------- Cripto (Binance)
 BINANCE = ["https://data-api.binance.vision/api/v3/", "https://api.binance.com/api/v3/"]
-STABLES = {"USDC", "FDUSD", "TUSD", "BUSD", "DAI", "USDP", "EUR", "EURI", "USD1", "PYUSD",
-           "AEUR", "XUSD", "BFUSD", "USDE", "UST", "PAX", "SUSD", "GBP", "TRY", "BRL", "USDS", "RLUSD"}
+STABLES = {"USDC", "FDUSD", "TUSD", "BUSD", "DAI", "USDP", "EUR", "EURI", "USD1", "PYUSD", "AEUR",
+           "XUSD", "BFUSD", "USDE", "UST", "PAX", "SUSD", "GBP", "TRY", "BRL", "USDS", "RLUSD", "U",
+           "USDT", "PAXG", "XAUT", "WBTC", "WBETH", "BNSOL", "USDQ", "USDF", "FRAX", "LISUSD"}
+_lock = threading.Lock()
+_next = [0.0]
+RPS = float(C("binance_consultas_por_segundo", 18))
+
+
+def _throttle():
+    with _lock:
+        now = time.monotonic()
+        t = max(now, _next[0])
+        _next[0] = t + 1.0 / RPS
+    if t > now:
+        time.sleep(t - now)
 
 
 def bn(path, params):
     last = "sem resposta"
     for base in BINANCE:
-        try:
-            r = HTTP.get(base + path, params=params, timeout=20)
+        for _ in range(3):
+            _throttle()
+            try:
+                r = HTTP.get(base + path, params=params, timeout=20)
+            except requests.RequestException as e:
+                last = str(e)
+                time.sleep(1)
+                continue
+            used = int(r.headers.get("x-mbx-used-weight-1m", "0") or 0)
+            if used > 4800:
+                time.sleep(15)
             if r.status_code == 200:
                 return r.json()
+            if r.status_code in (418, 429):
+                time.sleep(min(int(r.headers.get("Retry-After", "30") or 30), 60))
+                last = f"limite da Binance (HTTP {r.status_code})"
+                continue
             last = f"HTTP {r.status_code} {r.text[:120]}"
-        except requests.RequestException as e:
-            last = str(e)
+            break
     raise RuntimeError(last)
 
 
@@ -100,13 +128,24 @@ def norm_crypto(s):
     return s if s.endswith("USDT") else s + "USDT"
 
 
+def is_stable(t):
+    """Moeda presa ao dólar: preço perto de 1 e quase sem variação."""
+    try:
+        p, h, l = float(t["lastPrice"]), float(t["highPrice"]), float(t["lowPrice"])
+    except (KeyError, ValueError):
+        return False
+    return 0.97 < p < 1.03 and h - l < 0.012
+
+
 def crypto_binance():
     tick = bn("ticker/24hr", {})
     by_sym = {t["symbol"]: t for t in tick}
+    fora = {norm_crypto(s) for s in C("cripto_excluir", [])}
     ok = [t for t in tick if t["symbol"].endswith("USDT") and t["symbol"][:-4] not in STABLES
-          and float(t.get("count", 0)) > 0 and float(t["lastPrice"]) > 0]
+          and t["symbol"] not in fora and float(t.get("count", 0)) > 0 and float(t["lastPrice"]) > 0
+          and not is_stable(t)]
     ok.sort(key=lambda t: float(t["quoteVolume"]), reverse=True)
-    want = [t["symbol"] for t in ok[: int(C("cripto_top_volume", 50))]]
+    want = [t["symbol"] for t in ok[: int(C("cripto_top_volume", 400))]]
     errs = []
     for s in C("cripto_extras", []):
         s = norm_crypto(s)
@@ -116,10 +155,11 @@ def crypto_binance():
             want.append(s)
 
     def one(sym):
-        r = {tf: rsi([k[4] for k in bn("klines", {"symbol": sym, "interval": tf, "limit": 200})]) for tf in TFS}
+        r = {tf: rsi([k[4] for k in bn("klines", {"symbol": sym, "interval": tf, "limit": 250})]) for tf in TFS}
         t = by_sym[sym]
         return {"id": "cripto:" + sym, "nome": sym[:-4], "mercado": "Cripto", "tv": "BINANCE:" + sym,
-                "preco": float(t["lastPrice"]), "var": float(t["priceChangePercent"]), "rsi": r}
+                "preco": float(t["lastPrice"]), "var": float(t["priceChangePercent"]),
+                "vol": float(t["quoteVolume"]), "rsi": r}
 
     out = []
     with ThreadPoolExecutor(8) as ex:
@@ -134,7 +174,7 @@ def crypto_binance():
 
 # ---------------------------------------------------------------- Ações, índices (Yahoo)
 TV_IDX = {"^BVSP": "BMFBOVESPA:IBOV", "^GSPC": "SP:SPX", "^IXIC": "NASDAQ:IXIC", "^DJI": "DJ:DJI",
-          "^NDX": "NASDAQ:NDX", "^RUT": "TVC:RUT", "^VIX": "TVC:VIX"}
+          "^NDX": "NASDAQ:NDX", "^RUT": "TVC:RUT", "^VIX": "TVC:VIX", "^SOX": "NASDAQ:SOX"}
 
 
 def four_h(series):
@@ -156,20 +196,23 @@ def yahoo(items):
     tickers = [i["yahoo"] for i in items]
 
     def dl(period, interval):
-        try:
-            df = yf.download(tickers, period=period, interval=interval, group_by="ticker",
-                             auto_adjust=False, progress=False, threads=True)
-        except Exception as e:  # noqa: BLE001
-            print(f"Yahoo {interval}: {e}")
-            return {}
         res = {}
-        for t in tickers:
+        for i in range(0, len(tickers), 60):
+            part = tickers[i:i + 60]
             try:
-                sub = df[t] if isinstance(df.columns, pd.MultiIndex) else df
-                s = sub["Close"].dropna()
-                res[t] = s if len(s) else None
-            except Exception:  # noqa: BLE001
-                res[t] = None
+                df = yf.download(part, period=period, interval=interval, group_by="ticker",
+                                 auto_adjust=False, progress=False, threads=4)
+            except Exception as e:  # noqa: BLE001
+                print(f"Yahoo {interval}: {e}")
+                continue
+            for t in part:
+                try:
+                    sub = df[t] if isinstance(df.columns, pd.MultiIndex) else df
+                    s = sub["Close"].dropna()
+                    res[t] = s if len(s) else None
+                except Exception:  # noqa: BLE001
+                    res[t] = None
+            time.sleep(1)
         return res
 
     d, h, m = dl("1y", "1d"), dl("60d", "1h"), dl("10d", "15m")
@@ -189,19 +232,23 @@ def yahoo(items):
         preco = float(sd.iloc[-1])
         var = (preco / float(sd.iloc[-2]) - 1) * 100 if len(sd) > 1 else None
         out.append({"id": f"{it['mercado']}:{it['nome']}", "nome": it["nome"], "mercado": it["mercado"],
-                    "tv": it["tv"], "preco": preco, "var": var, "rsi": r})
+                    "tv": it["tv"], "preco": preco, "var": var, "vol": 0, "rsi": r})
     return out, errs
 
 
 def stock_items():
-    items = []
+    items, seen = [], set()
     for s in C("b3", []):
         s = s.strip().upper()
-        items.append({"nome": s, "mercado": "B3", "yahoo": s if s.startswith("^") else s + ".SA",
-                      "tv": TV_IDX.get(s, "BMFBOVESPA:" + s)})
+        if s and ("B3", s) not in seen:
+            seen.add(("B3", s))
+            items.append({"nome": s, "mercado": "B3", "yahoo": s if s.startswith("^") else s + ".SA",
+                          "tv": TV_IDX.get(s, "BMFBOVESPA:" + s)})
     for s in C("eua", []):
         s = s.strip().upper()
-        items.append({"nome": s, "mercado": "EUA", "yahoo": s, "tv": TV_IDX.get(s, s)})
+        if s and ("EUA", s) not in seen:
+            seen.add(("EUA", s))
+            items.append({"nome": s, "mercado": "EUA", "yahoo": s, "tv": TV_IDX.get(s, s.replace("-", "."))})
     return items
 
 
@@ -210,17 +257,24 @@ def send(text):
     if not (TG_TOKEN and TG_CHAT):
         print("[Telegram não configurado]\n" + text)
         return False
-    try:
-        r = HTTP.post(f"https://api.telegram.org/bot{TG_TOKEN}/sendMessage",
-                      data={"chat_id": TG_CHAT, "text": text[:4000], "disable_web_page_preview": "true"},
-                      timeout=20)
+    for _ in range(3):
+        try:
+            r = HTTP.post(f"https://api.telegram.org/bot{TG_TOKEN}/sendMessage",
+                          data={"chat_id": TG_CHAT, "text": text[:4000], "disable_web_page_preview": "true"},
+                          timeout=20)
+        except requests.RequestException as e:
+            print("Telegram falhou:", e)
+            time.sleep(2)
+            continue
+        if r.status_code == 429:
+            time.sleep(min(int(r.json().get("parameters", {}).get("retry_after", 5)), 30))
+            continue
         if r.status_code != 200:
             print("Telegram recusou:", r.status_code, r.text[:200])
             return False
+        time.sleep(0.5)
         return True
-    except requests.RequestException as e:
-        print("Telegram falhou:", e)
-        return False
+    return False
 
 
 def num(x, casas=2):
@@ -247,18 +301,33 @@ TITULO = {"maxc": "🚨 ALERTA MÁXIMO de sobrecompra", "maxv": "🚨 ALERTA MÁ
 RANK = {"maxc": 2, "maxv": 2, "c": 1, "v": 1}
 
 
-def card(a, with_title=True):
-    top = (TITULO[a["estado"]] + "\n") if with_title else ""
+def card(a):
     link = "https://www.tradingview.com/chart/?symbol=" + a["tv"].replace(":", "%3A")
-    return (f"{top}{a['nome']} ({a['mercado']}) · {preco_txt(a['preco'])}\n"
+    return (f"{TITULO[a['estado']]}\n{a['nome']} ({a['mercado']}) · {preco_txt(a['preco'])}\n"
             f"RSI {rsi_line(a['rsi'])}\n{link}")
+
+
+def linha_curta(a):
+    return f"• {a['nome']} ({a['mercado']}) RSI 1D {num(a['rsi']['1d'], 1)}"
+
+
+def r1(x):
+    return None if x is None else round(x, 1)
+
+
+def sig(x):
+    if x is None:
+        return None
+    return float(f"{x:.6g}")
 
 
 # ---------------------------------------------------------------- execução
 def main():
     st = load("state.json", {})
     prev = st.get("alertas", {})
+    hist = st.get("historico", [])
     ativos, erros = [], []
+    agora = dt.datetime.now(BRT)
 
     try:
         a, e = crypto_binance()
@@ -282,7 +351,8 @@ def main():
     erros += e
 
     # estados e novos alertas
-    novos = {k: v for k, v in prev.items() if k not in {x["id"] for x in ativos}}  # sem dados agora: mantém
+    ids = {x["id"] for x in ativos}
+    novos = {k: v for k, v in prev.items() if k not in ids}  # sem dados agora: mantém
     disparar = []
     for x in ativos:
         s = state_of(x["rsi"])
@@ -292,9 +362,6 @@ def main():
             disparar.append(x)
         elif s:
             novos[x["id"]] = s if p != "max" + s else p
-    for x in ativos:  # volta ao normal: limpa
-        if not x["estado"]:
-            novos.pop(x["id"], None)
 
     if not st.get("iniciado"):
         if send(f"Radar RSI ligado. Monitorando {len(ativos)} ativos a cada 15 minutos.\n"
@@ -302,47 +369,87 @@ def main():
                 f"Alerta máximo: além disso, 4h, 1h e 15m acima de {num(HI_L, 0)} ou abaixo de {num(LO_L, 0)}."):
             st["iniciado"] = True
 
-    disparar.sort(key=lambda x: -RANK[x["estado"]])
+    disparar.sort(key=lambda x: (-RANK[x["estado"]], x["nome"]))
     maximos = [x for x in disparar if x["estado"].startswith("max")]
     normais = [x for x in disparar if not x["estado"].startswith("max")]
+    enviados = []
     for x in maximos:
         if send(card(x)):
             novos[x["id"]] = x["estado"]
-    if normais:
-        blocos = [card(x) for x in normais]
-        for i in range(0, len(blocos), 8):
-            if send("\n\n".join(blocos[i:i + 8])):
-                for x in normais[i:i + 8]:
-                    novos[x["id"]] = x["estado"]
+            enviados.append(x)
+    if normais and C("telegram_alertas_normais", True):
+        site = C("endereco_do_site", "")
+        for kind in ("c", "v"):
+            grupo = [x for x in normais if x["estado"] == kind]
+            for i in range(0, len(grupo), 25):
+                parte = grupo[i:i + 25]
+                txt = TITULO[kind] + f" ({len(parte)})\n" + "\n".join(linha_curta(x) for x in parte)
+                if site:
+                    txt += "\n\nDetalhes: " + site
+                if send(txt):
+                    for x in parte:
+                        novos[x["id"]] = x["estado"]
+                        enviados.append(x)
+    elif normais:
+        for x in normais:
+            novos[x["id"]] = x["estado"]
+            enviados.append(x)
+
+    for x in enviados:
+        hist.insert(0, {"t": agora.isoformat(timespec="minutes"), "n": x["nome"], "m": x["mercado"],
+                        "e": x["estado"], "r": [r1(x["rsi"].get(t)) for t in TFS]})
+    hist = hist[:300]
 
     # resumo diário
-    agora = dt.datetime.now(BRT)
     hora = C("resumo_diario_hora", 9)
     hoje = agora.date().isoformat()
     if hora is not None and agora.hour >= int(hora) and st.get("resumo") != hoje and ativos:
         em = sorted([x for x in ativos if x["estado"]], key=lambda x: (-RANK[x["estado"]], x["nome"]))
-        txt = f"Resumo do Radar RSI · {agora:%d/%m %H:%M}\n{len(ativos)} ativos monitorados.\n\n"
-        txt += "\n\n".join(card(x) for x in em) if em else "Nenhum ativo nas zonas de alerta agora."
+        txt = f"Resumo do Radar RSI · {agora:%d/%m %H:%M}\n{len(ativos)} ativos monitorados, {len(em)} em alerta.\n"
+        for kind in ("maxc", "maxv", "c", "v"):
+            g = [x for x in em if x["estado"] == kind]
+            if g:
+                txt += f"\n{TITULO[kind]} ({len(g)})\n" + "\n".join(linha_curta(x) for x in g[:40]) + "\n"
+        if not em:
+            txt += "\nNenhum ativo nas zonas de alerta agora."
+        if C("endereco_do_site", ""):
+            txt += "\nSite: " + C("endereco_do_site", "")
         if send(txt):
             st["resumo"] = hoje
 
     st["alertas"] = novos
+    st["historico"] = hist
     st["semana"] = "%d-%02d" % agora.isocalendar()[:2]  # mantém o repositório ativo
     with open(os.path.join(ROOT, "state.json"), "w", encoding="utf-8") as f:
-        json.dump(st, f, ensure_ascii=False, indent=1, sort_keys=True)
+        json.dump(st, f, ensure_ascii=False, indent=0, sort_keys=True)
 
-    # painel visível na página da execução no GitHub
-    ordem = sorted(ativos, key=lambda x: (-RANK.get(x["estado"], 0), -abs((x["rsi"]["1d"] or 50) - 50)))
+    # dados do site
+    dados = {
+        "atualizado": agora.isoformat(timespec="seconds"),
+        "limites": {"hiD": HI_D, "loD": LO_D, "hiL": HI_L, "loL": LO_L},
+        "ativos": [{"n": x["nome"], "m": x["mercado"], "tv": x["tv"], "p": sig(x["preco"]),
+                    "v": None if x["var"] is None else round(x["var"], 2), "q": round(x.get("vol") or 0),
+                    "r": [r1(x["rsi"].get(t)) for t in TFS], "e": x["estado"]} for x in ativos],
+        "historico": hist[:150],
+        "avisos": erros[:60],
+    }
+    os.makedirs(os.path.join(ROOT, "site"), exist_ok=True)
+    with open(os.path.join(ROOT, "site", "dados.json"), "w", encoding="utf-8") as f:
+        json.dump(dados, f, ensure_ascii=False, separators=(",", ":"))
+
+    # resumo na página da execução no GitHub
+    em = sorted([x for x in ativos if x["estado"]], key=lambda x: (-RANK[x["estado"]], x["nome"]))
     nome_estado = {"maxc": "**MÁXIMO sobrecompra**", "maxv": "**MÁXIMO sobrevenda**",
-                   "c": "Sobrecompra", "v": "Sobrevenda", "": ""}
+                   "c": "Sobrecompra", "v": "Sobrevenda"}
     md = [f"## Radar RSI · {agora:%d/%m/%Y %H:%M} (Brasília)", "",
+          f"{len(ativos)} ativos analisados · {len(em)} em alerta · {len(enviados)} avisos novos enviados", "",
           "| Ativo | Mercado | Preço | RSI 1D | 4h | 1h | 15m | Sinal |", "|---|---|--:|--:|--:|--:|--:|---|"]
-    for x in ordem:
+    for x in em:
         r = x["rsi"]
         md.append(f"| {x['nome']} | {x['mercado']} | {preco_txt(x['preco'])} | "
                   + " | ".join(num(r.get(t), 1) for t in TFS) + f" | {nome_estado[x['estado']]} |")
     if erros:
-        md += ["", "### Avisos", ""] + [f"- {e}" for e in erros[:40]]
+        md += ["", f"### Avisos ({len(erros)})", ""] + [f"- {e}" for e in erros[:60]]
     painel = "\n".join(md)
     print(painel)
     if os.environ.get("GITHUB_STEP_SUMMARY"):

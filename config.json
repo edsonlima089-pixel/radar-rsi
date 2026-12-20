@@ -1,12 +1,16 @@
 {
-  "cripto_top_volume": 50,
+  "endereco_do_site": "https://edsonlima089-pixel.github.io/radar-rsi/",
+  "cripto_top_volume": 400,
   "cripto_extras": [],
-  "b3": ["^BVSP", "PETR4", "VALE3", "ITUB4", "BBAS3", "BBDC4", "WEGE3", "ABEV3", "B3SA3", "MGLU3"],
-  "eua": ["^GSPC", "^IXIC", "^DJI", "SPY", "QQQ", "AAPL", "MSFT", "NVDA", "AMZN", "GOOGL", "META", "TSLA"],
+  "cripto_excluir": ["SOXLB", "NVDAB"],
+  "b3": ["^BVSP", "ABEV3", "ALOS3", "ASAI3", "AURE3", "AZZA3", "B3SA3", "BBAS3", "BBDC3", "BBDC4", "BBSE3", "BEEF3", "BPAC11", "BRAP4", "BRAV3", "BRKM5", "CMIG4", "CMIN3", "COGN3", "CPFE3", "CPLE3", "CSAN3", "CSMG3", "CSNA3", "CURY3", "CVCB3", "CXSE3", "CYRE3", "DIRR3", "DXCO3", "EGIE3", "EMBJ3", "ENEV3", "ENGI11", "EQTL3", "FLRY3", "GGBR4", "GOAU4", "HAPV3", "HYPE3", "IGTI11", "IRBR3", "ISAE4", "ITSA4", "ITUB4", "KLBN11", "LREN3", "MBRF3", "MGLU3", "MOTV3", "MRVE3", "MULT3", "NATU3", "PCAR3", "PETR3", "PETR4", "POMO4", "PRIO3", "PSSA3", "RADL3", "RAIL3", "RAIZ4", "RDOR3", "RECV3", "RENT3", "SANB11", "SBSP3", "SLCE3", "SMFT3", "SMTO3", "STBP3", "SUZB3", "TAEE11", "TIMS3", "TOTS3", "UGPA3", "USIM5", "VALE3", "VAMO3", "VBBR3", "VIVA3", "VIVT3", "WEGE3", "YDUQ3", "AXIA3", "BRFS3", "MRFG3", "ELET3", "ELET6", "EMBR3", "AZUL4", "GOLL4", "BOVA11", "SMAL11", "IVVB11", "HASH11"],
+  "eua": ["^GSPC", "^IXIC", "^DJI", "^NDX", "^RUT", "^VIX", "^SOX", "SPY", "QQQ", "DIA", "IWM", "GLD", "SLV", "TLT", "USO", "XLE", "XLF", "XLK", "XLV", "SMH", "ARKK", "EWZ", "IBIT", "AAPL", "MSFT", "NVDA", "AMZN", "GOOGL", "META", "TSLA", "AVGO", "BRK-B", "JPM", "LLY", "V", "UNH", "XOM", "MA", "COST", "HD", "PG", "JNJ", "WMT", "NFLX", "ABBV", "BAC", "CRM", "ORCL", "CVX", "KO", "MRK", "AMD", "PEP", "ADBE", "TMO", "LIN", "ACN", "MCD", "CSCO", "ABT", "WFC", "IBM", "GE", "DHR", "QCOM", "INTU", "TXN", "CAT", "AMGN", "VZ", "PM", "NOW", "DIS", "ISRG", "AMAT", "GS", "SPGI", "RTX", "NEE", "CMCSA", "PFE", "UBER", "T", "LOW", "HON", "UNP", "BKNG", "AXP", "BLK", "SYK", "MS", "PLTR", "COP", "LRCX", "VRTX", "MU", "ADI", "SCHW", "PANW", "C", "DE", "BA", "MDT", "KLAC", "PGR", "SBUX", "ANET", "GILD", "ADP", "CB", "LMT", "TJX", "BMY", "INTC", "MO", "SO", "DUK", "COIN", "MSTR", "SMCI", "ARM", "SHOP", "CRWD", "SNOW", "PYPL", "ABNB", "HOOD", "RIVN", "NU", "MELI", "PBR", "VALE", "ITUB", "BABA", "TSM", "ASML", "NVO"],
   "diario_sobrecompra_acima_de": 80,
   "diario_sobrevenda_abaixo_de": 20,
   "4h_1h_15m_sobrecompra_acima_de": 70,
   "4h_1h_15m_sobrevenda_abaixo_de": 30,
+  "telegram_alertas_normais": true,
   "resumo_diario_hora": 9,
+  "binance_consultas_por_segundo": 18,
   "cripto_reserva_yahoo": ["BTC-USD", "ETH-USD", "BNB-USD", "SOL-USD", "XRP-USD", "DOGE-USD", "ADA-USD", "TRX-USD", "AVAX-USD", "LINK-USD", "DOT-USD", "LTC-USD", "BCH-USD", "XLM-USD", "SHIB-USD", "UNI7083-USD", "NEAR-USD", "APT21794-USD", "SUI20947-USD", "PEPE24478-USD"]
 }
