@@ -33,7 +33,7 @@ input{min-height:44px;font-size:16px;padding:0 12px;border:1px solid var(--rule)
 .fig{padding:14px 16px 16px 0;background:none;border:0;border-radius:0;text-align:left;min-height:auto;font-weight:400}
 .fig b{display:block;font:600 38px/1 "Source Serif 4",Georgia,serif}
 .fig span{font-size:14px;color:var(--mute)}
-.fig.r b{color:var(--red)}.fig.b b{color:var(--blue)}
+.fig.fr b{color:var(--red)}.fig.fb b{color:var(--blue)}
 </style>
 <header class="top">
  <div class="wrap">
@@ -43,10 +43,10 @@ input{min-height:44px;font-size:16px;padding:0 12px;border:1px solid var(--rule)
    <p class="sub" id="status">Buscando os dados da última verificação.</p>
   </div>
   <div class="figs">
-   <button type="button" class="fig r" data-go="maxc"><b id="nMaxC">–</b><span>alerta máximo de sobrecompra</span></button>
-   <button type="button" class="fig b" data-go="maxv"><b id="nMaxV">–</b><span>alerta máximo de sobrevenda</span></button>
-   <button type="button" class="fig r" data-go="c"><b id="nC">–</b><span id="lC">sobrecompra no diário</span></button>
-   <button type="button" class="fig b" data-go="v"><b id="nV">–</b><span id="lV">sobrevenda no diário</span></button>
+   <button type="button" class="fig fr" data-go="maxc"><b id="nMaxC">–</b><span>alerta máximo de sobrecompra</span></button>
+   <button type="button" class="fig fb" data-go="maxv"><b id="nMaxV">–</b><span>alerta máximo de sobrevenda</span></button>
+   <button type="button" class="fig fr" data-go="c"><b id="nC">–</b><span id="lC">sobrecompra no diário</span></button>
+   <button type="button" class="fig fb" data-go="v"><b id="nV">–</b><span id="lV">sobrevenda no diário</span></button>
   </div>
  </div>
 </header>
@@ -145,18 +145,22 @@ dialog::backdrop{background:rgb(0 0 0/.55)}
 .dh h2{font-size:22px}
 .dsub{font-size:14px;color:var(--mute);padding:8px 16px 0}
 .dsub a{color:var(--blue)}
-#tv{height:min(70vh,620px);margin:8px 0 0}
+#pc{height:min(52vh,440px);margin:8px 8px 0}#rc{height:170px;margin:4px 8px 12px}#cmsg{font-size:14px;color:var(--mute);padding:4px 16px 0;min-height:22px}
 </style>
 <dialog id="chart">
  <div class="dh"><h2 id="cTitle">Gráfico</h2>
   <div class="seg" id="tfSeg">
-   <button type="button" data-tf="D" aria-pressed="true">1D</button><button type="button" data-tf="240" aria-pressed="false">4h</button><button type="button" data-tf="60" aria-pressed="false">1h</button><button type="button" data-tf="15" aria-pressed="false">15m</button>
+   <button type="button" data-tf="1d" aria-pressed="true">1D</button><button type="button" data-tf="4h" aria-pressed="false">4h</button><button type="button" data-tf="1h" aria-pressed="false">1h</button><button type="button" data-tf="15m" aria-pressed="false">15m</button>
    <button type="button" id="cClose">Fechar</button>
   </div>
  </div>
  <div class="dsub" id="cSub"></div>
- <div id="tv"></div>
+ <div id="cmsg"></div>
+ <div id="pc"></div>
+ <div id="rc"></div>
 </dialog>
+
+<script src="https://unpkg.com/lightweight-charts@4.1.3/dist/lightweight-charts.standalone.production.js"></script>
 
 <script>
 {
@@ -165,7 +169,7 @@ const esc=function(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c)
 const TFN=['1D','4h','1h','15m'];
 const ST={maxc:'Alerta máximo de sobrecompra',maxv:'Alerta máximo de sobrevenda',c:'Sobrecompra no diário',v:'Sobrevenda no diário','':''};
 const RANK={maxc:3,maxv:3,c:2,v:2,'':0};
-let D=null, filter='all', sortK='e', sortAsc=false, shown=200, curA=null, curTf='D', tvReady=null;
+let D=null, filter='all', sortK='e', sortAsc=false, shown=200, curA=null, curTf='1d', ch1=null, ch2=null, gcache={};
 const LS=function(k,v){try{if(v===undefined)return JSON.parse(localStorage.getItem('rr_'+k));localStorage.setItem('rr_'+k,JSON.stringify(v))}catch(e){return null}};
 const saved=LS('f'); if(saved){filter=saved.filter||'all';sortK=saved.sortK||'e';sortAsc=!!saved.sortAsc}
 
@@ -224,23 +228,41 @@ async function load(){
  }catch(e){ if(!D){$('#headline').textContent='Ainda não há dados';$('#status').textContent='O robô ainda não publicou a primeira verificação, ou houve um erro ('+e.message+'). Tente de novo em alguns minutos.'} }
 }
 
-/* gráfico TradingView */
-function loadTV(){
- if(!tvReady)tvReady=new Promise(function(res,rej){const s=document.createElement('script');s.src='https://s3.tradingview.com/tv.js';s.onload=res;s.onerror=rej;document.head.appendChild(s)});
- return tvReady;
-}
-async function drawTV(){
- document.querySelectorAll('#tfSeg [data-tf]').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.tf===curTf)});
- $('#tv').innerHTML='<div id="tvw" style="height:100%"></div>';
- try{await loadTV()}catch(e){$('#tv').innerHTML='<p class="empty" style="padding:16px">Não consegui carregar o gráfico do TradingView.</p>';return}
- const dark=matchMedia('(prefers-color-scheme: dark)').matches;
- new TradingView.widget({autosize:true,symbol:curA.tv,interval:curTf,timezone:'America/Sao_Paulo',theme:dark?'dark':'light',style:'1',locale:'br',enable_publishing:false,allow_symbol_change:false,hide_side_toolbar:true,save_image:false,studies:['RSI@tv-basicstudies'],container_id:'tvw'});
+/* gráfico */
+function killCharts(){try{if(ch1)ch1.remove()}catch(e){}try{if(ch2)ch2.remove()}catch(e){}ch1=ch2=null}
+async function drawChart(){
+ const a=curA, tf=curTf;
+ document.querySelectorAll('#tfSeg [data-tf]').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.tf===tf)});
+ killCharts(); $('#cmsg').textContent='Carregando gráfico…';
+ if(!window.LightweightCharts){$('#cmsg').textContent='A biblioteca de gráficos não carregou. Recarregue a página.';return}
+ let g=gcache[a.g];
+ if(!g){try{const r=await fetch('g/'+encodeURIComponent(a.g)+'.json?t='+D.atualizado);if(!r.ok)throw new Error('HTTP '+r.status);g=await r.json();gcache[a.g]=g}catch(e){$('#cmsg').textContent='Não consegui carregar o gráfico ('+e.message+').';return}}
+ if(a!==curA||tf!==curTf)return;
+ const v=(g[tf]||[]).filter(function(x,i,arr){return i===0||x[0]>arr[i-1][0]});
+ if(!v.length){$('#cmsg').textContent='Sem velas neste tempo gráfico.';return}
+ const last=v[v.length-1][5];
+ $('#cmsg').textContent='RSI 14 ('+(tf==='1d'?'1D':tf)+'): '+f1(last)+' · '+v.length+' velas · horário de Brasília';
+ const dark=matchMedia('(prefers-color-scheme: dark)').matches, ink=dark?'#e8eef1':'#121212', bg=dark?'#10191e':'#ffffff', grid=dark?'#1f2e36':'#eef2f4';
+ const off=-3*3600;
+ const opt={autoSize:true,layout:{background:{type:'solid',color:bg},textColor:ink,fontFamily:'Inter, sans-serif'},grid:{vertLines:{color:grid},horzLines:{color:grid}},rightPriceScale:{borderVisible:false,minimumWidth:72},timeScale:{borderVisible:false,timeVisible:tf!=='1d',secondsVisible:false},localization:{locale:'pt-BR'}};
+ ch1=LightweightCharts.createChart($('#pc'),opt);
+ const cs=ch1.addCandlestickSeries({upColor:'#178a4c',downColor:'#e3120b',borderVisible:false,wickUpColor:'#178a4c',wickDownColor:'#e3120b',priceFormat:{type:'price',precision:a.p<1?6:2,minMove:a.p<1?0.000001:0.01}});
+ cs.setData(v.map(function(x){return {time:x[0]+(tf==='1d'?0:off),open:x[1],high:x[2],low:x[3],close:x[4]}}));
+ ch2=LightweightCharts.createChart($('#rc'),opt);
+ const rs=ch2.addLineSeries({color:dark?'#5fb0d6':'#2e6f8e',lineWidth:2,autoscaleInfoProvider:function(){return {priceRange:{minValue:0,maxValue:100}}}});
+ rs.setData(v.filter(function(x){return x[5]!=null}).map(function(x){return {time:x[0]+(tf==='1d'?0:off),value:x[5]}}));
+ const L=D.limites, hi=tf==='1d'?L.hiD:L.hiL, lo=tf==='1d'?L.loD:L.loL;
+ [[hi,'#e3120b',0],[lo,'#2e6f8e',0],[50,'#888888',2]].forEach(function(z){rs.createPriceLine({price:z[0],color:z[1],lineWidth:1,lineStyle:z[2],axisLabelVisible:true})});
+ const s1=ch1.timeScale(), s2=ch2.timeScale(); let lock=false;
+ s1.subscribeVisibleLogicalRangeChange(function(r){if(r&&!lock){lock=true;s2.setVisibleLogicalRange(r);lock=false}});
+ s2.subscribeVisibleLogicalRangeChange(function(r){if(r&&!lock){lock=true;s1.setVisibleLogicalRange(r);lock=false}});
+ s1.fitContent();
 }
 function openChart(key){
- const a=D.ativos.find(function(x){return x.m+'|'+x.n===key}); if(!a)return; curA=a; curTf='D';
+ const a=D.ativos.find(function(x){return x.m+'|'+x.n===key}); if(!a)return; curA=a; curTf='1d';
  $('#cTitle').textContent=a.n+' · '+fmtP(a.p);
  $('#cSub').innerHTML=(a.e?'<b>'+ST[a.e]+'</b> · ':'')+'RSI 1D '+f1(a.r[0])+' · 4h '+f1(a.r[1])+' · 1h '+f1(a.r[2])+' · 15m '+f1(a.r[3])+' · <a href="https://www.tradingview.com/chart/?symbol='+encodeURIComponent(a.tv)+'" target="_blank" rel="noopener">abrir no TradingView</a>';
- $('#chart').showModal(); drawTV();
+ $('#chart').showModal(); drawChart();
 }
 
 /* eventos */
@@ -252,11 +274,11 @@ document.querySelector('thead').addEventListener('click',function(e){const th=e.
 $('#more').addEventListener('click',function(){shown+=300;render()});
 $('#rows').addEventListener('click',function(e){const tr=e.target.closest('tr[data-n]');if(tr)openChart(tr.dataset.n)});
 $('#chips').addEventListener('click',function(e){const b=e.target.closest('[data-n]');if(b)openChart(b.dataset.n)});
-$('#tfSeg').addEventListener('click',function(e){const b=e.target.closest('[data-tf]');if(b&&curA){curTf=b.dataset.tf;drawTV()}});
+$('#tfSeg').addEventListener('click',function(e){const b=e.target.closest('[data-tf]');if(b&&curA){curTf=b.dataset.tf;drawChart()}});
 $('#cClose').addEventListener('click',function(){$('#chart').close()});
-$('#chart').addEventListener('close',function(){$('#tv').innerHTML='';curA=null});
+$('#chart').addEventListener('close',function(){killCharts();curA=null});
 
-load(); setInterval(load,300000);
+load(); setInterval(function(){gcache={};load()},300000);
 document.addEventListener('visibilitychange',function(){if(!document.hidden)load()});
 }
 </script>
