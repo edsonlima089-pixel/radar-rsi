@@ -106,6 +106,7 @@ td.sig{text-align:left;font-size:13px}
    <button type="button" data-f="Cripto" aria-pressed="false">Cripto</button>
    <button type="button" data-f="B3" aria-pressed="false">B3</button>
    <button type="button" data-f="EUA" aria-pressed="false">EUA</button>
+   <button type="button" data-f="TradFi" aria-pressed="false">TradFi WEEX</button>
   </div>
   <input id="q" type="search" placeholder="Buscar ativo (ex.: BTC, PETR4)" aria-label="Buscar ativo">
  </div>
@@ -192,7 +193,7 @@ function render(){
  const tot=cnt.maxc+cnt.maxv+cnt.c+cnt.v, mx=cnt.maxc+cnt.maxv;
  $('#headline').textContent=tot===0?'Nenhum dos '+A.length+' ativos está em alerta agora':(mx?mx+(mx>1?' ativos':' ativo')+' em alerta máximo e '+tot+' em alerta no total, entre '+A.length:tot+(tot>1?' ativos':' ativo')+' em alerta no diário, entre '+A.length+' monitorados');
  const t=new Date(D.atualizado), mins=Math.round((Date.now()-t)/60000);
- $('#status').textContent='Última verificação às '+t.toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit'})+' de '+t.toLocaleDateString('pt-BR')+' ('+(mins<1?'agora':'há '+mins+' min')+') · '+A.filter(function(a){return a.m==='Cripto'}).length+' criptos'+(D.fonte_cripto?' da '+D.fonte_cripto:'')+', '+A.filter(function(a){return a.m==='B3'}).length+' da B3, '+A.filter(function(a){return a.m==='EUA'}).length+' dos EUA'+(mins>45?' · atenção: a verificação está atrasada':'');
+ $('#status').textContent='Última verificação às '+t.toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit'})+' de '+t.toLocaleDateString('pt-BR')+' ('+(mins<1?'agora':'há '+mins+' min')+') · '+A.filter(function(a){return a.m==='Cripto'}).length+' criptos'+(D.fonte_cripto?' da '+D.fonte_cripto:'')+', '+A.filter(function(a){return a.m==='B3'}).length+' da B3, '+A.filter(function(a){return a.m==='EUA'}).length+' dos EUA'+(A.some(function(a){return a.m==='TradFi'})?', '+A.filter(function(a){return a.m==='TradFi'}).length+' TradFi da WEEX':'')+(mins>45?' · atenção: a verificação está atrasada':'');
  // chips
  const al=A.filter(function(a){return a.e}).sort(function(a,b){return RANK[b.e]-RANK[a.e]||dist(b)-dist(a)});
  $('#chips').innerHTML=al.length?al.map(function(a){return '<button type="button" class="chip '+a.e+'" data-n="'+esc(a.m+'|'+a.n)+'"><b>'+esc(a.n)+'</b> · '+ST[a.e]+'<br>RSI 1D '+f1(a.r[0])+' · 4h '+f1(a.r[1])+' · 1h '+f1(a.r[2])+' · 15m '+f1(a.r[3])+'</button>'}).join(''):'<p class="empty">Nenhum ativo nas zonas de alerta.</p>';
@@ -212,7 +213,7 @@ function render(){
  rows.sort(function(a,b){const x=key(a),y=key(b);if(x==null&&y==null)return 0;if(x==null)return 1;if(y==null)return -1;const r=typeof x==='string'?x.localeCompare(y):x-y;return (sortAsc?r:-r)||(b.q-a.q)});
  document.querySelectorAll('th[data-s]').forEach(function(th){if(th.dataset.s===sortK)th.setAttribute('aria-sort',sortAsc?'ascending':'descending');else th.removeAttribute('aria-sort')});
  const vis=rows.slice(0,shown);
- $('#rows').innerHTML=vis.map(function(a){return '<tr data-n="'+esc(a.m+'|'+a.n)+'"><td class="sym"><b>'+esc(a.n)+'</b><span class="mk">'+esc(a.m)+'</span></td><td>'+fmtP(a.p)+'</td><td class="hide-s '+(a.v>0?'up':a.v<0?'dn':'')+'">'+(a.v==null?'–':(a.v>0?'+':'')+a.v.toLocaleString('pt-BR',{minimumFractionDigits:2,maximumFractionDigits:2})+'%')+'</td>'+a.r.map(function(x,i){return '<td>'+rCell(x,i)+'</td>'}).join('')+'<td class="sig hide-s">'+(a.e?'<span class="'+a.e+'">'+ST[a.e]+'</span>':'')+'</td></tr>'}).join('')||'<tr><td colspan="8" class="empty">Nenhum ativo neste filtro.</td></tr>';
+ $('#rows').innerHTML=vis.map(function(a){return '<tr data-n="'+esc(a.m+'|'+a.n)+'"><td class="sym"><b>'+esc(a.n)+'</b><span class="mk">'+esc(a.s||a.m)+'</span></td><td>'+fmtP(a.p)+'</td><td class="hide-s '+(a.v>0?'up':a.v<0?'dn':'')+'">'+(a.v==null?'–':(a.v>0?'+':'')+a.v.toLocaleString('pt-BR',{minimumFractionDigits:2,maximumFractionDigits:2})+'%')+'</td>'+a.r.map(function(x,i){return '<td>'+rCell(x,i)+'</td>'}).join('')+'<td class="sig hide-s">'+(a.e?'<span class="'+a.e+'">'+ST[a.e]+'</span>':'')+'</td></tr>'}).join('')||'<tr><td colspan="8" class="empty">Nenhum ativo neste filtro.</td></tr>';
  $('#moreW').hidden=rows.length<=shown;
  $('#count').textContent='Mostrando '+vis.length+' de '+rows.length+' ativos.';
  // níveis e avisos
