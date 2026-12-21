@@ -13,11 +13,13 @@
 "cripto:FORTHUSDT": "maxv",
 "cripto:HEIUSDT": "maxv",
 "cripto:HIGHUSDT": "v",
+"cripto:INITUSDT": "c",
 "cripto:KDAUSDT": "v",
 "cripto:KMDUSDT": "v",
 "cripto:LTOUSDT": "v",
 "cripto:MBOXUSDT": "v",
 "cripto:MDTUSDT": "v",
+"cripto:MOVRUSDT": "v",
 "cripto:NTRNUSDT": "v",
 "cripto:NULSUSDT": "v",
 "cripto:PNUTUSDT": "v",
@@ -29,6 +31,30 @@
 "cripto:WLFIUSDT": "v"
 },
 "historico": [
+{
+"e": "v",
+"m": "Cripto",
+"n": "MOVR",
+"r": [
+19.7,
+37.4,
+41.0,
+47.2
+],
+"t": "2026-12-21T03:37-03:00"
+},
+{
+"e": "c",
+"m": "Cripto",
+"n": "INIT",
+"r": [
+80.3,
+68.5,
+54.5,
+51.4
+],
+"t": "2026-12-21T03:37-03:00"
+},
 {
 "e": "v",
 "m": "Cripto",
