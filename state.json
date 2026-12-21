@@ -14,7 +14,6 @@
 "cripto:FORTHUSDT": "maxv",
 "cripto:HEIUSDT": "maxv",
 "cripto:HIGHUSDT": "v",
-"cripto:INITUSDT": "c",
 "cripto:KDAUSDT": "v",
 "cripto:KMDUSDT": "v",
 "cripto:LTOUSDT": "v",
@@ -406,6 +405,6 @@
 }
 ],
 "iniciado": true,
-"resumo": "2026-12-20",
+"resumo": "2026-12-21",
 "semana": "2026-52"
 }
