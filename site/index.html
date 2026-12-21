@@ -192,7 +192,7 @@ function render(){
  const tot=cnt.maxc+cnt.maxv+cnt.c+cnt.v, mx=cnt.maxc+cnt.maxv;
  $('#headline').textContent=tot===0?'Nenhum dos '+A.length+' ativos está em alerta agora':(mx?mx+(mx>1?' ativos':' ativo')+' em alerta máximo e '+tot+' em alerta no total, entre '+A.length:tot+(tot>1?' ativos':' ativo')+' em alerta no diário, entre '+A.length+' monitorados');
  const t=new Date(D.atualizado), mins=Math.round((Date.now()-t)/60000);
- $('#status').textContent='Última verificação às '+t.toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit'})+' de '+t.toLocaleDateString('pt-BR')+' ('+(mins<1?'agora':'há '+mins+' min')+') · '+A.filter(function(a){return a.m==='Cripto'}).length+' criptos, '+A.filter(function(a){return a.m==='B3'}).length+' da B3, '+A.filter(function(a){return a.m==='EUA'}).length+' dos EUA'+(mins>45?' · atenção: a verificação está atrasada':'');
+ $('#status').textContent='Última verificação às '+t.toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit'})+' de '+t.toLocaleDateString('pt-BR')+' ('+(mins<1?'agora':'há '+mins+' min')+') · '+A.filter(function(a){return a.m==='Cripto'}).length+' criptos'+(D.fonte_cripto?' da '+D.fonte_cripto:'')+', '+A.filter(function(a){return a.m==='B3'}).length+' da B3, '+A.filter(function(a){return a.m==='EUA'}).length+' dos EUA'+(mins>45?' · atenção: a verificação está atrasada':'');
  // chips
  const al=A.filter(function(a){return a.e}).sort(function(a,b){return RANK[b.e]-RANK[a.e]||dist(b)-dist(a)});
  $('#chips').innerHTML=al.length?al.map(function(a){return '<button type="button" class="chip '+a.e+'" data-n="'+esc(a.m+'|'+a.n)+'"><b>'+esc(a.n)+'</b> · '+ST[a.e]+'<br>RSI 1D '+f1(a.r[0])+' · 4h '+f1(a.r[1])+' · 1h '+f1(a.r[2])+' · 15m '+f1(a.r[3])+'</button>'}).join(''):'<p class="empty">Nenhum ativo nas zonas de alerta.</p>';
@@ -261,7 +261,7 @@ async function drawChart(){
 function openChart(key){
  const a=D.ativos.find(function(x){return x.m+'|'+x.n===key}); if(!a)return; curA=a; curTf='1d';
  $('#cTitle').textContent=a.n+' · '+fmtP(a.p);
- $('#cSub').innerHTML=(a.e?'<b>'+ST[a.e]+'</b> · ':'')+'RSI 1D '+f1(a.r[0])+' · 4h '+f1(a.r[1])+' · 1h '+f1(a.r[2])+' · 15m '+f1(a.r[3])+' · <a href="https://www.tradingview.com/chart/?symbol='+encodeURIComponent(a.tv)+'" target="_blank" rel="noopener">abrir no TradingView</a>';
+ $('#cSub').innerHTML=(a.e?'<b>'+ST[a.e]+'</b> · ':'')+'RSI 1D '+f1(a.r[0])+' · 4h '+f1(a.r[1])+' · 1h '+f1(a.r[2])+' · 15m '+f1(a.r[3])+' · <a href="'+esc(a.l&&a.l.indexOf('https://')===0?a.l:'https://www.tradingview.com/chart/?symbol='+encodeURIComponent(a.tv))+'" target="_blank" rel="noopener">'+(a.l&&a.l.indexOf('weex.com')>0?'abrir na WEEX':'abrir no TradingView')+'</a>';
  $('#chart').showModal(); drawChart();
 }
 
