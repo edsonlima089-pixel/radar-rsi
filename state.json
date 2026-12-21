@@ -1,8 +1,7 @@
 {
 "alertas": {
 "cripto:HOMEUSDT": "maxc",
-"cripto:WLFIUSDT": "v",
-"tradfi:RBLXUSDT": "maxc"
+"cripto:WLFIUSDT": "v"
 },
 "historico": [
 {
