@@ -12,6 +12,7 @@
 "cripto:DENTUSDT": "v",
 "cripto:FIOUSDT": "v",
 "cripto:FORTHUSDT": "maxv",
+"cripto:GLMRUSDT": "v",
 "cripto:HEIUSDT": "maxv",
 "cripto:HIGHUSDT": "v",
 "cripto:HOMEUSDT": "maxc",
@@ -32,6 +33,18 @@
 "cripto:WLFIUSDT": "v"
 },
 "historico": [
+{
+"e": "v",
+"m": "Cripto",
+"n": "GLMR",
+"r": [
+19.9,
+26.0,
+27.1,
+43.9
+],
+"t": "2026-12-21T11:14-03:00"
+},
 {
 "e": "maxc",
 "m": "Cripto",
