@@ -6,6 +6,7 @@
 "cripto:ATAUSDT": "v",
 "cripto:BETAUSDT": "maxv",
 "cripto:BIFIUSDT": "v",
+"cripto:BTTCUSDT": "maxc",
 "cripto:COMBOUSDT": "v",
 "cripto:COSUSDT": "v",
 "cripto:DENTUSDT": "v",
@@ -31,6 +32,18 @@
 "cripto:WLFIUSDT": "v"
 },
 "historico": [
+{
+"e": "maxc",
+"m": "Cripto",
+"n": "BTTC",
+"r": [
+80.3,
+95.6,
+95.4,
+99.8
+],
+"t": "2026-12-21T08:28-03:00"
+},
 {
 "e": "v",
 "m": "Cripto",
