@@ -190,6 +190,10 @@ def wx(path, params):
     raise RuntimeError(last)
 
 
+TIPO_PT = {"Stocks": "Ação", "Indices": "Índice/ETF", "Metals": "Metal", "Forex": "Forex",
+           "Commodities": "Commodity", "Pre-IPO": "Pré-IPO"}
+
+
 def norm_crypto(s):
     s = "".join(ch for ch in s.upper() if ch.isalnum())
     return s if s.endswith("USDT") else s + "USDT"
@@ -210,19 +214,26 @@ def crypto_exchange(fonte):
     tick = api("ticker/24hr", {})
     if isinstance(tick, dict):
         tick = tick.get("data") or []
-    base = {}
+    base, tipo = {}, {}
     if fonte == "weex":
         info = api("exchangeInfo", {})
-        base = {s["symbol"]: s.get("baseAsset") or s["symbol"][:-4] for s in info.get("symbols", [])
-                if s.get("contractType") == "PERPETUAL" and s.get("quoteAsset") == "USDT"}
+        aceitos = {"PERPETUAL"} | ({"TRADIFI_PERPETUAL"} if C("weex_tradfi", True) else set())
+        for s in info.get("symbols", []):
+            if s.get("contractType") in aceitos and s.get("quoteAsset") == "USDT":
+                base[s["symbol"]] = s.get("baseAsset") or s["symbol"][:-4]
+                if s["contractType"] == "TRADIFI_PERPETUAL":
+                    tipo[s["symbol"]] = TIPO_PT.get(s.get("underlyingType"), s.get("underlyingType") or "TradFi")
         tick = [t for t in tick if t.get("symbol") in base]
     by_sym = {t["symbol"]: t for t in tick}
     fora = {norm_crypto(s) for s in C("cripto_excluir", [])}
-    ok = [t for t in tick if t["symbol"].endswith("USDT") and t["symbol"][:-4] not in STABLES
-          and t["symbol"] not in fora and float(t.get("count", 1)) > 0 and float(t["lastPrice"]) > 0
-          and not is_stable(t)]
+    ok = [t for t in tick if t["symbol"].endswith("USDT") and t["symbol"] not in fora
+          and float(t.get("count", 1)) > 0 and float(t["lastPrice"]) > 0
+          and (t["symbol"] in tipo or (t["symbol"][:-4] not in STABLES and not is_stable(t)))]
     ok.sort(key=lambda t: float(t["quoteVolume"]), reverse=True)
-    want = [t["symbol"] for t in ok[: int(C("cripto_top_volume", 1000))]]
+    want = [t["symbol"] for t in ok[: int(C("cripto_top_volume", 2000))]]
+
+    def idf(sym):
+        return ("tradfi:" if sym in tipo else "cripto:") + sym
     errs = []
     for s in C("cripto_extras", []):
         s = norm_crypto(s)
@@ -230,21 +241,23 @@ def crypto_exchange(fonte):
             errs.append(f"{s}: par não existe na {fonte.upper()}")
         elif s not in want:
             want.append(s)
-    TENTADOS.update("cripto:" + s for s in want)
+    TENTADOS.update(idf(s) for s in want)
     mult = 100.0 if fonte == "weex" else 1.0
 
     def one(sym):
         r, g = {}, {}
         for tf in TFS:
             ks = api("klines", {"symbol": sym, "interval": tf, "limit": 250})
-            cs = [[k[0] // 1000, float(k[1]), float(k[2]), float(k[3]), float(k[4])] for k in ks]
+            cs = sorted({int(k[0]) // 1000: [int(k[0]) // 1000, float(k[1]), float(k[2]), float(k[3]), float(k[4])]
+                         for k in ks}.values())
             r[tf] = rsi([x[4] for x in cs])
             g[tf] = pack(cs)
         t = by_sym[sym]
         nome = base.get(sym) or sym[:-4]
         link = ("https://www.weex.com/pt/futures/" + nome + "-USDT" if fonte == "weex"
                 else "https://www.tradingview.com/chart/?symbol=BINANCE%3A" + sym)
-        return {"id": "cripto:" + sym, "nome": nome, "mercado": "Cripto", "tv": "BINANCE:" + sym, "link": link,
+        return {"id": idf(sym), "nome": nome, "mercado": "TradFi" if sym in tipo else "Cripto",
+                "sub": tipo.get(sym, ""), "tv": "BINANCE:" + sym, "link": link,
                 "preco": float(t["lastPrice"]), "var": float(t["priceChangePercent"]) * mult,
                 "vol": float(t["quoteVolume"]), "rsi": r, "graf": g}
 
@@ -401,12 +414,16 @@ RANK = {"maxc": 2, "maxv": 2, "c": 1, "v": 1}
 
 def card(a):
     link = a.get("link") or "https://www.tradingview.com/chart/?symbol=" + a["tv"].replace(":", "%3A")
-    return (f"{TITULO[a['estado']]}\n{a['nome']} ({a['mercado']}) · {preco_txt(a['preco'])}\n"
+    return (f"{TITULO[a['estado']]}\n{a['nome']} ({mercado_txt(a)}) · {preco_txt(a['preco'])}\n"
             f"RSI {rsi_line(a['rsi'])}\n{link}")
 
 
+def mercado_txt(a):
+    return f"{a['sub']} WEEX" if a.get("sub") else a["mercado"]
+
+
 def linha_curta(a):
-    return f"• {a['nome']} ({a['mercado']}) RSI 1D {num(a['rsi']['1d'], 1)}"
+    return f"• {a['nome']} ({mercado_txt(a)}) RSI 1D {num(a['rsi']['1d'], 1)}"
 
 
 def arquivo(x):
@@ -538,7 +555,7 @@ def main():
         "atualizado": agora.isoformat(timespec="seconds"),
         "fonte_cripto": {"weex": "WEEX", "binance": "Binance"}.get(fonte_ok, "Yahoo"),
         "limites": {"hiD": HI_D, "loD": LO_D, "hiL": HI_L, "loL": LO_L},
-        "ativos": [{"n": x["nome"], "m": x["mercado"], "tv": x["tv"], "l": x.get("link", ""), "p": sig(x["preco"]),
+        "ativos": [{"n": x["nome"], "m": x["mercado"], "s": x.get("sub", ""), "tv": x["tv"], "l": x.get("link", ""), "p": sig(x["preco"]),
                     "v": None if x["var"] is None else round(x["var"], 2), "q": round(x.get("vol") or 0),
                     "r": [r1(x["rsi"].get(t)) for t in TFS], "e": x["estado"]} for x in ativos],
         "historico": hist[:150],
