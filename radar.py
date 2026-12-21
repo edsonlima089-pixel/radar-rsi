@@ -158,6 +158,38 @@ def bn(path, params):
     raise RuntimeError(last)
 
 
+WEEX = "https://api-contract.weex.com/capi/v3/market/"
+_wlock = threading.Lock()
+_wnext = [0.0]
+TENTADOS = set()
+
+
+def wx(path, params):
+    last = "sem resposta"
+    for _ in range(3):
+        with _wlock:
+            now = time.monotonic()
+            t = max(now, _wnext[0])
+            _wnext[0] = t + 1.0 / float(C("weex_consultas_por_segundo", 25))
+        if t > now:
+            time.sleep(t - now)
+        try:
+            r = HTTP.get(WEEX + path, params=params, timeout=20)
+        except requests.RequestException as e:
+            last = str(e)
+            time.sleep(1)
+            continue
+        if r.status_code == 200:
+            return r.json()
+        if r.status_code in (418, 429):
+            time.sleep(12)
+            last = f"limite da WEEX (HTTP {r.status_code})"
+            continue
+        last = f"HTTP {r.status_code} {r.text[:120]}"
+        break
+    raise RuntimeError(last)
+
+
 def norm_crypto(s):
     s = "".join(ch for ch in s.upper() if ch.isalnum())
     return s if s.endswith("USDT") else s + "USDT"
@@ -172,33 +204,48 @@ def is_stable(t):
     return 0.97 < p < 1.03 and h - l < 0.012
 
 
-def crypto_binance():
-    tick = bn("ticker/24hr", {})
+def crypto_exchange(fonte):
+    """Criptos da WEEX (contratos perpétuos em USDT) ou da Binance (à vista em USDT)."""
+    api = wx if fonte == "weex" else bn
+    tick = api("ticker/24hr", {})
+    if isinstance(tick, dict):
+        tick = tick.get("data") or []
+    base = {}
+    if fonte == "weex":
+        info = api("exchangeInfo", {})
+        base = {s["symbol"]: s.get("baseAsset") or s["symbol"][:-4] for s in info.get("symbols", [])
+                if s.get("contractType") == "PERPETUAL" and s.get("quoteAsset") == "USDT"}
+        tick = [t for t in tick if t.get("symbol") in base]
     by_sym = {t["symbol"]: t for t in tick}
     fora = {norm_crypto(s) for s in C("cripto_excluir", [])}
     ok = [t for t in tick if t["symbol"].endswith("USDT") and t["symbol"][:-4] not in STABLES
-          and t["symbol"] not in fora and float(t.get("count", 0)) > 0 and float(t["lastPrice"]) > 0
+          and t["symbol"] not in fora and float(t.get("count", 1)) > 0 and float(t["lastPrice"]) > 0
           and not is_stable(t)]
     ok.sort(key=lambda t: float(t["quoteVolume"]), reverse=True)
-    want = [t["symbol"] for t in ok[: int(C("cripto_top_volume", 400))]]
+    want = [t["symbol"] for t in ok[: int(C("cripto_top_volume", 1000))]]
     errs = []
     for s in C("cripto_extras", []):
         s = norm_crypto(s)
         if s not in by_sym:
-            errs.append(f"{s}: par não existe na Binance")
+            errs.append(f"{s}: par não existe na {fonte.upper()}")
         elif s not in want:
             want.append(s)
+    TENTADOS.update("cripto:" + s for s in want)
+    mult = 100.0 if fonte == "weex" else 1.0
 
     def one(sym):
         r, g = {}, {}
         for tf in TFS:
-            ks = bn("klines", {"symbol": sym, "interval": tf, "limit": 250})
+            ks = api("klines", {"symbol": sym, "interval": tf, "limit": 250})
             cs = [[k[0] // 1000, float(k[1]), float(k[2]), float(k[3]), float(k[4])] for k in ks]
             r[tf] = rsi([x[4] for x in cs])
             g[tf] = pack(cs)
         t = by_sym[sym]
-        return {"id": "cripto:" + sym, "nome": sym[:-4], "mercado": "Cripto", "tv": "BINANCE:" + sym,
-                "preco": float(t["lastPrice"]), "var": float(t["priceChangePercent"]),
+        nome = base.get(sym) or sym[:-4]
+        link = ("https://www.weex.com/pt/futures/" + nome + "-USDT" if fonte == "weex"
+                else "https://www.tradingview.com/chart/?symbol=BINANCE%3A" + sym)
+        return {"id": "cripto:" + sym, "nome": nome, "mercado": "Cripto", "tv": "BINANCE:" + sym, "link": link,
+                "preco": float(t["lastPrice"]), "var": float(t["priceChangePercent"]) * mult,
                 "vol": float(t["quoteVolume"]), "rsi": r, "graf": g}
 
     out = []
@@ -267,6 +314,7 @@ def yahoo(items):
             time.sleep(1)
         return res
 
+    TENTADOS.update(f"{i['mercado']}:{i['nome']}" for i in items)
     d, h, m = dl("1y", "1d"), dl("60d", "1h"), dl("10d", "15m")
     out, errs = [], []
     for it in items:
@@ -280,7 +328,8 @@ def yahoo(items):
         preco = cs["1d"][-1][4]
         var = (preco / cs["1d"][-2][4] - 1) * 100 if len(cs["1d"]) > 1 else None
         out.append({"id": f"{it['mercado']}:{it['nome']}", "nome": it["nome"], "mercado": it["mercado"],
-                    "tv": it["tv"], "preco": preco, "var": var, "vol": 0, "rsi": r,
+                    "tv": it["tv"], "link": "https://www.tradingview.com/chart/?symbol=" + it["tv"].replace(":", "%3A"),
+                    "preco": preco, "var": var, "vol": 0, "rsi": r,
                     "graf": {tf: pack(cs[tf]) for tf in TFS}})
     return out, errs
 
@@ -351,7 +400,7 @@ RANK = {"maxc": 2, "maxv": 2, "c": 1, "v": 1}
 
 
 def card(a):
-    link = "https://www.tradingview.com/chart/?symbol=" + a["tv"].replace(":", "%3A")
+    link = a.get("link") or "https://www.tradingview.com/chart/?symbol=" + a["tv"].replace(":", "%3A")
     return (f"{TITULO[a['estado']]}\n{a['nome']} ({a['mercado']}) · {preco_txt(a['preco'])}\n"
             f"RSI {rsi_line(a['rsi'])}\n{link}")
 
@@ -384,17 +433,23 @@ def main():
     ativos, erros = [], []
     agora = dt.datetime.now(BRT)
 
-    try:
-        a, e = crypto_binance()
-        ativos += a
-        erros += e
-        st.pop("binance_bloqueada", None)
-    except Exception as e:  # noqa: BLE001
-        erros.append(f"Binance: {e}")
-        if not st.get("binance_bloqueada"):
-            send(f"Radar RSI: a Binance recusou o servidor ({str(e)[:100]}). "
-                 "Passei a usar a lista de criptos reserva do Yahoo (config.json).")
-            st["binance_bloqueada"] = True
+    fontes = [C("cripto_fonte", "weex")] + ["binance"]
+    fontes = list(dict.fromkeys(f.lower() for f in fontes))
+    fonte_ok = ""
+    for fonte in fontes:
+        try:
+            a, e = crypto_exchange(fonte)
+            ativos += a
+            erros += e
+            fonte_ok = fonte
+            st.pop(fonte + "_bloqueada", None)
+            break
+        except Exception as e:  # noqa: BLE001
+            erros.append(f"{fonte.upper()}: {e}")
+            if not st.get(fonte + "_bloqueada"):
+                send(f"Radar RSI: a {fonte.upper()} recusou o servidor ({str(e)[:100]}). Tentando outra fonte de criptos.")
+                st[fonte + "_bloqueada"] = True
+    if not fonte_ok:
         reserva = [{"nome": s.replace("-USD", ""), "mercado": "Cripto", "yahoo": s,
                     "tv": "BINANCE:" + s.replace("-USD", "USDT")} for s in C("cripto_reserva_yahoo", [])]
         a, e = yahoo(reserva)
@@ -407,7 +462,7 @@ def main():
 
     # estados e novos alertas
     ids = {x["id"] for x in ativos}
-    novos = {k: v for k, v in prev.items() if k not in ids}  # sem dados agora: mantém
+    novos = {k: v for k, v in prev.items() if k not in ids and k in TENTADOS}  # sem dados agora: mantém
     disparar = []
     for x in ativos:
         s = state_of(x["rsi"])
@@ -481,8 +536,9 @@ def main():
     # dados do site
     dados = {
         "atualizado": agora.isoformat(timespec="seconds"),
+        "fonte_cripto": {"weex": "WEEX", "binance": "Binance"}.get(fonte_ok, "Yahoo"),
         "limites": {"hiD": HI_D, "loD": LO_D, "hiL": HI_L, "loL": LO_L},
-        "ativos": [{"n": x["nome"], "m": x["mercado"], "tv": x["tv"], "p": sig(x["preco"]),
+        "ativos": [{"n": x["nome"], "m": x["mercado"], "tv": x["tv"], "l": x.get("link", ""), "p": sig(x["preco"]),
                     "v": None if x["var"] is None else round(x["var"], 2), "q": round(x.get("vol") or 0),
                     "r": [r1(x["rsi"].get(t)) for t in TFS], "e": x["estado"]} for x in ativos],
         "historico": hist[:150],
