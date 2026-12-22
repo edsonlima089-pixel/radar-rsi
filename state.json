@@ -1,8 +1,21 @@
 {
 "alertas": {
+"cripto:HOMEUSDT": "c",
 "cripto:WLFIUSDT": "v"
 },
 "historico": [
+{
+"e": "c",
+"m": "Cripto",
+"n": "HOME",
+"r": [
+80.9,
+81.8,
+66.6,
+58.4
+],
+"t": "2026-12-22T00:15-03:00"
+},
 {
 "e": "maxv",
 "m": "Cripto",
