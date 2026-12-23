@@ -14,6 +14,8 @@
   "telegram_alertas_normais": true,
   "resumo_diario_hora": 9,
   "binance_consultas_por_segundo": 18,
-  "weex_consultas_por_segundo": 25,
+  "weex_consultas_por_segundo": 40,
+  "conexoes_paralelas": 12,
+  "intervalo_minutos": 15,
   "cripto_reserva_yahoo": ["BTC-USD", "ETH-USD", "BNB-USD", "SOL-USD", "XRP-USD", "DOGE-USD", "ADA-USD", "TRX-USD", "AVAX-USD", "LINK-USD", "DOT-USD", "LTC-USD", "BCH-USD", "XLM-USD", "SHIB-USD", "UNI7083-USD", "NEAR-USD", "APT21794-USD", "SUI20947-USD", "PEPE24478-USD"]
 }

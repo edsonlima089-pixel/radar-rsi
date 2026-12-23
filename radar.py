@@ -170,7 +170,7 @@ def wx(path, params):
         with _wlock:
             now = time.monotonic()
             t = max(now, _wnext[0])
-            _wnext[0] = t + 1.0 / float(C("weex_consultas_por_segundo", 25))
+            _wnext[0] = t + 1.0 / float(C("weex_consultas_por_segundo", 40))
         if t > now:
             time.sleep(t - now)
         try:
@@ -262,7 +262,7 @@ def crypto_exchange(fonte):
                 "vol": float(t["quoteVolume"]), "rsi": r, "graf": g}
 
     out = []
-    with ThreadPoolExecutor(8) as ex:
+    with ThreadPoolExecutor(int(C("conexoes_paralelas", 12))) as ex:
         futs = [(s, ex.submit(one, s)) for s in want]
         for s, f in futs:
             try:
@@ -554,6 +554,7 @@ def main():
     dados = {
         "atualizado": agora.isoformat(timespec="seconds"),
         "fonte_cripto": {"weex": "WEEX", "binance": "Binance"}.get(fonte_ok, "Yahoo"),
+        "intervalo": int(C("intervalo_minutos", 15)),
         "limites": {"hiD": HI_D, "loD": LO_D, "hiL": HI_L, "loL": LO_L},
         "ativos": [{"n": x["nome"], "m": x["mercado"], "s": x.get("sub", ""), "tv": x["tv"], "l": x.get("link", ""), "p": sig(x["preco"]),
                     "v": None if x["var"] is None else round(x["var"], 2), "q": round(x.get("vol") or 0),
