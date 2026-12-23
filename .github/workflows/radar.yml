@@ -9,6 +9,7 @@ permissions:
   contents: write
   pages: write
   id-token: write
+  actions: write
 
 concurrency:
   group: radar-rsi
@@ -17,11 +18,13 @@ concurrency:
 jobs:
   radar:
     runs-on: ubuntu-latest
-    timeout-minutes: 14
+    timeout-minutes: 30
     environment:
       name: github-pages
       url: ${{ steps.site.outputs.page_url }}
     steps:
+      - name: Marcar o início
+        run: echo "INICIO=$(date +%s)" >> "$GITHUB_ENV"
       - uses: actions/checkout@v5
       - uses: actions/setup-python@v6
         with:
@@ -47,3 +50,13 @@ jobs:
       - name: Publicar o site
         id: site
         uses: actions/deploy-pages@v4
+      - name: Agendar a próxima verificação
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          INTERVALO=$(python3 -c "import json;print(int(json.load(open('config.json')).get('intervalo_minutos',15)))" || echo 15)
+          if [ "$INTERVALO" -le 0 ]; then echo "Encadeamento desligado"; exit 0; fi
+          ESPERA=$(( INICIO + INTERVALO*60 - 75 - $(date +%s) ))
+          if [ "$ESPERA" -gt 0 ]; then echo "Aguardando $ESPERA s"; sleep "$ESPERA"; fi
+          gh workflow run radar.yml --ref main -R "${{ github.repository }}" || echo "Não consegui agendar; o agendamento do GitHub assume"
