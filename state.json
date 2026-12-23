@@ -1,8 +1,21 @@
 {
 "alertas": {
+"cripto:DIAUSDT": "maxc",
 "cripto:WLFIUSDT": "v"
 },
 "historico": [
+{
+"e": "maxc",
+"m": "Cripto",
+"n": "DIA",
+"r": [
+87.3,
+94.5,
+96.9,
+90.2
+],
+"t": "2026-12-23T04:39-03:00"
+},
 {
 "e": "c",
 "m": "Cripto",
