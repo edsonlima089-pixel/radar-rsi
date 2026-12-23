@@ -1,8 +1,21 @@
 {
 "alertas": {
-"cripto:DIAUSDT": "c"
+"cripto:DIAUSDT": "c",
+"cripto:HOMEUSDT": "c"
 },
 "historico": [
+{
+"e": "c",
+"m": "Cripto",
+"n": "HOME",
+"r": [
+82.7,
+70.6,
+58.9,
+59.2
+],
+"t": "2026-12-23T10:41-03:00"
+},
 {
 "e": "c",
 "m": "Cripto",
