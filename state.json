@@ -1,7 +1,5 @@
 {
-"alertas": {
-"cripto:DIAUSDT": "maxc"
-},
+"alertas": {},
 "historico": [
 {
 "e": "c",
