@@ -1,8 +1,7 @@
 {
 "alertas": {
 "cripto:DIAUSDT": "maxc",
-"cripto:HOMEUSDT": "c",
-"cripto:WLFIUSDT": "v"
+"cripto:HOMEUSDT": "c"
 },
 "historico": [
 {
