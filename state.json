@@ -1,6 +1,20 @@
 {
-"alertas": {},
+"alertas": {
+"cripto:HOMEUSDT": "c"
+},
 "historico": [
+{
+"e": "c",
+"m": "Cripto",
+"n": "HOME",
+"r": [
+82.9,
+67.1,
+53.7,
+54.2
+],
+"t": "2026-12-24T09:09-03:00"
+},
 {
 "e": "c",
 "m": "Cripto",
@@ -2463,6 +2477,6 @@
 }
 ],
 "iniciado": true,
-"resumo": "2026-12-23",
+"resumo": "2026-12-24",
 "semana": "2026-52"
 }
