@@ -1,7 +1,6 @@
 {
 "alertas": {
 "cripto:CATIUSDT": "maxc",
-"cripto:GWEIUSDT": "maxc",
 "cripto:HOMEUSDT": "c",
 "tradfi:ANDURILUSDT": "c"
 },
