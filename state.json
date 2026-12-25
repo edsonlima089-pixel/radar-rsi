@@ -1,7 +1,6 @@
 {
 "alertas": {
-"cripto:HOMEUSDT": "c",
-"tradfi:ANDURILUSDT": "c"
+"cripto:HOMEUSDT": "c"
 },
 "historico": [
 {
