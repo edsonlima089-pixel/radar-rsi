@@ -1,8 +1,21 @@
 {
 "alertas": {
-"cripto:HOMEUSDT": "c"
+"cripto:HOMEUSDT": "c",
+"tradfi:ANDURILUSDT": "c"
 },
 "historico": [
+{
+"e": "c",
+"m": "TradFi",
+"n": "ANDURIL",
+"r": [
+81.1,
+79.6,
+65.0,
+56.5
+],
+"t": "2026-12-25T05:48-03:00"
+},
 {
 "e": "c",
 "m": "Cripto",
