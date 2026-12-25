@@ -1,6 +1,20 @@
 {
-"alertas": {},
+"alertas": {
+"tradfi:ANDURILUSDT": "c"
+},
 "historico": [
+{
+"e": "c",
+"m": "TradFi",
+"n": "ANDURIL",
+"r": [
+80.8,
+84.7,
+63.5,
+54.3
+],
+"t": "2026-12-25T04:10-03:00"
+},
 {
 "e": "c",
 "m": "TradFi",
