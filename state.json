@@ -1,7 +1,5 @@
 {
-"alertas": {
-"tradfi:ANDURILUSDT": "c"
-},
+"alertas": {},
 "historico": [
 {
 "e": "c",
