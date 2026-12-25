@@ -2,10 +2,23 @@
 "alertas": {
 "cripto:BIRBUSDT": "maxc",
 "cripto:CATIUSDT": "maxc",
+"cripto:GWEIUSDT": "maxc",
 "cripto:HOMEUSDT": "c",
 "tradfi:ANDURILUSDT": "c"
 },
 "historico": [
+{
+"e": "maxc",
+"m": "Cripto",
+"n": "GWEI",
+"r": [
+81.3,
+87.8,
+79.4,
+77.7
+],
+"t": "2026-12-25T13:18-03:00"
+},
 {
 "e": "c",
 "m": "TradFi",
