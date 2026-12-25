@@ -1,10 +1,22 @@
 {
 "alertas": {
-"cripto:BIRBUSDT": "c",
+"cripto:BIRBUSDT": "maxc",
 "cripto:HOMEUSDT": "c",
 "tradfi:ANDURILUSDT": "c"
 },
 "historico": [
+{
+"e": "maxc",
+"m": "Cripto",
+"n": "BIRB",
+"r": [
+80.9,
+73.8,
+71.5,
+70.6
+],
+"t": "2026-12-25T09:46-03:00"
+},
 {
 "e": "c",
 "m": "Cripto",
