@@ -41,6 +41,9 @@ HI_L = float(C("4h_1h_15m_sobrecompra_acima_de", 70))
 LO_L = float(C("4h_1h_15m_sobrevenda_abaixo_de", 30))
 TG_TOKEN = os.environ.get("TELEGRAM_TOKEN", "").strip()
 TG_CHAT = os.environ.get("TELEGRAM_CHAT_ID", "").strip()
+WA_PHONE = os.environ.get("WHATSAPP_PHONE", "").strip()
+WA_KEY = os.environ.get("WHATSAPP_APIKEY", "").strip()
+WA_FILA = []
 
 HTTP = requests.Session()
 HTTP.headers["User-Agent"] = "radar-rsi/2.0"
@@ -363,8 +366,40 @@ def stock_items():
     return items
 
 
+# ---------------------------------------------------------------- WhatsApp (CallMeBot)
+def wa_guardar(text, maximo=False):
+    """Guarda a mensagem; no fim da verificação tudo vai junto para o WhatsApp."""
+    nivel = str(C("whatsapp_alertas", "todos")).lower()
+    if WA_PHONE and WA_KEY and nivel != "nenhum" and (nivel == "todos" or maximo):
+        WA_FILA.append(text)
+
+
+def wa_enviar():
+    if not WA_FILA:
+        return
+    blocos, atual = [], ""
+    for t in WA_FILA:
+        t = t[:1400]
+        if atual and len(atual) + len(t) + 2 > 1400:
+            blocos.append(atual)
+            atual = ""
+        atual = (atual + "\n\n" + t) if atual else t
+    if atual:
+        blocos.append(atual)
+    for b in blocos[: int(C("whatsapp_max_mensagens", 6))]:
+        try:
+            r = HTTP.get("https://api.callmebot.com/whatsapp.php",
+                         params={"phone": WA_PHONE, "text": b, "apikey": WA_KEY}, timeout=30)
+            if r.status_code != 200:
+                print("WhatsApp recusou:", r.status_code, r.text[:200])
+        except requests.RequestException as e:
+            print("WhatsApp falhou:", e)
+        time.sleep(4)
+
+
 # ---------------------------------------------------------------- Telegram
-def send(text):
+def send(text, maximo=False):
+    wa_guardar(text, maximo)
     if not (TG_TOKEN and TG_CHAT):
         print("[Telegram não configurado]\n" + text)
         return False
@@ -501,7 +536,7 @@ def main():
     normais = [x for x in disparar if not x["estado"].startswith("max")]
     enviados = []
     for x in maximos:
-        if send(card(x)):
+        if send(card(x), True):
             novos[x["id"]] = x["estado"]
             enviados.append(x)
     if normais and C("telegram_alertas_normais", True):
@@ -541,9 +576,14 @@ def main():
             txt += "\nNenhum ativo nas zonas de alerta agora."
         if C("endereco_do_site", ""):
             txt += "\nSite: " + C("endereco_do_site", "")
-        if send(txt):
+        if send(txt, True):
             st["resumo"] = hoje
 
+    if WA_PHONE and WA_KEY and not st.get("wa_iniciado"):
+        WA_FILA.insert(0, f"Radar RSI ligado no WhatsApp. Monitorando {len(ativos)} ativos a cada "
+                          f"{C('intervalo_minutos', 15)} minutos. Site: {C('endereco_do_site', '')}")
+        st["wa_iniciado"] = True
+    wa_enviar()
     st["alertas"] = novos
     st["historico"] = hist
     st["semana"] = "%d-%02d" % agora.isocalendar()[:2]  # mantém o repositório ativo
