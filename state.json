@@ -1,6 +1,20 @@
 {
-"alertas": {},
+"alertas": {
+"cripto:GWEIUSDT": "c"
+},
 "historico": [
+{
+"e": "c",
+"m": "Cripto",
+"n": "GWEI",
+"r": [
+80.9,
+75.8,
+56.4,
+55.5
+],
+"t": "2026-12-26T12:12-03:00"
+},
 {
 "e": "c",
 "m": "Cripto",
