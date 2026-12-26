@@ -1,6 +1,20 @@
 {
-"alertas": {},
+"alertas": {
+"cripto:HOMEUSDT": "c"
+},
 "historico": [
+{
+"e": "c",
+"m": "Cripto",
+"n": "HOME",
+"r": [
+80.2,
+63.1,
+48.6,
+35.2
+],
+"t": "2026-12-25T23:21-03:00"
+},
 {
 "e": "c",
 "m": "TradFi",
