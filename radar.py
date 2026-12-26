@@ -43,7 +43,14 @@ TG_TOKEN = os.environ.get("TELEGRAM_TOKEN", "").strip()
 TG_CHAT = os.environ.get("TELEGRAM_CHAT_ID", "").strip()
 WA_PHONE = os.environ.get("WHATSAPP_PHONE", "").strip()
 WA_KEY = os.environ.get("WHATSAPP_APIKEY", "").strip()
+GA_URL = (os.environ.get("GREENAPI_URL", "").strip() or "https://api.greenapi.com").rstrip("/")
+GA_ID = os.environ.get("GREENAPI_ID", "").strip()
+GA_TOKEN = os.environ.get("GREENAPI_TOKEN", "").strip()
 WA_FILA = []
+
+
+def wa_ativo():
+    return bool(WA_PHONE and ((GA_ID and GA_TOKEN) or WA_KEY))
 
 HTTP = requests.Session()
 HTTP.headers["User-Agent"] = "radar-rsi/2.0"
@@ -370,17 +377,18 @@ def stock_items():
 def wa_guardar(text, maximo=False):
     """Guarda a mensagem; no fim da verificação tudo vai junto para o WhatsApp."""
     nivel = str(C("whatsapp_alertas", "todos")).lower()
-    if WA_PHONE and WA_KEY and nivel != "nenhum" and (nivel == "todos" or maximo):
+    if wa_ativo() and nivel != "nenhum" and (nivel == "todos" or maximo):
         WA_FILA.append(text)
 
 
 def wa_enviar():
     if not WA_FILA:
         return
+    limite = 3500 if GA_ID else 1400
     blocos, atual = [], ""
     for t in WA_FILA:
-        t = t[:1400]
-        if atual and len(atual) + len(t) + 2 > 1400:
+        t = t[:limite]
+        if atual and len(atual) + len(t) + 2 > limite:
             blocos.append(atual)
             atual = ""
         atual = (atual + "\n\n" + t) if atual else t
@@ -388,8 +396,13 @@ def wa_enviar():
         blocos.append(atual)
     for b in blocos[: int(C("whatsapp_max_mensagens", 6))]:
         try:
-            r = HTTP.get("https://api.callmebot.com/whatsapp.php",
-                         params={"phone": WA_PHONE, "text": b, "apikey": WA_KEY}, timeout=30)
+            if GA_ID and GA_TOKEN:  # GREEN-API
+                numero = "".join(ch for ch in WA_PHONE if ch.isdigit())
+                r = HTTP.post(f"{GA_URL}/waInstance{GA_ID}/sendMessage/{GA_TOKEN}",
+                              json={"chatId": numero + "@c.us", "message": b, "linkPreview": False}, timeout=30)
+            else:  # CallMeBot
+                r = HTTP.get("https://api.callmebot.com/whatsapp.php",
+                             params={"phone": WA_PHONE, "text": b, "apikey": WA_KEY}, timeout=30)
             if r.status_code != 200:
                 print("WhatsApp recusou:", r.status_code, r.text[:200])
         except requests.RequestException as e:
@@ -579,7 +592,7 @@ def main():
         if send(txt, True):
             st["resumo"] = hoje
 
-    if WA_PHONE and WA_KEY and not st.get("wa_iniciado"):
+    if wa_ativo() and not st.get("wa_iniciado"):
         WA_FILA.insert(0, f"Radar RSI ligado no WhatsApp. Monitorando {len(ativos)} ativos a cada "
                           f"{C('intervalo_minutos', 15)} minutos. Site: {C('endereco_do_site', '')}")
         st["wa_iniciado"] = True
