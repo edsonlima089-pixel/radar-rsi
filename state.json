@@ -1,8 +1,6 @@
 {
 "alertas": {
-"cripto:LMWRUSDT": "maxc",
-"cripto:MAGMAUSDT": "maxc",
-"tradfi:ANDURILUSDT": "c"
+"cripto:MAGMAUSDT": "maxc"
 },
 "historico": [
 {
