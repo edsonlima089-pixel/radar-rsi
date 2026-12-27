@@ -1,9 +1,22 @@
 {
 "alertas": {
+"cripto:LMWRUSDT": "maxc",
 "cripto:MAGMAUSDT": "maxc",
 "tradfi:ANDURILUSDT": "c"
 },
 "historico": [
+{
+"e": "maxc",
+"m": "Cripto",
+"n": "LMWR",
+"r": [
+80.4,
+93.6,
+97.5,
+99.0
+],
+"t": "2026-12-27T11:07-03:00"
+},
 {
 "e": "c",
 "m": "TradFi",
