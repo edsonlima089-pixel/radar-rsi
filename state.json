@@ -2,7 +2,8 @@
 "alertas": {
 "cripto:HOMEUSDT": "maxc",
 "cripto:MAGMAUSDT": "maxc",
-"tradfi:ANDURILUSDT": "c"
+"tradfi:ANDURILUSDT": "c",
+"tradfi:GPROUSDT": "c"
 },
 "bases": {
 "cripto:AIOTUSDT|1w": "b",
@@ -37,6 +38,18 @@
 }
 },
 "historico": [
+{
+"e": "c",
+"m": "TradFi",
+"n": "GPRO",
+"r": [
+81.1,
+80.5,
+75.5,
+63.8
+],
+"t": "2026-12-28T11:38-03:00"
+},
 {
 "e": "eb",
 "m": "Cripto",
