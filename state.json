@@ -15,10 +15,6 @@
 "bases_iniciado": true,
 "bases_regra": "abertura do dia",
 "entradas": {
-"cripto:AIOTUSDT|1w": {
-"t": 0,
-"z": false
-},
 "cripto:HUMAUSDT|1w": {
 "t": 1798489290.3565118,
 "z": true
