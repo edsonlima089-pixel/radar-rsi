@@ -11,6 +11,7 @@
 "cripto:BANKUSDT|1w": "b",
 "cripto:BNBUSDT|1d": "a",
 "cripto:BSVUSDT|4h": "b",
+"cripto:CFXUSDT|4h": "b",
 "cripto:CROSSUSDT|4h": "b",
 "cripto:HOLOUSDT|1w": "b",
 "cripto:HUSDT|1w": "b",
@@ -23,6 +24,19 @@
 "bases_iniciado": true,
 "bases_regra": "abertura do dia",
 "historico": [
+{
+"e": "bb",
+"m": "Cripto",
+"n": "CFX",
+"r": [
+45.6,
+47.7,
+54.5,
+70.1
+],
+"t": "2026-12-28T09:57-03:00",
+"x": "Base do 4h · RSI 15m 70,1 · -0,3% da média 12"
+},
 {
 "e": "bb",
 "m": "Cripto",
