@@ -827,7 +827,7 @@ def main():
                     "v": None if x["var"] is None else round(x["var"], 2), "q": round(x.get("vol") or 0),
                     "r": [r1(x["rsi"].get(t)) for t in TFS], "e": x["estado"],
                     **({"t": {"d": x["tend"]["d"], "p": round(x["tend"]["pct"], 1), "h": x["tend"]["horas"],
-                              "vm": round(x["tend"]["vm"], 1), "b": sig(x["tend"]["base"]), "x": sig(x["tend"]["ext"]),
+                              "vm": round(x["tend"]["vm"], 1), "a": round(x["tend"]["atr"], 1), "b": sig(x["tend"]["base"]), "x": sig(x["tend"]["ext"]),
                               "g": r1((x["tend"].get("gatilho") or {}).get("rsi"))}} if x.get("tend") else {})}
                    for x in ativos],
         "historico": hist[:150],
