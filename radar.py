@@ -443,7 +443,8 @@ def crypto_exchange(fonte):
         return {"id": idf(sym), "nome": nome, "mercado": mercado,
                 "sub": tipo.get(sym, ""), "tv": "BINANCE:" + sym, "link": link,
                 "preco": float(t["lastPrice"]), "var": float(t["priceChangePercent"]) * mult,
-                "vol": float(t["quoteVolume"]), "rsi": r, "graf": g, "tend": tend, "mm": mm}
+                "vol": float(t["quoteVolume"]), "rsi": r, "graf": g, "tend": tend, "mm": mm,
+                "abre_d": todas["1d"][-1][1] if todas.get("1d") else None}
 
     out = []
     with ThreadPoolExecutor(int(C("conexoes_paralelas", 12))) as ex:
@@ -848,8 +849,15 @@ def main():
     # bases de preço (MA12 no gráfico maior + RSI 30/70 no gráfico menor), filtradas pelo BTC
     btc_dir, bases_enviadas = None, 0
     btc = next((x for x in ativos if x["nome"] == "BTC" and x["mercado"] == "Cripto" and x.get("mm")), None)
-    if btc and btc["mm"].get("1d") is not None:
-        btc_dir = "a" if btc["preco"] > btc["mm"]["1d"] else "b"
+    regra_media = str(C("bases_btc_regra", "dia")).lower().startswith("media")
+    btc_ref = None  # abertura do dia (padrão) ou média 12 do diário
+    if btc:
+        btc_ref = btc["mm"].get("1d") if regra_media else btc.get("abre_d")
+    if btc_ref:
+        btc_dir = "a" if btc["preco"] > btc_ref else "b"
+    btc_regra = ("acima da média 12 do diário" if regra_media else "dia positivo: preço acima da abertura de hoje",
+                 "abaixo da média 12 do diário" if regra_media else "dia negativo: preço abaixo da abertura de hoje")
+    btc_ref_nome = "média 12 do diário" if regra_media else "abertura do dia"
     if C("bases_alerta", True):
         filtro = C("bases_filtro_btc", True) and btc_dir
         ja = st.get("bases", {})
@@ -879,13 +887,20 @@ def main():
                    f"{num(float(C('bases_rsi_sobrecompra', 70)), 0)} (baixa).\n"
                    "Diário: mesma regra com a média diária e o RSI 1h.\n"
                    "4h: mesma regra com a média de 4h e o RSI 15m.\n"
-                   + ("Filtro do BTC: com o BTC acima da média 12 no diário, só avisos de alta; abaixo, só de baixa.\n"
+                   + (f"Filtro do BTC: {btc_regra[0]} → só avisos de alta; {btc_regra[1]} → só de baixa.\n"
                       if C("bases_filtro_btc", True) else "")
-                   + (f"BTC agora: {'🟢 em alta' if btc_dir == 'a' else '🔴 em baixa'} no diário "
-                      f"(preço {preco_txt(btc['preco'])} · média {preco_txt(btc['mm']['1d'])})." if btc_dir else ""))
+                   + (f"BTC agora: {'🟢 em alta' if btc_dir == 'a' else '🔴 em baixa'} no dia "
+                      f"(preço {preco_txt(btc['preco'])} · {btc_ref_nome} {preco_txt(btc_ref)})." if btc_dir else ""))
             if send(txt):
                 st["bases_iniciado"] = True
+                st["bases_regra"] = btc_ref_nome
             novas = {k: [] for k in novas}
+        elif st.get("bases_regra") != btc_ref_nome and C("bases_filtro_btc", True):
+            if send(f"Radar RSI · 📍 Bases de preço: o filtro do BTC agora usa a {btc_ref_nome}.\n"
+                    f"{btc_regra[0].capitalize()} → só avisos de alta; {btc_regra[1]} → só de baixa."
+                    + (f"\nBTC agora: {'🟢 em alta' if btc_dir == 'a' else '🔴 em baixa'} no dia "
+                       f"(preço {preco_txt(btc['preco'])} · {btc_ref_nome} {preco_txt(btc_ref)})." if btc_dir else "")):
+                st["bases_regra"] = btc_ref_nome
         lado = {"a": ("🟢", "ALTA", "<", "acima"), "b": ("🔴", "BAIXA", ">", "abaixo")}
         lim = int(C("bases_max_por_nivel", 25))
         for d in ("a", "b"):
@@ -913,7 +928,7 @@ def main():
             if not msgs:
                 continue
             cab = (f"📍 BASES DE PREÇO · tendência de {lado[d][1]} {lado[d][0]}\n"
-                   + (f"BTC {lado[btc_dir][1].lower()} no diário ({lado[btc_dir][3]} da média 12)\n" if btc_dir else ""))
+                   + (f"BTC em {lado[btc_dir][1].lower()} no dia ({btc_regra[0 if btc_dir == 'a' else 1]})\n" if btc_dir else ""))
             rod = ("\n\n⭐ = base em mais de um tempo gráfico" if any("⭐" in m for m in msgs) else "")
             if C("endereco_do_site", ""):
                 rod += "\nSite: " + C("endereco_do_site", "")
@@ -953,7 +968,7 @@ def main():
             txt += f"\n🎯 Com esticada forte no 1h agora: {ta} em alta, {tb} em baixa."
         if C("bases_alerta", True) and btc_dir:
             nb = sum(1 for x in ativos if any(v == btc_dir for v in (x.get("bases") or {}).values()))
-            txt += (f"\n📍 BTC {'🟢 em alta' if btc_dir == 'a' else '🔴 em baixa'} no diário · "
+            txt += (f"\n📍 BTC {'🟢 em alta' if btc_dir == 'a' else '🔴 em baixa'} no dia · "
                     f"{nb} criptos numa base de {'alta' if btc_dir == 'a' else 'baixa'} agora.")
         if C("endereco_do_site", ""):
             txt += "\nSite: " + C("endereco_do_site", "")
@@ -986,7 +1001,7 @@ def main():
                     **({"bp": x["bases"]} if x.get("bases") else {})}
                    for x in ativos],
         "historico": hist[:150],
-        "btc": {"d": btc_dir, "p": sig(btc["preco"]), "m": sig(btc["mm"]["1d"])} if btc_dir else None,
+        "btc": {"d": btc_dir, "p": sig(btc["preco"]), "m": sig(btc_ref), "r": btc_ref_nome} if btc_dir else None,
         "avisos": erros[:60],
     }
     os.makedirs(os.path.join(ROOT, "site", "g"), exist_ok=True)
@@ -1005,7 +1020,7 @@ def main():
     md = [f"## Radar RSI · {agora:%d/%m/%Y %H:%M} (Brasília)", "",
           f"{len(ativos)} ativos analisados · {len(em)} em alerta · {len(enviados)} avisos novos enviados · "
           f"{sum(1 for x in ativos if x.get('tend'))} com esticada forte no 1h · {tend_enviados} entradas na tendência avisadas · "
-          f"BTC {'em alta' if btc_dir == 'a' else 'em baixa' if btc_dir else '?'} no diário · {bases_enviadas} criptos em bases de preço avisadas", "",
+          f"BTC {'em alta' if btc_dir == 'a' else 'em baixa' if btc_dir else '?'} no dia · {bases_enviadas} criptos em bases de preço avisadas", "",
           "| Ativo | Mercado | Preço | RSI 1D | 4h | 1h | 15m | Sinal |", "|---|---|--:|--:|--:|--:|--:|---|"]
     for x in em:
         r = x["rsi"]

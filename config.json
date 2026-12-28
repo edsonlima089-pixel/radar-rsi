@@ -32,6 +32,7 @@
   "bases_rsi_sobrevenda": 30,
   "bases_rsi_sobrecompra": 70,
   "bases_filtro_btc": true,
+  "bases_btc_regra": "dia",
   "bases_folga_rsi": 5,
   "bases_max_por_nivel": 25,
   "binance_consultas_por_segundo": 18,
