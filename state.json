@@ -8,7 +8,6 @@
 "bases": {
 "cripto:AIOTUSDT|1w": "b",
 "cripto:ARCUSDT|1w": "b",
-"cripto:HOLOUSDT|1w": "b",
 "cripto:HUSDT|1w": "b",
 "cripto:HYPERUSDT|1w": "b",
 "cripto:ICNTUSDT|1d": "b",
@@ -19,6 +18,10 @@
 "bases_regra": "abertura do dia",
 "entradas": {
 "cripto:AIOTUSDT|1w": {
+"t": 0,
+"z": false
+},
+"cripto:ARCUSDT|1w": {
 "t": 0,
 "z": false
 },
