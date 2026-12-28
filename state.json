@@ -24,9 +24,13 @@
 "t": 0,
 "z": false
 },
+"cripto:ICNTUSDT|1d": {
+"t": 0,
+"z": false
+},
 "cripto:USUALUSDT|1d": {
 "t": 1798481716.957621,
-"z": true
+"z": false
 }
 },
 "historico": [
