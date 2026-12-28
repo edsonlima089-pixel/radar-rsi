@@ -8,18 +8,13 @@
 },
 "bases": {
 "cripto:AIOTUSDT|1w": "b",
-"cripto:ARCUSDT|1w": "b",
-"cripto:HUSDT|1w": "b"
+"cripto:ARCUSDT|1w": "b"
 },
 "bases_iniciado": true,
 "bases_regra": "abertura do dia",
 "entradas": {
 "cripto:AIOTUSDT|1w": {
 "t": 1798471510.10981,
-"z": false
-},
-"cripto:ARCUSDT|1w": {
-"t": 0,
 "z": false
 },
 "cripto:SPACEUSDT|1d": {
