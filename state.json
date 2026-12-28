@@ -1,8 +1,21 @@
 {
 "alertas": {
-"cripto:MAGMAUSDT": "c"
+"cripto:MAGMAUSDT": "c",
+"tradfi:ANDURILUSDT": "c"
 },
 "historico": [
+{
+"e": "c",
+"m": "TradFi",
+"n": "ANDURIL",
+"r": [
+81.5,
+64.6,
+58.0,
+63.2
+],
+"t": "2026-12-28T03:30-03:00"
+},
 {
 "e": "c",
 "m": "TradFi",
