@@ -10,8 +10,7 @@
 "cripto:ARCUSDT|1w": "b",
 "cripto:BANKUSDT|1w": "b",
 "cripto:HUSDT|1w": "b",
-"cripto:ICNTUSDT|1d": "b",
-"cripto:USUALUSDT|1d": "b"
+"cripto:ICNTUSDT|1d": "b"
 },
 "bases_iniciado": true,
 "bases_regra": "abertura do dia",
