@@ -22,8 +22,8 @@
 "z": false
 },
 "cripto:ARCUSDT|1w": {
-"t": 0,
-"z": false
+"t": 1798467879.8509917,
+"z": true
 },
 "cripto:HUSDT|1w": {
 "t": 1798464723.451408,
@@ -43,6 +43,19 @@
 }
 },
 "historico": [
+{
+"e": "eb",
+"m": "Cripto",
+"n": "ARC",
+"r": [
+65.4,
+75.0,
+69.7,
+57.4
+],
+"t": "2026-12-28T11:22-03:00",
+"x": "Base do semanal · RSI 4h 75,0 + RSI 5m 70,1"
+},
 {
 "e": "eb",
 "m": "Cripto",
