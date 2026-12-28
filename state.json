@@ -8,6 +8,7 @@
 },
 "bases": {
 "cripto:AIOTUSDT|1w": "b",
+"cripto:ARCUSDT|1w": "b",
 "cripto:ICNTUSDT|1d": "b"
 },
 "bases_iniciado": true,
@@ -17,12 +18,29 @@
 "t": 1798471510.10981,
 "z": false
 },
+"cripto:ARCUSDT|1w": {
+"t": 0,
+"z": false
+},
 "cripto:ICNTUSDT|1d": {
 "t": 1798470785.11089,
 "z": false
 }
 },
 "historico": [
+{
+"e": "bb",
+"m": "Cripto",
+"n": "ARC",
+"r": [
+67.2,
+74.3,
+70.0,
+59.3
+],
+"t": "2026-12-28T13:48-03:00",
+"x": "Base do semanal · RSI 4h 74,3 · -0,1% da média 12"
+},
 {
 "e": "v",
 "m": "Cripto",
@@ -3653,18 +3671,6 @@
 21.5,
 28.1,
 32.9
-],
-"t": "2026-12-20T19:21-03:00"
-},
-{
-"e": "v",
-"m": "Cripto",
-"n": "AMB",
-"r": [
-19.2,
-20.0,
-13.8,
-32.1
 ],
 "t": "2026-12-20T19:21-03:00"
 }
