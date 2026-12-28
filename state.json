@@ -1,9 +1,217 @@
 {
 "alertas": {
+"cripto:HOMEUSDT": "maxc",
 "cripto:MAGMAUSDT": "maxc",
 "tradfi:ANDURILUSDT": "c"
 },
 "historico": [
+{
+"e": "tb",
+"m": "TradFi",
+"n": "SECZ",
+"r": [
+48.7,
+46.2,
+39.2,
+46.9
+],
+"t": "2026-12-28T08:25-03:00",
+"x": "1h -3,8% em 6h, volume 1,6x · 5m RSI 71,5 (1ª sobrecompra) · base 5,99"
+},
+{
+"e": "tb",
+"m": "TradFi",
+"n": "DFDV",
+"r": [
+44.6,
+44.7,
+41.0,
+56.6
+],
+"t": "2026-12-28T08:25-03:00",
+"x": "1h -5,5% em 12h, volume 1,6x · 5m RSI 90,6 (1ª sobrecompra) · base 2,07"
+},
+{
+"e": "tb",
+"m": "TradFi",
+"n": "PANW",
+"r": [
+67.2,
+45.6,
+44.1,
+57.0
+],
+"t": "2026-12-28T08:25-03:00",
+"x": "1h -3,1% em 13h, volume 1,7x · 5m RSI 71,9 (1ª sobrecompra) · base 504,80"
+},
+{
+"e": "tb",
+"m": "Cripto",
+"n": "KAT",
+"r": [
+43.8,
+40.1,
+40.7,
+55.6
+],
+"t": "2026-12-28T08:25-03:00",
+"x": "1h -7,8% em 10h, volume 1,7x · 5m RSI 71,9 (1ª sobrecompra) · base 0,00239"
+},
+{
+"e": "tb",
+"m": "TradFi",
+"n": "EWZS",
+"r": [
+43.9,
+48.0,
+53.7,
+74.4
+],
+"t": "2026-12-28T08:25-03:00",
+"x": "1h -5,3% em 7h, volume 1,8x · 5m RSI 80,1 (1ª sobrecompra) · base 10,59"
+},
+{
+"e": "tb",
+"m": "TradFi",
+"n": "HIMS",
+"r": [
+35.7,
+29.2,
+23.9,
+46.1
+],
+"t": "2026-12-28T08:25-03:00",
+"x": "1h -4,0% em 13h, volume 2,0x · 5m RSI 70,3 (1ª sobrecompra) · base 13,35"
+},
+{
+"e": "tb",
+"m": "TradFi",
+"n": "PENG",
+"r": [
+48.1,
+37.8,
+43.3,
+54.9
+],
+"t": "2026-12-28T08:25-03:00",
+"x": "1h -3,9% em 11h, volume 2,1x · 5m RSI 70,2 (1ª sobrecompra) · base 39,81"
+},
+{
+"e": "tb",
+"m": "Cripto",
+"n": "SOLV",
+"r": [
+43.0,
+39.9,
+40.0,
+57.0
+],
+"t": "2026-12-28T08:25-03:00",
+"x": "1h -5,8% em 11h, volume 2,3x · 5m RSI 73,0 (1ª sobrecompra) · base 0,003565"
+},
+{
+"e": "ta",
+"m": "TradFi",
+"n": "BRKB",
+"r": [
+64.8,
+63.6,
+52.7,
+40.3
+],
+"t": "2026-12-28T08:25-03:00",
+"x": "1h +0,9% em 7h, volume 2,4x · 5m RSI 21,1 (1ª sobrevenda) · base 586,82"
+},
+{
+"e": "tb",
+"m": "TradFi",
+"n": "GEV",
+"r": [
+53.6,
+36.2,
+30.7,
+51.9
+],
+"t": "2026-12-28T08:25-03:00",
+"x": "1h -3,0% em 11h, volume 2,4x · 5m RSI 72,0 (1ª sobrecompra) · base 816,19"
+},
+{
+"e": "tb",
+"m": "TradFi",
+"n": "ZHONGJI",
+"r": [
+34.0,
+33.9,
+44.9,
+54.8
+],
+"t": "2026-12-28T08:25-03:00",
+"x": "1h -6,4% em 6h, volume 3,1x · 5m RSI 73,2 (1ª sobrecompra) · base 56,80"
+},
+{
+"e": "tb",
+"m": "TradFi",
+"n": "SPCH",
+"r": [
+59.9,
+48.0,
+48.8,
+61.9
+],
+"t": "2026-12-28T08:25-03:00",
+"x": "1h -6,2% em 11h, volume 3,7x · 5m RSI 75,0 (1ª sobrecompra) · base 9,39"
+},
+{
+"e": "tb",
+"m": "TradFi",
+"n": "GIGADEV",
+"r": [
+34.4,
+26.7,
+30.7,
+50.4
+],
+"t": "2026-12-28T08:25-03:00",
+"x": "1h -7,9% em 11h, volume 8,2x · 5m RSI 72,6 (1ª sobrecompra) · base 29,21"
+},
+{
+"e": "tb",
+"m": "Cripto",
+"n": "BLUR",
+"r": [
+30.7,
+35.4,
+40.1,
+60.7
+],
+"t": "2026-12-28T08:25-03:00",
+"x": "1h -7,4% em 13h, volume 16,9x · 5m RSI 71,9 (1ª sobrecompra) · base 0,00283"
+},
+{
+"e": "tb",
+"m": "Cripto",
+"n": "PYTH",
+"r": [
+35.0,
+27.9,
+29.1,
+51.7
+],
+"t": "2026-12-28T08:25-03:00",
+"x": "1h -10,4% em 13h, volume 222,1x · 5m RSI 71,3 (1ª sobrecompra) · base 0,04027"
+},
+{
+"e": "maxc",
+"m": "Cripto",
+"n": "HOME",
+"r": [
+81.7,
+78.5,
+85.4,
+78.1
+],
+"t": "2026-12-28T08:25-03:00"
+},
 {
 "e": "maxv",
 "m": "Cripto",
@@ -3043,5 +3251,76 @@
 ],
 "iniciado": true,
 "resumo": "2026-12-27",
-"semana": "2026-53"
+"semana": "2026-53",
+"tendencia": {
+"B3:CPLE3": "a1797879600",
+"B3:ITSA4": "b1797948000",
+"B3:POMO4": "b1798030800",
+"EUA:PLTR": "a1797863400",
+"cripto:1000RATSUSDT": "b1798430400",
+"cripto:AKEUSDT": "b1798408800",
+"cripto:ARKUSDT": "b1798441200",
+"cripto:BARDUSDT": "a1798372800",
+"cripto:BEATUSDT": "a1798387200",
+"cripto:BIRBUSDT": "b1798448400",
+"cripto:BLURUSDT": "b1798441200",
+"cripto:CHRUSDT": "a1798383600",
+"cripto:COAIUSDT": "b1798434000",
+"cripto:CROSSUSDT": "b1798441200",
+"cripto:CTRUSDT": "b1798390800",
+"cripto:CYSUSDT": "b1798448400",
+"cripto:DATAIPUSDT": "b1798444800",
+"cripto:FHEUSDT": "b1798434000",
+"cripto:FIGHTUSDT": "b1798408800",
+"cripto:INITUSDT": "a1798394400",
+"cripto:INUSDT": "b1798444800",
+"cripto:KATUSDT": "b1798441200",
+"cripto:KGENUSDT": "b1798441200",
+"cripto:MAGICUSDT": "b1798441200",
+"cripto:MONUSDT": "b1798444800",
+"cripto:NIGHTUSDT": "a1798398000",
+"cripto:PIPPINUSDT": "a1798387200",
+"cripto:PUMPUSDT": "a1798394400",
+"cripto:PYTHUSDT": "b1798444800",
+"cripto:RUNEUSDT": "a1798394400",
+"cripto:SANTOSUSDT": "b1798441200",
+"cripto:SOLVUSDT": "b1798426800",
+"cripto:STONKUSDT": "b1798441200",
+"cripto:THEUSDT": "a1798390800",
+"cripto:TOWNSUSDT": "b1798441200",
+"cripto:VTHOUSDT": "a1798416000",
+"cripto:ZILUSDT": "a1798401600",
+"cripto:ZKCUSDT": "b1798444800",
+"tradfi:ALABUSDT": "b1798441200",
+"tradfi:ANDURILUSDT": "a1798394400",
+"tradfi:ASMLUSDT": "b1798441200",
+"tradfi:BRKBUSDT": "a1798441200",
+"tradfi:CATSTOCKUSDT": "b1798441200",
+"tradfi:CRMLUSDT": "a1798430400",
+"tradfi:CSCOUSDT": "b1798419600",
+"tradfi:CVNAUSDT": "b1798444800",
+"tradfi:CYPHUSDT": "b1798441200",
+"tradfi:DFDVUSDT": "b1798444800",
+"tradfi:EWZSUSDT": "b1798430400",
+"tradfi:GEVUSDT": "b1798441200",
+"tradfi:GIGADEVUSDT": "b1798441200",
+"tradfi:HIMSUSDT": "b1798452000",
+"tradfi:KLACUSDT": "b1798434000",
+"tradfi:LENOVOUSDT": "b1798441200",
+"tradfi:LLYUSDT": "a1798412400",
+"tradfi:LRCXUSDT": "b1798434000",
+"tradfi:PANWUSDT": "b1798441200",
+"tradfi:PAYPUSDT": "b1798437600",
+"tradfi:PENGUSDT": "b1798441200",
+"tradfi:RKLBUSDT": "b1798441200",
+"tradfi:SECZUSDT": "b1798441200",
+"tradfi:SMCIUSDT": "b1798441200",
+"tradfi:SNPSUSDT": "b1798441200",
+"tradfi:SPCHUSDT": "b1798441200",
+"tradfi:TMFUSDT": "a1798419600",
+"tradfi:USARUSDT": "a1798444800",
+"tradfi:XAUUSDT": "b1798430400",
+"tradfi:ZHONGJIUSDT": "b1798441200"
+},
+"tendencia_iniciado": true
 }
