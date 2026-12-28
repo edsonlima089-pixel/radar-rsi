@@ -7,7 +7,6 @@
 },
 "bases": {
 "cripto:AIOTUSDT|1w": "b",
-"cripto:ARCUSDT|1w": "b",
 "cripto:ICNTUSDT|1d": "b",
 "cripto:OKBUSDT|1w": "b",
 "cripto:STRKUSDT|1d": "a"
@@ -21,7 +20,7 @@
 },
 "cripto:ARCUSDT|1w": {
 "t": 1798467879.8509917,
-"z": true
+"z": false
 },
 "cripto:ICNTUSDT|1d": {
 "t": 1798470785.11089,
