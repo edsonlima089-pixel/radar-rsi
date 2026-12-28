@@ -2,8 +2,7 @@
 "alertas": {
 "cripto:HOMEUSDT": "maxc",
 "cripto:MAGMAUSDT": "maxc",
-"tradfi:ANDURILUSDT": "c",
-"tradfi:GPROUSDT": "c"
+"tradfi:ANDURILUSDT": "c"
 },
 "bases": {
 "cripto:AIOTUSDT|1w": "b",
@@ -19,14 +18,27 @@
 "cripto:ICNTUSDT|1d": "b",
 "cripto:KAVAUSDT|1d": "a",
 "cripto:KSMUSDT|4h": "b",
-"cripto:MMTUSDT|4h": "b",
 "cripto:STRKUSDT|1d": "a",
 "cripto:TRXUSDT|1d": "a",
-"cripto:TXUSDT|4h": "b"
+"cripto:TXUSDT|4h": "b",
+"cripto:USELESSUSDT|4h": "b"
 },
 "bases_iniciado": true,
 "bases_regra": "abertura do dia",
 "historico": [
+{
+"e": "bb",
+"m": "Cripto",
+"n": "USELESS",
+"r": [
+55.3,
+42.7,
+47.0,
+71.2
+],
+"t": "2026-12-28T10:25-03:00",
+"x": "Base do 4h · RSI 15m 71,2 · -4,8% da média 12"
+},
 {
 "e": "bb",
 "m": "Cripto",
