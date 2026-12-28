@@ -12,7 +12,6 @@
 "cripto:HUSDT|1w": "b",
 "cripto:HYPERUSDT|1w": "b",
 "cripto:ICNTUSDT|1d": "b",
-"cripto:KAVAUSDT|1d": "a",
 "cripto:STRKUSDT|1d": "a",
 "cripto:TRXUSDT|1d": "a"
 },
@@ -23,13 +22,17 @@
 "t": 0,
 "z": false
 },
+"cripto:ARCUSDT|1w": {
+"t": 0,
+"z": false
+},
 "cripto:HUSDT|1w": {
 "t": 1798464723.451408,
 "z": true
 },
 "cripto:HYPERUSDT|1w": {
 "t": 1798464723.451408,
-"z": true
+"z": false
 },
 "cripto:ICNTUSDT|1d": {
 "t": 0,
