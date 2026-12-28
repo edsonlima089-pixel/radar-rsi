@@ -22,9 +22,13 @@
 "t": 0,
 "z": false
 },
+"cripto:ARCUSDT|1w": {
+"t": 0,
+"z": false
+},
 "cripto:HUSDT|1w": {
 "t": 1798464723.451408,
-"z": true
+"z": false
 },
 "cripto:HYPERUSDT|1w": {
 "t": 1798464723.451408,
