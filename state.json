@@ -9,7 +9,8 @@
 "cripto:AIOTUSDT|1w": "b",
 "cripto:ARCUSDT|1w": "b",
 "cripto:HUSDT|1w": "b",
-"cripto:ICNTUSDT|1d": "b"
+"cripto:ICNTUSDT|1d": "b",
+"cripto:USUALUSDT|1d": "b"
 },
 "bases_iniciado": true,
 "bases_regra": "abertura do dia",
@@ -25,9 +26,52 @@
 "cripto:ICNTUSDT|1d": {
 "t": 1798470785.11089,
 "z": false
+},
+"cripto:USUALUSDT|1d": {
+"t": 1798481716.957621,
+"z": true
 }
 },
 "historico": [
+{
+"e": "eb",
+"m": "Cripto",
+"n": "USUAL",
+"r": [
+48.1,
+51.9,
+72.9,
+79.5
+],
+"t": "2026-12-28T15:13-03:00",
+"x": "Base do diário · RSI 1h 72,9 + RSI 5m 85,5"
+},
+{
+"e": "bb",
+"m": "Cripto",
+"n": "USUAL",
+"r": [
+48.1,
+51.9,
+72.9,
+79.5
+],
+"t": "2026-12-28T15:13-03:00",
+"x": "Base do diário · RSI 1h 72,9 · -4,9% da média 12"
+},
+{
+"e": "ta",
+"m": "Cripto",
+"n": "TRUST",
+"r": [
+65.9,
+64.8,
+53.9,
+41.0
+],
+"t": "2026-12-28T15:13-03:00",
+"x": "1h +52,0% em 4h, volume 9,8x · 5m RSI 26,0 (1ª sobrevenda) · base 0,07662"
+},
 {
 "e": "v",
 "m": "Cripto",
@@ -3643,42 +3687,6 @@
 50.5
 ],
 "t": "2026-12-20T19:21-03:00"
-},
-{
-"e": "v",
-"m": "Cripto",
-"n": "NTRN",
-"r": [
-15.6,
-19.0,
-29.9,
-42.6
-],
-"t": "2026-12-20T19:21-03:00"
-},
-{
-"e": "v",
-"m": "Cripto",
-"n": "MOVR",
-"r": [
-19.5,
-36.2,
-36.1,
-43.4
-],
-"t": "2026-12-20T19:21-03:00"
-},
-{
-"e": "v",
-"m": "Cripto",
-"n": "MDT",
-"r": [
-19.3,
-36.2,
-40.2,
-44.2
-],
-"t": "2026-12-20T19:21-03:00"
 }
 ],
 "iniciado": true,
@@ -3720,6 +3728,7 @@
 "cripto:STONKUSDT": "b1798441200",
 "cripto:THEUSDT": "a1798408800",
 "cripto:TOWNSUSDT": "b1798441200",
+"cripto:TRUSTUSDT": "a1798455600",
 "cripto:VTHOUSDT": "a1798416000",
 "cripto:ZILUSDT": "a1798401600",
 "cripto:ZKCUSDT": "b1798444800",
