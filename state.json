@@ -1,6 +1,20 @@
 {
-"alertas": {},
+"alertas": {
+"cripto:MAGMAUSDT": "c"
+},
 "historico": [
+{
+"e": "c",
+"m": "Cripto",
+"n": "MAGMA",
+"r": [
+81.3,
+89.2,
+72.7,
+50.6
+],
+"t": "2026-12-27T22:08-03:00"
+},
 {
 "e": "c",
 "m": "TradFi",
