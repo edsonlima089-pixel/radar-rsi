@@ -8,21 +8,44 @@
 },
 "bases": {
 "cripto:AIOTUSDT|1w": "b",
-"cripto:ARCUSDT|1w": "b"
+"cripto:ARCUSDT|1w": "b",
+"cripto:HUMAUSDT|1w": "b"
 },
 "bases_iniciado": true,
 "bases_regra": "abertura do dia",
 "entradas": {
-"cripto:AIOTUSDT|1w": {
-"t": 1798471510.10981,
-"z": false
-},
-"cripto:ARCUSDT|1w": {
-"t": 0,
-"z": false
+"cripto:HUMAUSDT|1w": {
+"t": 1798489290.3565118,
+"z": true
 }
 },
 "historico": [
+{
+"e": "eb",
+"m": "Cripto",
+"n": "HUMA",
+"r": [
+47.8,
+71.1,
+78.4,
+77.2
+],
+"t": "2026-12-28T17:18-03:00",
+"x": "Base do semanal · RSI 4h 71,1 + RSI 5m 79,5"
+},
+{
+"e": "bb",
+"m": "Cripto",
+"n": "HUMA",
+"r": [
+47.8,
+71.1,
+78.4,
+77.2
+],
+"t": "2026-12-28T17:18-03:00",
+"x": "Base do semanal · RSI 4h 71,1 · -49,3% da média 12"
+},
 {
 "e": "v",
 "m": "Cripto",
@@ -3661,30 +3684,6 @@
 21.8,
 24.6,
 7.7
-],
-"t": "2026-12-21T14:11-03:00"
-},
-{
-"e": "maxv",
-"m": "Cripto",
-"n": "ALCH",
-"r": [
-19.5,
-15.1,
-19.2,
-7.8
-],
-"t": "2026-12-21T14:11-03:00"
-},
-{
-"e": "maxv",
-"m": "Cripto",
-"n": "AIO",
-"r": [
-20.0,
-24.4,
-25.5,
-16.9
 ],
 "t": "2026-12-21T14:11-03:00"
 }
