@@ -8,6 +8,19 @@
 {
 "e": "tb",
 "m": "TradFi",
+"n": "IGV",
+"r": [
+56.5,
+37.6,
+36.4,
+54.7
+],
+"t": "2026-12-28T08:39-03:00",
+"x": "1h -2,5% em 8h, volume 3,5x · 5m RSI 72,5 (1ª sobrecompra) · base 104,97"
+},
+{
+"e": "tb",
+"m": "TradFi",
 "n": "SECZ",
 "r": [
 48.7,
@@ -3253,10 +3266,6 @@
 "resumo": "2026-12-27",
 "semana": "2026-53",
 "tendencia": {
-"B3:CPLE3": "a1797879600",
-"B3:ITSA4": "b1797948000",
-"B3:POMO4": "b1798030800",
-"EUA:PLTR": "a1797863400",
 "cripto:1000RATSUSDT": "b1798430400",
 "cripto:AKEUSDT": "b1798408800",
 "cripto:ARKUSDT": "b1798441200",
@@ -3305,6 +3314,7 @@
 "tradfi:GEVUSDT": "b1798441200",
 "tradfi:GIGADEVUSDT": "b1798441200",
 "tradfi:HIMSUSDT": "b1798452000",
+"tradfi:IGVUSDT": "b1798444800",
 "tradfi:KLACUSDT": "b1798434000",
 "tradfi:LENOVOUSDT": "b1798441200",
 "tradfi:LLYUSDT": "a1798412400",
