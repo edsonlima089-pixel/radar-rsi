@@ -7,7 +7,6 @@
 },
 "bases": {
 "cripto:AEVOUSDT|1w": "b",
-"cripto:ARCUSDT|1w": "b",
 "cripto:HUMAUSDT|1w": "b",
 "cripto:OKBUSDT|1w": "b"
 },
@@ -17,9 +16,30 @@
 "cripto:AEVOUSDT|1w": {
 "t": 1798499410.2142248,
 "z": true
+},
+"cripto:HUMAUSDT|1w": {
+"t": 0,
+"z": false
+},
+"cripto:OKBUSDT|1w": {
+"t": 0,
+"z": false
 }
 },
 "historico": [
+{
+"e": "tb",
+"m": "Cripto",
+"n": "BIO",
+"r": [
+44.7,
+42.2,
+43.4,
+59.2
+],
+"t": "2026-12-28T20:11-03:00",
+"x": "1h -10,0% em 10h, volume 2,7x · 5m RSI 71,2 (1ª sobrecompra) · base 0,01332"
+},
 {
 "e": "eb",
 "m": "Cripto",
@@ -3681,18 +3701,6 @@
 12.6
 ],
 "t": "2026-12-21T14:11-03:00"
-},
-{
-"e": "maxv",
-"m": "Cripto",
-"n": "CHZ",
-"r": [
-17.4,
-14.4,
-23.9,
-10.5
-],
-"t": "2026-12-21T14:11-03:00"
 }
 ],
 "iniciado": true,
@@ -3705,6 +3713,7 @@
 "cripto:BANKUSDT": "a1798470000",
 "cripto:BARDUSDT": "a1798372800",
 "cripto:BEATUSDT": "a1798387200",
+"cripto:BIOUSDT": "b1798444800",
 "cripto:BIRBUSDT": "b1798448400",
 "cripto:BLURUSDT": "b1798441200",
 "cripto:CHRUSDT": "a1798383600",
