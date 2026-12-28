@@ -6,6 +6,19 @@
 },
 "historico": [
 {
+"e": "ta",
+"m": "TradFi",
+"n": "WMT",
+"r": [
+56.6,
+69.3,
+63.4,
+39.8
+],
+"t": "2026-12-28T08:53-03:00",
+"x": "1h +1,8% em 7h, volume 2,7x · 5m RSI 28,3 (1ª sobrevenda) · base 124,19"
+},
+{
 "e": "tb",
 "m": "TradFi",
 "n": "IGV",
@@ -3329,6 +3342,7 @@
 "tradfi:SPCHUSDT": "b1798441200",
 "tradfi:TMFUSDT": "a1798419600",
 "tradfi:USARUSDT": "a1798444800",
+"tradfi:WMTUSDT": "a1798441200",
 "tradfi:XAUUSDT": "b1798430400",
 "tradfi:ZHONGJIUSDT": "b1798441200"
 },
