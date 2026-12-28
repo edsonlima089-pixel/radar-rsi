@@ -1,6 +1,5 @@
 {
 "alertas": {
-"cripto:CVCUSDT": "v",
 "cripto:HOMEUSDT": "maxc",
 "cripto:MAGMAUSDT": "maxc",
 "tradfi:ANDURILUSDT": "c",
@@ -11,15 +10,14 @@
 "cripto:AIOTUSDT|1w": "b",
 "cripto:ARCUSDT|1w": "b",
 "cripto:HUMAUSDT|1w": "b",
-"cripto:OKBUSDT|1w": "b",
-"cripto:SPACEUSDT|1d": "b"
+"cripto:OKBUSDT|1w": "b"
 },
 "bases_iniciado": true,
 "bases_regra": "abertura do dia",
 "entradas": {
 "cripto:AEVOUSDT|1w": {
 "t": 1798491686.0889452,
-"z": true
+"z": false
 },
 "cripto:AIOTUSDT|1w": {
 "t": 0,
@@ -35,10 +33,6 @@
 },
 "cripto:OKBUSDT|1w": {
 "t": 1798489514.4749424,
-"z": false
-},
-"cripto:SPACEUSDT|1d": {
-"t": 0,
 "z": false
 }
 },
