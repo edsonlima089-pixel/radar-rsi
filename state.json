@@ -15,6 +15,10 @@
 "bases_iniciado": true,
 "bases_regra": "abertura do dia",
 "entradas": {
+"cripto:AIOTUSDT|1w": {
+"t": 0,
+"z": false
+},
 "cripto:ARCUSDT|1w": {
 "t": 0,
 "z": false
@@ -29,6 +33,19 @@
 }
 },
 "historico": [
+{
+"e": "tb",
+"m": "Cripto",
+"n": "ZKP",
+"r": [
+39.7,
+40.8,
+47.0,
+64.9
+],
+"t": "2026-12-28T17:27-03:00",
+"x": "1h -8,1% em 13h, volume 4,7x · 5m RSI 73,0 (1ª sobrecompra) · base 0,02297"
+},
 {
 "e": "eb",
 "m": "Cripto",
@@ -3685,18 +3702,6 @@
 10.1
 ],
 "t": "2026-12-21T14:11-03:00"
-},
-{
-"e": "maxv",
-"m": "Cripto",
-"n": "ASR",
-"r": [
-17.1,
-16.4,
-15.7,
-6.6
-],
-"t": "2026-12-21T14:11-03:00"
 }
 ],
 "iniciado": true,
@@ -3744,6 +3749,7 @@
 "cripto:VTHOUSDT": "a1798416000",
 "cripto:ZILUSDT": "a1798401600",
 "cripto:ZKCUSDT": "b1798444800",
+"cripto:ZKPUSDT": "b1798441200",
 "cripto:我踏马来了USDT": "a1798376400",
 "tradfi:ALABUSDT": "b1798441200",
 "tradfi:ANDURILUSDT": "a1798394400",
