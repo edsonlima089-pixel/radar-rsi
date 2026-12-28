@@ -11,6 +11,7 @@
 "cripto:HUSDT|1w": "b",
 "cripto:HYPERUSDT|1w": "b",
 "cripto:ICNTUSDT|1d": "b",
+"cripto:OKBUSDT|1w": "b",
 "cripto:STRKUSDT|1d": "a",
 "cripto:TRXUSDT|1d": "a"
 },
@@ -18,10 +19,6 @@
 "bases_regra": "abertura do dia",
 "entradas": {
 "cripto:AIOTUSDT|1w": {
-"t": 0,
-"z": false
-},
-"cripto:ARCUSDT|1w": {
 "t": 0,
 "z": false
 },
@@ -36,9 +33,39 @@
 "cripto:ICNTUSDT|1d": {
 "t": 0,
 "z": false
+},
+"cripto:OKBUSDT|1w": {
+"t": 1798467158.6359777,
+"z": true
 }
 },
 "historico": [
+{
+"e": "eb",
+"m": "Cripto",
+"n": "OKB",
+"r": [
+56.9,
+70.4,
+75.6,
+74.2
+],
+"t": "2026-12-28T11:10-03:00",
+"x": "Base do semanal · RSI 4h 70,4 + RSI 5m 70,7"
+},
+{
+"e": "bb",
+"m": "Cripto",
+"n": "OKB",
+"r": [
+56.9,
+70.4,
+75.6,
+74.2
+],
+"t": "2026-12-28T11:10-03:00",
+"x": "Base do semanal · RSI 4h 70,4 · -6,0% da média 12"
+},
 {
 "e": "c",
 "m": "TradFi",
