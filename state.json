@@ -1,5 +1,6 @@
 {
 "alertas": {
+"cripto:CVCUSDT": "v",
 "cripto:HOMEUSDT": "maxc",
 "cripto:MAGMAUSDT": "maxc",
 "tradfi:ANDURILUSDT": "c",
@@ -8,6 +9,7 @@
 "bases": {
 "cripto:AIOTUSDT|1w": "b",
 "cripto:ARCUSDT|1w": "b",
+"cripto:BANKUSDT|1w": "b",
 "cripto:HUSDT|1w": "b",
 "cripto:SPACEUSDT|1d": "b"
 },
@@ -22,12 +24,41 @@
 "t": 0,
 "z": false
 },
+"cripto:BANKUSDT|1w": {
+"t": 0,
+"z": false
+},
 "cripto:SPACEUSDT|1d": {
 "t": 1798484887.8362942,
 "z": true
 }
 },
 "historico": [
+{
+"e": "bb",
+"m": "Cripto",
+"n": "BANK",
+"r": [
+68.0,
+74.1,
+66.1,
+46.9
+],
+"t": "2026-12-28T16:38-03:00",
+"x": "Base do semanal · RSI 4h 74,1 · -0,1% da média 12"
+},
+{
+"e": "v",
+"m": "Cripto",
+"n": "CVC",
+"r": [
+20.0,
+29.4,
+31.9,
+44.4
+],
+"t": "2026-12-28T16:38-03:00"
+},
 {
 "e": "ta",
 "m": "Cripto",
@@ -3665,30 +3696,6 @@
 15.7
 ],
 "t": "2026-12-21T14:11-03:00"
-},
-{
-"e": "v",
-"m": "Cripto",
-"n": "GLMR",
-"r": [
-19.9,
-26.0,
-27.1,
-43.9
-],
-"t": "2026-12-21T11:14-03:00"
-},
-{
-"e": "maxc",
-"m": "Cripto",
-"n": "HOME",
-"r": [
-82.4,
-95.9,
-97.1,
-98.0
-],
-"t": "2026-12-21T10:14-03:00"
 }
 ],
 "iniciado": true,
