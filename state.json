@@ -1,6 +1,5 @@
 {
 "alertas": {
-"cripto:CVCUSDT": "maxv",
 "cripto:MAGMAUSDT": "maxc",
 "tradfi:ANDURILUSDT": "c"
 },
