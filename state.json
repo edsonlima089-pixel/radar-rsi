@@ -12,13 +12,16 @@
 "cripto:HYPERUSDT|1w": "b",
 "cripto:ICNTUSDT|1d": "b",
 "cripto:OKBUSDT|1w": "b",
-"cripto:STRKUSDT|1d": "a",
-"cripto:TRXUSDT|1d": "a"
+"cripto:STRKUSDT|1d": "a"
 },
 "bases_iniciado": true,
 "bases_regra": "abertura do dia",
 "entradas": {
 "cripto:AIOTUSDT|1w": {
+"t": 0,
+"z": false
+},
+"cripto:ARCUSDT|1w": {
 "t": 0,
 "z": false
 },
