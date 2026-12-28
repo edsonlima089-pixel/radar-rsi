@@ -222,7 +222,8 @@ def gatilho_5m(t, c5, agora=None):
 
 # ---------------------------------------------------------------- Bases de preço (MA12 + RSI do tempo menor)
 # (gráfico da tendência, gráfico do RSI, nome)
-NIVEIS = (("1w", "4h", "semanal"), ("1d", "1h", "diário"), ("4h", "15m", "4h"))
+NIVEIS_TODOS = (("1w", "4h", "semanal"), ("1d", "1h", "diário"), ("4h", "15m", "4h"))
+NIVEIS = tuple(n for n in NIVEIS_TODOS if n[0] in C("bases_niveis", ["1w", "1d"]))
 
 
 def semanal(c1d):
@@ -268,7 +269,7 @@ def bases_de(x):
 def ainda_na_base(x, tf_t, d):
     """Para não repetir o aviso: continua 'na base' até o RSI sair da zona com folga."""
     folga = float(C("bases_folga_rsi", 5))
-    tf_r = {a: b for a, b, _ in NIVEIS}[tf_t]
+    tf_r = {a: b for a, b, _ in NIVEIS_TODOS}[tf_t]
     m, r = (x.get("mm") or {}).get(tf_t), x["rsi"].get(tf_r)
     if m is None or r is None:
         return True
@@ -437,6 +438,14 @@ def crypto_exchange(fonte):
             except Exception as e:  # noqa: BLE001
                 print(f"{sym} 5m: {e}")
         t = by_sym[sym]
+        rsi5 = None
+        if mm and C("entrada_5m_alerta", True):
+            prov = {"mm": mm, "rsi": r, "preco": float(t["lastPrice"])}
+            if bases_de(prov):
+                try:
+                    rsi5 = rsi([x[4] for x in velas(api("klines", {"symbol": sym, "interval": "5m", "limit": 120}))])
+                except Exception as e:  # noqa: BLE001
+                    print(f"{sym} 5m: {e}")
         nome = base.get(sym) or sym[:-4]
         link = ("https://www.weex.com/pt/futures/" + nome + "-USDT" if fonte == "weex"
                 else "https://www.tradingview.com/chart/?symbol=BINANCE%3A" + sym)
@@ -444,7 +453,7 @@ def crypto_exchange(fonte):
                 "sub": tipo.get(sym, ""), "tv": "BINANCE:" + sym, "link": link,
                 "preco": float(t["lastPrice"]), "var": float(t["priceChangePercent"]) * mult,
                 "vol": float(t["quoteVolume"]), "rsi": r, "graf": g, "tend": tend, "mm": mm,
-                "abre_d": todas["1d"][-1][1] if todas.get("1d") else None}
+                "abre_d": todas["1d"][-1][1] if todas.get("1d") else None, "rsi5": rsi5}
 
     out = []
     with ThreadPoolExecutor(int(C("conexoes_paralelas", 12))) as ex:
@@ -861,7 +870,7 @@ def main():
     if C("bases_alerta", True):
         filtro = C("bases_filtro_btc", True) and btc_dir
         ja = st.get("bases", {})
-        marc, novas = {}, {"1w": [], "1d": [], "4h": []}
+        marc, novas = {}, {n[0]: [] for n in NIVEIS}
         for x in ativos:
             if not x.get("mm"):
                 continue
@@ -872,7 +881,7 @@ def main():
                     marc[k] = d
                 elif not filtro or d == btc_dir:
                     novas[tf_t].append(x)
-            for tf_t, d in ((k.split("|")[1], v) for k, v in ja.items() if k.startswith(x["id"] + "|")):
+            for tf_t, d in ((k.split("|")[1], v) for k, v in ja.items() if k.startswith(x["id"] + "|") and k.split("|")[1] in novas):
                 k = f"{x['id']}|{tf_t}"
                 if k not in marc and ainda_na_base(x, tf_t, d):
                     marc[k] = d  # ainda perto da zona: não repete
@@ -886,7 +895,6 @@ def main():
                    f"{num(float(C('bases_rsi_sobrevenda', 30)), 0)} (alta) — ou abaixo da média e RSI 4h acima de "
                    f"{num(float(C('bases_rsi_sobrecompra', 70)), 0)} (baixa).\n"
                    "Diário: mesma regra com a média diária e o RSI 1h.\n"
-                   "4h: mesma regra com a média de 4h e o RSI 15m.\n"
                    + (f"Filtro do BTC: {btc_regra[0]} → só avisos de alta; {btc_regra[1]} → só de baixa.\n"
                       if C("bases_filtro_btc", True) else "")
                    + (f"BTC agora: {'🟢 em alta' if btc_dir == 'a' else '🔴 em baixa'} no dia "
@@ -948,6 +956,69 @@ def main():
                         hist.insert(0, h)
                 bases_enviadas += len({x["id"] for x, _, _ in regs})
         st["bases"] = marc
+
+        # 🎯 ponto de entrada: ativo numa base (semanal/diário) e o RSI 5m também na zona
+        if C("entrada_5m_alerta", True):
+            lo5, hi5 = float(C("entrada_rsi5m_sobrevenda", 30)), float(C("entrada_rsi5m_sobrecompra", 70))
+            folga = float(C("bases_folga_rsi", 5))
+            gap = float(C("entrada_intervalo_min_minutos", 60)) * 60
+            ent_ant, ent, sinais = st.get("entradas", {}), {}, []
+            agora_ts = time.time()
+            for x in ativos:
+                r5 = x.get("rsi5")
+                if r5 is None or not x.get("bases"):
+                    continue
+                for tf_t, tf_r, nome in NIVEIS:
+                    d = x["bases"].get(tf_t)
+                    if not d or (filtro and d != btc_dir):
+                        continue
+                    k = f"{x['id']}|{tf_t}"
+                    ant = ent_ant.get(k) or {}
+                    dentro = r5 < lo5 if d == "a" else r5 > hi5
+                    perto = r5 < lo5 + folga if d == "a" else r5 > hi5 - folga
+                    if dentro and not ant.get("z") and agora_ts - ant.get("t", 0) >= gap:
+                        sinais.append((x, tf_t, tf_r, nome, d))
+                        ent[k] = {"z": True, "t": agora_ts, "pend": True}
+                    else:
+                        ent[k] = {"z": bool(ant.get("z") and perto) or dentro, "t": ant.get("t", 0)}
+            for d in ("a", "b"):
+                lst = [s_ for s_ in sinais if s_[4] == d]
+                if not lst:
+                    continue
+                por = {}
+                for s_ in lst:
+                    por.setdefault(s_[0]["id"], []).append(s_)
+                grupos = sorted(por.values(), key=lambda g: (-len(g), g[0][1] != "1w", -(g[0][0].get("vol") or 0)))
+                linhas = []
+                for g in grupos[:30]:
+                    x = g[0][0]
+                    niveis = " + ".join(nome for _, _, _, nome, _ in g)
+                    rsis = " · ".join(f"RSI {tf_r} {num(x['rsi'][tf_r], 1)}" for _, _, tf_r, _, _ in g)
+                    estrela = " ⭐" if len(g) > 1 else ""
+                    linhas.append(f"• {x['nome']} {preco_txt(x['preco'])} · base do {niveis}{estrela}\n"
+                                  f"  {rsis} · RSI 5m {num(x['rsi5'], 1)}\n  {x['link']}")
+                if len(grupos) > 30:
+                    linhas.append(f"… e mais {len(grupos) - 30} (veja no site)")
+                if any(len(g) > 1 for g in grupos[:30]):
+                    linhas.append("⭐ = base no semanal e no diário ao mesmo tempo")
+                txt = (f"🎯 PONTO DE ENTRADA · {'ALTA 🟢' if d == 'a' else 'BAIXA 🔴'}\n"
+                       f"Base de preço + RSI 5m {'abaixo de ' + num(lo5, 0) if d == 'a' else 'acima de ' + num(hi5, 0)}"
+                       + (f" · BTC em {'alta' if btc_dir == 'a' else 'baixa'} no dia" if btc_dir else "") + "\n\n"
+                       + "\n".join(linhas))
+                if send(txt[:3990]):
+                    for x, tf_t, tf_r, nome, _ in lst:
+                        ent[f"{x['id']}|{tf_t}"].pop("pend", None)
+                        hist.insert(0, {"t": agora.isoformat(timespec="minutes"), "n": x["nome"], "m": x["mercado"],
+                                        "e": "e" + d, "x": f"Base do {nome} · RSI {tf_r} {num(x['rsi'][tf_r], 1)} + "
+                                                           f"RSI 5m {num(x['rsi5'], 1)}",
+                                        "r": [r1(x["rsi"].get(t)) for t in TFS]})
+            for k, v in ent_ant.items():
+                if k not in ent and agora_ts - v.get("t", 0) < gap:
+                    ent[k] = {"z": False, "t": v["t"]}
+            for k, v in list(ent.items()):
+                if v.pop("pend", None):
+                    ent[k] = {"z": False, "t": 0}  # não foi enviado: tenta de novo na próxima
+            st["entradas"] = ent
     hist = hist[:300]
 
     # resumo diário
@@ -998,7 +1069,8 @@ def main():
                     **({"t": {"d": x["tend"]["d"], "p": round(x["tend"]["pct"], 1), "h": x["tend"]["horas"],
                               "vm": round(x["tend"]["vm"], 1), "a": round(x["tend"]["atr"], 1), "b": sig(x["tend"]["base"]), "x": sig(x["tend"]["ext"]),
                               "g": r1((x["tend"].get("gatilho") or {}).get("rsi"))}} if x.get("tend") else {}),
-                    **({"bp": x["bases"]} if x.get("bases") else {})}
+                    **({"bp": x["bases"]} if x.get("bases") else {}),
+                    **({"r5": r1(x["rsi5"])} if x.get("rsi5") is not None else {})}
                    for x in ativos],
         "historico": hist[:150],
         "btc": {"d": btc_dir, "p": sig(btc["preco"]), "m": sig(btc_ref), "r": btc_ref_nome} if btc_dir else None,
