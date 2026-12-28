@@ -5,6 +5,13 @@
 "tradfi:ANDURILUSDT": "c",
 "tradfi:GPROUSDT": "maxc"
 },
+"bases": {
+"cripto:BNBUSDT|1d": "a",
+"cripto:KAVAUSDT|1d": "a",
+"cripto:STRKUSDT|1d": "a",
+"cripto:TRXUSDT|1d": "a"
+},
+"bases_iniciado": true,
 "historico": [
 {
 "e": "maxc",
