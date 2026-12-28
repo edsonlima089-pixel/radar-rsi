@@ -9,17 +9,52 @@
 "bases": {
 "cripto:AIOTUSDT|1w": "b",
 "cripto:ARCUSDT|1w": "b",
-"cripto:HUMAUSDT|1w": "b"
+"cripto:HUMAUSDT|1w": "b",
+"cripto:OKBUSDT|1w": "b"
 },
 "bases_iniciado": true,
 "bases_regra": "abertura do dia",
 "entradas": {
+"cripto:ARCUSDT|1w": {
+"t": 0,
+"z": false
+},
 "cripto:HUMAUSDT|1w": {
 "t": 1798489290.3565118,
+"z": true
+},
+"cripto:OKBUSDT|1w": {
+"t": 1798489514.4749424,
 "z": true
 }
 },
 "historico": [
+{
+"e": "eb",
+"m": "Cripto",
+"n": "OKB",
+"r": [
+56.6,
+70.1,
+68.9,
+65.8
+],
+"t": "2026-12-28T17:23-03:00",
+"x": "Base do semanal · RSI 4h 70,1 + RSI 5m 71,8"
+},
+{
+"e": "bb",
+"m": "Cripto",
+"n": "OKB",
+"r": [
+56.6,
+70.1,
+68.9,
+65.8
+],
+"t": "2026-12-28T17:23-03:00",
+"x": "Base do semanal · RSI 4h 70,1 · -5,7% da média 12"
+},
 {
 "e": "eb",
 "m": "Cripto",
@@ -3660,30 +3695,6 @@
 16.4,
 15.7,
 6.6
-],
-"t": "2026-12-21T14:11-03:00"
-},
-{
-"e": "maxv",
-"m": "Cripto",
-"n": "ANKR",
-"r": [
-19.2,
-19.3,
-20.3,
-11.4
-],
-"t": "2026-12-21T14:11-03:00"
-},
-{
-"e": "maxv",
-"m": "Cripto",
-"n": "ANIME",
-"r": [
-17.8,
-21.8,
-24.6,
-7.7
 ],
 "t": "2026-12-21T14:11-03:00"
 }
