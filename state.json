@@ -1,5 +1,6 @@
 {
 "alertas": {
+"cripto:CVCUSDT": "v",
 "cripto:HOMEUSDT": "maxc",
 "cripto:MAGMAUSDT": "maxc",
 "tradfi:ANDURILUSDT": "c",
@@ -19,20 +20,24 @@
 "t": 1798491686.0889452,
 "z": false
 },
-"cripto:ARCUSDT|1w": {
-"t": 0,
-"z": false
-},
 "cripto:HUMAUSDT|1w": {
 "t": 1798489290.3565118,
-"z": false
-},
-"cripto:OKBUSDT|1w": {
-"t": 0,
 "z": false
 }
 },
 "historico": [
+{
+"e": "v",
+"m": "Cripto",
+"n": "CVC",
+"r": [
+19.9,
+29.8,
+34.8,
+47.9
+],
+"t": "2026-12-28T18:31-03:00"
+},
 {
 "e": "v",
 "m": "Cripto",
@@ -3691,18 +3696,6 @@
 15.4,
 22.1,
 9.9
-],
-"t": "2026-12-21T14:11-03:00"
-},
-{
-"e": "maxv",
-"m": "Cripto",
-"n": "BTC",
-"r": [
-14.4,
-13.4,
-28.6,
-10.4
 ],
 "t": "2026-12-21T14:11-03:00"
 }
