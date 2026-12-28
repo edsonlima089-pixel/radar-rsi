@@ -24,10 +24,6 @@
 "t": 1798467879.8509917,
 "z": false
 },
-"cripto:HUSDT|1w": {
-"t": 1798464723.451408,
-"z": false
-},
 "cripto:ICNTUSDT|1d": {
 "t": 0,
 "z": false
@@ -38,6 +34,32 @@
 }
 },
 "historico": [
+{
+"e": "tb",
+"m": "Cripto",
+"n": "M",
+"r": [
+33.2,
+38.3,
+47.0,
+60.4
+],
+"t": "2026-12-28T11:46-03:00",
+"x": "1h -10,3% em 13h, volume 3,1x · 5m RSI 71,5 (1ª sobrecompra) · base 0,5006"
+},
+{
+"e": "tb",
+"m": "Cripto",
+"n": "PROVE",
+"r": [
+37.1,
+36.5,
+37.8,
+61.7
+],
+"t": "2026-12-28T11:46-03:00",
+"x": "1h -10,1% em 13h, volume 8,7x · 5m RSI 72,0 (1ª sobrecompra) · base 0,1025"
+},
 {
 "e": "c",
 "m": "TradFi",
@@ -3653,18 +3675,6 @@
 25.9
 ],
 "t": "2026-12-20T19:21-03:00"
-},
-{
-"e": "maxv",
-"m": "Cripto",
-"n": "AKRO",
-"r": [
-19.8,
-22.6,
-22.6,
-27.2
-],
-"t": "2026-12-20T19:21-03:00"
 }
 ],
 "iniciado": true,
@@ -3692,8 +3702,10 @@
 "cripto:KGENUSDT": "b1798441200",
 "cripto:MAGICUSDT": "b1798441200",
 "cripto:MONUSDT": "b1798444800",
+"cripto:MUSDT": "b1798434000",
 "cripto:NIGHTUSDT": "a1798398000",
 "cripto:PIPPINUSDT": "a1798387200",
+"cripto:PROVEUSDT": "b1798441200",
 "cripto:PUMPUSDT": "a1798394400",
 "cripto:PYTHUSDT": "b1798444800",
 "cripto:RUNEUSDT": "a1798394400",
