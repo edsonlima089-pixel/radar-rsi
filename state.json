@@ -2,8 +2,7 @@
 "alertas": {
 "cripto:HOMEUSDT": "maxc",
 "cripto:MAGMAUSDT": "maxc",
-"tradfi:ANDURILUSDT": "c",
-"tradfi:GPROUSDT": "c"
+"tradfi:ANDURILUSDT": "c"
 },
 "bases": {
 "cripto:AIOTUSDT|1w": "b",
@@ -25,10 +24,6 @@
 "z": true
 },
 "cripto:HUSDT|1w": {
-"t": 1798464723.451408,
-"z": false
-},
-"cripto:HYPERUSDT|1w": {
 "t": 1798464723.451408,
 "z": false
 },
