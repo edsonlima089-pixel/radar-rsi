@@ -1,6 +1,5 @@
 {
 "alertas": {
-"cripto:CVCUSDT": "v",
 "cripto:HOMEUSDT": "maxc",
 "cripto:MAGMAUSDT": "maxc",
 "tradfi:ANDURILUSDT": "c",
@@ -9,6 +8,7 @@
 "bases": {
 "cripto:AIOTUSDT|1w": "b",
 "cripto:ARCUSDT|1w": "b",
+"cripto:BANKUSDT|1w": "b",
 "cripto:HUSDT|1w": "b",
 "cripto:ICNTUSDT|1d": "b"
 },
@@ -17,6 +17,10 @@
 "entradas": {
 "cripto:AIOTUSDT|1w": {
 "t": 1798471510.10981,
+"z": false
+},
+"cripto:BANKUSDT|1w": {
+"t": 0,
 "z": false
 },
 "cripto:HUSDT|1w": {
@@ -29,6 +33,19 @@
 }
 },
 "historico": [
+{
+"e": "bb",
+"m": "Cripto",
+"n": "BANK",
+"r": [
+68.4,
+75.6,
+69.4,
+47.1
+],
+"t": "2026-12-28T14:20-03:00",
+"x": "Base do semanal · RSI 4h 75,6 · -0,2% da média 12"
+},
 {
 "e": "v",
 "m": "Cripto",
@@ -3662,18 +3679,6 @@
 18.6,
 33.5,
 44.9
-],
-"t": "2026-12-20T19:21-03:00"
-},
-{
-"e": "v",
-"m": "Cripto",
-"n": "DENT",
-"r": [
-16.7,
-22.9,
-25.1,
-40.3
 ],
 "t": "2026-12-20T19:21-03:00"
 }
