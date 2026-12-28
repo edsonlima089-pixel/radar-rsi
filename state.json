@@ -34,6 +34,19 @@
 },
 "historico": [
 {
+"e": "ta",
+"m": "Cripto",
+"n": "BANK",
+"r": [
+68.1,
+74.4,
+67.9,
+45.8
+],
+"t": "2026-12-28T14:24-03:00",
+"x": "1h +42,2% em 13h, volume 12,0x · 5m RSI 28,7 (1ª sobrevenda) · base 0,01364"
+},
+{
 "e": "bb",
 "m": "Cripto",
 "n": "BANK",
@@ -3669,18 +3682,6 @@
 41.4
 ],
 "t": "2026-12-20T19:21-03:00"
-},
-{
-"e": "v",
-"m": "Cripto",
-"n": "FIO",
-"r": [
-13.0,
-18.6,
-33.5,
-44.9
-],
-"t": "2026-12-20T19:21-03:00"
 }
 ],
 "iniciado": true,
@@ -3690,6 +3691,7 @@
 "cripto:1000RATSUSDT": "b1798430400",
 "cripto:AKEUSDT": "b1798408800",
 "cripto:ARKUSDT": "b1798441200",
+"cripto:BANKUSDT": "a1798470000",
 "cripto:BARDUSDT": "a1798372800",
 "cripto:BEATUSDT": "a1798387200",
 "cripto:BIRBUSDT": "b1798448400",
