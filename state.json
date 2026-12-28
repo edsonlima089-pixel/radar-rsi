@@ -10,7 +10,8 @@
 "cripto:ARCUSDT|1w": "b",
 "cripto:BANKUSDT|1w": "b",
 "cripto:HUSDT|1w": "b",
-"cripto:ICNTUSDT|1d": "b"
+"cripto:ICNTUSDT|1d": "b",
+"cripto:USUALUSDT|1d": "b"
 },
 "bases_iniciado": true,
 "bases_regra": "abertura do dia",
@@ -19,20 +20,29 @@
 "t": 1798471510.10981,
 "z": false
 },
-"cripto:ARCUSDT|1w": {
+"cripto:BANKUSDT|1w": {
 "t": 0,
-"z": false
-},
-"cripto:ICNTUSDT|1d": {
-"t": 1798470785.11089,
 "z": false
 },
 "cripto:USUALUSDT|1d": {
 "t": 1798481716.957621,
-"z": false
+"z": true
 }
 },
 "historico": [
+{
+"e": "bb",
+"m": "Cripto",
+"n": "USUAL",
+"r": [
+47.1,
+49.8,
+70.3,
+69.7
+],
+"t": "2026-12-28T15:37-03:00",
+"x": "Base do diário · RSI 1h 70,3 · -5,8% da média 12"
+},
 {
 "e": "bb",
 "m": "Cripto",
@@ -3674,18 +3684,6 @@
 15.8,
 23.7,
 37.8
-],
-"t": "2026-12-20T19:21-03:00"
-},
-{
-"e": "v",
-"m": "Cripto",
-"n": "SCRT",
-"r": [
-18.5,
-33.1,
-39.2,
-46.5
 ],
 "t": "2026-12-20T19:21-03:00"
 }
