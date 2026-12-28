@@ -18,12 +18,26 @@
 "cripto:HYPERUSDT|1w": "b",
 "cripto:ICNTUSDT|1d": "b",
 "cripto:KAVAUSDT|1d": "a",
+"cripto:MMTUSDT|4h": "b",
 "cripto:STRKUSDT|1d": "a",
 "cripto:TRXUSDT|1d": "a"
 },
 "bases_iniciado": true,
 "bases_regra": "abertura do dia",
 "historico": [
+{
+"e": "bb",
+"m": "Cripto",
+"n": "MMT",
+"r": [
+51.2,
+44.6,
+53.9,
+71.1
+],
+"t": "2026-12-28T10:01-03:00",
+"x": "Base do 4h · RSI 15m 71,1 · -0,9% da média 12"
+},
 {
 "e": "bb",
 "m": "Cripto",
