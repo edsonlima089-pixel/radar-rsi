@@ -24,15 +24,37 @@
 "z": true
 },
 "cripto:ICNTUSDT|1d": {
-"t": 0,
-"z": false
-},
-"cripto:OKBUSDT|1w": {
-"t": 1798467158.6359777,
-"z": false
+"t": 1798470785.11089,
+"z": true
 }
 },
 "historico": [
+{
+"e": "eb",
+"m": "Cripto",
+"n": "ICNT",
+"r": [
+44.1,
+52.9,
+79.5,
+69.6
+],
+"t": "2026-12-28T12:10-03:00",
+"x": "Base do diário · RSI 1h 79,5 + RSI 5m 74,1"
+},
+{
+"e": "ta",
+"m": "Cripto",
+"n": "H",
+"r": [
+30.6,
+60.5,
+57.9,
+44.6
+],
+"t": "2026-12-28T12:10-03:00",
+"x": "1h +33,0% em 11h, volume 4,8x · 5m RSI 25,3 (1ª sobrevenda) · base 0,003882"
+},
 {
 "e": "maxc",
 "m": "TradFi",
@@ -3650,30 +3672,6 @@
 27.5
 ],
 "t": "2026-12-20T19:21-03:00"
-},
-{
-"e": "maxv",
-"m": "Cripto",
-"n": "FORTH",
-"r": [
-15.9,
-25.0,
-20.2,
-20.5
-],
-"t": "2026-12-20T19:21-03:00"
-},
-{
-"e": "maxv",
-"m": "Cripto",
-"n": "BETA",
-"r": [
-15.2,
-19.4,
-24.1,
-20.7
-],
-"t": "2026-12-20T19:21-03:00"
 }
 ],
 "iniciado": true,
@@ -3695,6 +3693,7 @@
 "cripto:DATAIPUSDT": "b1798444800",
 "cripto:FHEUSDT": "b1798434000",
 "cripto:FIGHTUSDT": "b1798408800",
+"cripto:HUSDT": "a1798466400",
 "cripto:INITUSDT": "a1798394400",
 "cripto:INUSDT": "b1798444800",
 "cripto:KATUSDT": "b1798441200",
