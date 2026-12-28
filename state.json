@@ -1,6 +1,5 @@
 {
 "alertas": {
-"cripto:CVCUSDT": "v",
 "cripto:HOMEUSDT": "maxc",
 "cripto:MAGMAUSDT": "maxc",
 "tradfi:ANDURILUSDT": "c",
@@ -16,10 +15,6 @@
 "bases_regra": "abertura do dia",
 "entradas": {
 "cripto:AEVOUSDT|1w": {
-"t": 0,
-"z": false
-},
-"cripto:OKBUSDT|1w": {
 "t": 0,
 "z": false
 }
