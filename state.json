@@ -30,6 +30,19 @@
 {
 "e": "tb",
 "m": "Cripto",
+"n": "BRETT",
+"r": [
+38.5,
+34.9,
+44.2,
+64.6
+],
+"t": "2026-12-28T20:15-03:00",
+"x": "1h -9,0% em 12h, volume 3,5x · 5m RSI 73,1 (1ª sobrecompra) · base 0,002654"
+},
+{
+"e": "tb",
+"m": "Cripto",
 "n": "BIO",
 "r": [
 44.7,
@@ -3689,18 +3702,6 @@
 14.4
 ],
 "t": "2026-12-21T14:11-03:00"
-},
-{
-"e": "maxv",
-"m": "Cripto",
-"n": "COOKIE",
-"r": [
-18.9,
-18.6,
-28.3,
-12.6
-],
-"t": "2026-12-21T14:11-03:00"
 }
 ],
 "iniciado": true,
@@ -3716,6 +3717,7 @@
 "cripto:BIOUSDT": "b1798444800",
 "cripto:BIRBUSDT": "b1798448400",
 "cripto:BLURUSDT": "b1798441200",
+"cripto:BRETTUSDT": "b1798434000",
 "cripto:CHRUSDT": "a1798383600",
 "cripto:COAIUSDT": "b1798434000",
 "cripto:CROSSUSDT": "b1798441200",
