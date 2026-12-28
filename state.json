@@ -7,7 +7,6 @@
 "bases": {
 "cripto:AIOTUSDT|1w": "b",
 "cripto:ARCUSDT|1w": "b",
-"cripto:BANKUSDT|1w": "b",
 "cripto:BNBUSDT|1d": "a",
 "cripto:BSVUSDT|4h": "b",
 "cripto:CFXUSDT|4h": "b",
@@ -19,11 +18,25 @@
 "cripto:KAVAUSDT|1d": "a",
 "cripto:MMTUSDT|4h": "b",
 "cripto:STRKUSDT|1d": "a",
-"cripto:TRXUSDT|1d": "a"
+"cripto:TRXUSDT|1d": "a",
+"cripto:TXUSDT|4h": "b"
 },
 "bases_iniciado": true,
 "bases_regra": "abertura do dia",
 "historico": [
+{
+"e": "bb",
+"m": "Cripto",
+"n": "TX",
+"r": [
+30.9,
+40.2,
+51.5,
+73.0
+],
+"t": "2026-12-28T10:09-03:00",
+"x": "Base do 4h · RSI 15m 73,0 · -1,2% da média 12"
+},
 {
 "e": "bb",
 "m": "Cripto",
