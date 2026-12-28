@@ -2,17 +2,87 @@
 "alertas": {
 "cripto:HOMEUSDT": "maxc",
 "cripto:MAGMAUSDT": "maxc",
-"tradfi:ANDURILUSDT": "c",
-"tradfi:GPROUSDT": "maxc"
+"tradfi:ANDURILUSDT": "c"
 },
 "bases": {
+"cripto:AKEUSDT|4h": "b",
 "cripto:BNBUSDT|1d": "a",
+"cripto:CROSSUSDT|4h": "b",
+"cripto:HUSDT|1w": "b",
+"cripto:HYPERUSDT|1w": "b",
+"cripto:ICNTUSDT|1d": "b",
 "cripto:KAVAUSDT|1d": "a",
 "cripto:STRKUSDT|1d": "a",
 "cripto:TRXUSDT|1d": "a"
 },
 "bases_iniciado": true,
+"bases_regra": "abertura do dia",
 "historico": [
+{
+"e": "bb",
+"m": "Cripto",
+"n": "AKE",
+"r": [
+32.4,
+45.4,
+57.3,
+70.2
+],
+"t": "2026-12-28T09:35-03:00",
+"x": "Base do 4h · RSI 15m 70,2 · -0,3% da média 12"
+},
+{
+"e": "bb",
+"m": "Cripto",
+"n": "CROSS",
+"r": [
+39.5,
+48.3,
+55.5,
+71.2
+],
+"t": "2026-12-28T09:35-03:00",
+"x": "Base do 4h · RSI 15m 71,2 · -0,1% da média 12"
+},
+{
+"e": "bb",
+"m": "Cripto",
+"n": "ICNT",
+"r": [
+42.4,
+48.0,
+75.0,
+66.8
+],
+"t": "2026-12-28T09:35-03:00",
+"x": "Base do diário · RSI 1h 75,0 · -29,3% da média 12"
+},
+{
+"e": "bb",
+"m": "Cripto",
+"n": "HYPER",
+"r": [
+56.2,
+75.9,
+74.3,
+73.4
+],
+"t": "2026-12-28T09:35-03:00",
+"x": "Base do semanal · RSI 4h 75,9 · -17,5% da média 12"
+},
+{
+"e": "bb",
+"m": "Cripto",
+"n": "H",
+"r": [
+34.3,
+71.4,
+86.5,
+87.3
+],
+"t": "2026-12-28T09:35-03:00",
+"x": "Base do semanal · RSI 4h 71,4 · -79,0% da média 12"
+},
 {
 "e": "maxc",
 "m": "TradFi",
@@ -3333,6 +3403,7 @@
 "cripto:VTHOUSDT": "a1798416000",
 "cripto:ZILUSDT": "a1798401600",
 "cripto:ZKCUSDT": "b1798444800",
+"cripto:我踏马来了USDT": "a1798376400",
 "tradfi:ALABUSDT": "b1798441200",
 "tradfi:ANDURILUSDT": "a1798394400",
 "tradfi:ASMLUSDT": "b1798441200",
