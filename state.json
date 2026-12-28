@@ -1,6 +1,5 @@
 {
 "alertas": {
-"cripto:CVCUSDT": "v",
 "cripto:HOMEUSDT": "maxc",
 "cripto:MAGMAUSDT": "maxc",
 "tradfi:ANDURILUSDT": "c",
@@ -19,8 +18,8 @@
 "t": 1798491686.0889452,
 "z": false
 },
-"cripto:HUMAUSDT|1w": {
-"t": 1798489290.3565118,
+"cripto:OKBUSDT|1w": {
+"t": 0,
 "z": false
 }
 },
