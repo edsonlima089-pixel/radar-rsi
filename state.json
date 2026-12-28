@@ -22,10 +22,6 @@
 "t": 0,
 "z": false
 },
-"cripto:HUSDT|1w": {
-"t": 1798477388.4814887,
-"z": false
-},
 "cripto:ICNTUSDT|1d": {
 "t": 1798470785.11089,
 "z": false
@@ -3716,13 +3712,13 @@
 "cripto:NIGHTUSDT": "a1798398000",
 "cripto:PIPPINUSDT": "a1798394400",
 "cripto:PROVEUSDT": "b1798441200",
-"cripto:PUMPUSDT": "a1798394400",
+"cripto:PUMPUSDT": "a1798398000",
 "cripto:PYTHUSDT": "b1798444800",
 "cripto:RUNEUSDT": "a1798394400",
 "cripto:SANTOSUSDT": "b1798441200",
 "cripto:SOLVUSDT": "b1798426800",
 "cripto:STONKUSDT": "b1798441200",
-"cripto:THEUSDT": "a1798394400",
+"cripto:THEUSDT": "a1798408800",
 "cripto:TOWNSUSDT": "b1798441200",
 "cripto:VTHOUSDT": "a1798416000",
 "cripto:ZILUSDT": "a1798401600",
