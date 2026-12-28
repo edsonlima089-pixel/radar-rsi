@@ -1,5 +1,6 @@
 {
 "alertas": {
+"cripto:CVCUSDT": "v",
 "cripto:HOMEUSDT": "maxc",
 "cripto:MAGMAUSDT": "maxc",
 "tradfi:ANDURILUSDT": "c",
@@ -18,16 +19,37 @@
 "t": 1798471510.10981,
 "z": false
 },
-"cripto:ARCUSDT|1w": {
-"t": 0,
-"z": false
-},
 "cripto:SPACEUSDT|1d": {
 "t": 1798484887.8362942,
 "z": true
 }
 },
 "historico": [
+{
+"e": "ta",
+"m": "Cripto",
+"n": "MEME",
+"r": [
+52.8,
+52.3,
+50.0,
+38.8
+],
+"t": "2026-12-28T16:30-03:00",
+"x": "1h +13,8% em 8h, volume 2,8x · 5m RSI 29,5 (1ª sobrevenda) · base 0,0003582"
+},
+{
+"e": "v",
+"m": "Cripto",
+"n": "CVC",
+"r": [
+20.0,
+29.4,
+31.9,
+44.4
+],
+"t": "2026-12-28T16:30-03:00"
+},
 {
 "e": "bb",
 "m": "Cripto",
@@ -3664,30 +3686,6 @@
 98.0
 ],
 "t": "2026-12-21T10:14-03:00"
-},
-{
-"e": "maxc",
-"m": "Cripto",
-"n": "BTTC",
-"r": [
-80.3,
-95.6,
-95.4,
-99.8
-],
-"t": "2026-12-21T08:28-03:00"
-},
-{
-"e": "v",
-"m": "Cripto",
-"n": "MOVR",
-"r": [
-19.7,
-37.4,
-41.0,
-47.2
-],
-"t": "2026-12-21T03:37-03:00"
 }
 ],
 "iniciado": true,
@@ -3716,6 +3714,7 @@
 "cripto:KATUSDT": "b1798441200",
 "cripto:KGENUSDT": "b1798441200",
 "cripto:MAGICUSDT": "b1798441200",
+"cripto:MEMEUSDT": "a1798466400",
 "cripto:MONUSDT": "b1798444800",
 "cripto:MUSDT": "b1798434000",
 "cripto:NIGHTUSDT": "a1798398000",
