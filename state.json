@@ -26,6 +26,32 @@
 {
 "e": "tb",
 "m": "Cripto",
+"n": "LUMIA",
+"r": [
+34.0,
+43.8,
+50.7,
+69.2
+],
+"t": "2026-12-28T20:35-03:00",
+"x": "1h -6,2% em 13h, volume 3,1x · 5m RSI 73,7 (1ª sobrecompra) · base 0,03312"
+},
+{
+"e": "tb",
+"m": "Cripto",
+"n": "HMSTR",
+"r": [
+42.1,
+41.8,
+49.2,
+64.8
+],
+"t": "2026-12-28T20:35-03:00",
+"x": "1h -6,3% em 13h, volume 3,8x · 5m RSI 70,3 (1ª sobrecompra) · base 0,0001005"
+},
+{
+"e": "tb",
+"m": "Cripto",
 "n": "BRETT",
 "r": [
 38.5,
@@ -3674,30 +3700,6 @@
 10.5
 ],
 "t": "2026-12-21T14:11-03:00"
-},
-{
-"e": "maxv",
-"m": "Cripto",
-"n": "CTK",
-"r": [
-14.0,
-15.2,
-19.4,
-7.4
-],
-"t": "2026-12-21T14:11-03:00"
-},
-{
-"e": "maxv",
-"m": "Cripto",
-"n": "CRO",
-"r": [
-12.7,
-16.7,
-27.3,
-14.4
-],
-"t": "2026-12-21T14:11-03:00"
 }
 ],
 "iniciado": true,
@@ -3723,11 +3725,13 @@
 "cripto:ELSAUSDT": "a1798444800",
 "cripto:FHEUSDT": "b1798434000",
 "cripto:FIGHTUSDT": "b1798412400",
+"cripto:HMSTRUSDT": "b1798441200",
 "cripto:HUSDT": "a1798466400",
 "cripto:INITUSDT": "a1798394400",
 "cripto:INUSDT": "b1798444800",
 "cripto:KATUSDT": "b1798441200",
 "cripto:KGENUSDT": "b1798441200",
+"cripto:LUMIAUSDT": "b1798441200",
 "cripto:MAGICUSDT": "b1798441200",
 "cripto:MEMEUSDT": "a1798466400",
 "cripto:MONUSDT": "b1798444800",
