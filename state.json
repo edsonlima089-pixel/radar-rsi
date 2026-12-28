@@ -3,7 +3,7 @@
 "cripto:HOMEUSDT": "maxc",
 "cripto:MAGMAUSDT": "maxc",
 "tradfi:ANDURILUSDT": "c",
-"tradfi:GPROUSDT": "c"
+"tradfi:GPROUSDT": "maxc"
 },
 "bases": {
 "cripto:AIOTUSDT|1w": "b",
@@ -22,7 +22,7 @@
 },
 "cripto:ARCUSDT|1w": {
 "t": 1798467879.8509917,
-"z": false
+"z": true
 },
 "cripto:ICNTUSDT|1d": {
 "t": 0,
@@ -34,6 +34,18 @@
 }
 },
 "historico": [
+{
+"e": "maxc",
+"m": "TradFi",
+"n": "GPRO",
+"r": [
+82.7,
+83.6,
+81.3,
+73.0
+],
+"t": "2026-12-28T11:58-03:00"
+},
 {
 "e": "tb",
 "m": "Cripto",
@@ -3661,18 +3673,6 @@
 19.4,
 24.1,
 20.7
-],
-"t": "2026-12-20T19:21-03:00"
-},
-{
-"e": "maxv",
-"m": "Cripto",
-"n": "ALPHA",
-"r": [
-16.2,
-23.2,
-24.8,
-25.9
 ],
 "t": "2026-12-20T19:21-03:00"
 }
