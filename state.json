@@ -51,6 +51,32 @@
 },
 "historico": [
 {
+"e": "tb",
+"m": "Cripto",
+"n": "POWER",
+"r": [
+54.6,
+41.8,
+42.3,
+49.8
+],
+"t": "2026-12-29T10:15-03:00",
+"x": "1h -21,0% em 4h, volume 2,8x · 5m RSI 73,3 (1ª sobrecompra) · base 0,15421"
+},
+{
+"e": "ta",
+"m": "Cripto",
+"n": "AEVO",
+"r": [
+53.1,
+52.1,
+41.5,
+35.2
+],
+"t": "2026-12-29T10:15-03:00",
+"x": "1h +21,8% em 13h, volume 3,2x · 5m RSI 28,7 (1ª sobrevenda) · base 0,01506"
+},
+{
 "e": "eb",
 "m": "Cripto",
 "n": "YB",
@@ -3797,30 +3823,6 @@
 11.0
 ],
 "t": "2026-12-21T14:11-03:00"
-},
-{
-"e": "v",
-"m": "Cripto",
-"n": "YFI",
-"r": [
-17.5,
-18.9,
-42.9,
-12.0
-],
-"t": "2026-12-21T14:11-03:00"
-},
-{
-"e": "v",
-"m": "Cripto",
-"n": "XRP",
-"r": [
-15.7,
-22.2,
-31.7,
-11.3
-],
-"t": "2026-12-21T14:11-03:00"
 }
 ],
 "iniciado": true,
@@ -3828,6 +3830,7 @@
 "semana": "2026-53",
 "tendencia": {
 "cripto:1000RATSUSDT": "b1798430400",
+"cripto:AEVOUSDT": "a1798524000",
 "cripto:AKEUSDT": "b1798408800",
 "cripto:ARKUSDT": "b1798441200",
 "cripto:BANKUSDT": "a1798470000",
@@ -3862,6 +3865,7 @@
 "cripto:NIGHTUSDT": "a1798398000",
 "cripto:OPENUSDT": "b1798477200",
 "cripto:PIPPINUSDT": "a1798394400",
+"cripto:POWERUSDT": "b1798531200",
 "cripto:PROVEUSDT": "b1798455600",
 "cripto:PUMPUSDT": "a1798405200",
 "cripto:PYTHUSDT": "b1798452000",
