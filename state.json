@@ -5,6 +5,7 @@
 "tradfi:GPROUSDT": "c"
 },
 "bases": {
+"cripto:AEVOUSDT|1w": "b",
 "cripto:DODOXUSDT|1d": "b",
 "cripto:EDENUSDT|1d": "b",
 "cripto:LISTAUSDT|1w": "a",
@@ -15,6 +16,10 @@
 "bases_iniciado": true,
 "bases_regra": "abertura do dia",
 "entradas": {
+"cripto:AEVOUSDT|1w": {
+"t": 0,
+"z": false
+},
 "cripto:DODOXUSDT|1d": {
 "t": 0,
 "z": false
@@ -28,11 +33,37 @@
 "z": false
 },
 "cripto:ZAMAUSDT|1d": {
-"t": 0,
-"z": false
+"t": 1798534117.5582333,
+"z": true
 }
 },
 "historico": [
+{
+"e": "eb",
+"m": "Cripto",
+"n": "ZAMA",
+"r": [
+32.2,
+54.2,
+72.6,
+72.6
+],
+"t": "2026-12-29T05:46-03:00",
+"x": "Base do diário · RSI 1h 72,6 + RSI 5m 70,1"
+},
+{
+"e": "bb",
+"m": "Cripto",
+"n": "AEVO",
+"r": [
+66.2,
+81.7,
+67.2,
+57.7
+],
+"t": "2026-12-29T05:46-03:00",
+"x": "Base do semanal · RSI 4h 81,7 · -0,1% da média 12"
+},
 {
 "e": "ta",
 "m": "Cripto",
@@ -3739,30 +3770,6 @@
 29.3,
 55.7,
 62.9
-],
-"t": "2026-12-21T14:11-03:00"
-},
-{
-"e": "v",
-"m": "Cripto",
-"n": "HIVE",
-"r": [
-18.2,
-12.9,
-49.8,
-8.6
-],
-"t": "2026-12-21T14:11-03:00"
-},
-{
-"e": "v",
-"m": "Cripto",
-"n": "GRT",
-"r": [
-18.7,
-23.3,
-32.0,
-14.0
 ],
 "t": "2026-12-21T14:11-03:00"
 }
