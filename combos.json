@@ -1,0 +1,1007 @@
+{
+ "gerado": "2026-12-29 15:53 UTC",
+ "moedas": 300,
+ "combos": [
+  {
+   "tf": "1h",
+   "lado": "a",
+   "g": "DMI: +DI x -DI com ADX > 25",
+   "k": [
+    "Squeeze Momentum (LazyBear) soltando"
+   ],
+   "c": "DMI: +DI x -DI com ADX > 25 + Squeeze Momentum (LazyBear) soltando",
+   "ni": 100,
+   "nf": 46,
+   "a1i": 86.0,
+   "a1f": 73.9,
+   "r2f": 0.22
+  },
+  {
+   "tf": "1h",
+   "lado": "a",
+   "g": "DMI: +DI x -DI com ADX > 25",
+   "k": [
+    "Squeeze Momentum (LazyBear) soltando",
+    "ADX > 25"
+   ],
+   "c": "DMI: +DI x -DI com ADX > 25 + Squeeze Momentum (LazyBear) soltando + ADX > 25",
+   "ni": 100,
+   "nf": 46,
+   "a1i": 86.0,
+   "a1f": 73.9,
+   "r2f": 0.22
+  },
+  {
+   "tf": "1h",
+   "lado": "a",
+   "g": "Chandelier Exit (22, 3)",
+   "k": [
+    "Cruzamento EMA 9 x 21",
+    "DMI: +DI x -DI com ADX > 25"
+   ],
+   "c": "Chandelier Exit (22, 3) + Cruzamento EMA 9 x 21 + DMI: +DI x -DI com ADX > 25",
+   "ni": 140,
+   "nf": 80,
+   "a1i": 73.6,
+   "a1f": 72.5,
+   "r2f": 0.67
+  },
+  {
+   "tf": "1h",
+   "lado": "a",
+   "g": "Chandelier Exit (22, 3)",
+   "k": [
+    "DMI: +DI x -DI com ADX > 25",
+    "Squeeze Momentum (LazyBear) soltando"
+   ],
+   "c": "Chandelier Exit (22, 3) + DMI: +DI x -DI com ADX > 25 + Squeeze Momentum (LazyBear) soltando",
+   "ni": 96,
+   "nf": 50,
+   "a1i": 76.0,
+   "a1f": 72.0,
+   "r2f": 0.54
+  },
+  {
+   "tf": "1h",
+   "lado": "a",
+   "g": "Parabolic SAR virando",
+   "k": [
+    "Bollinger: volta para dentro da banda",
+    "Aroon 25 cruzando"
+   ],
+   "c": "Parabolic SAR virando + Bollinger: volta para dentro da banda + Aroon 25 cruzando",
+   "ni": 96,
+   "nf": 66,
+   "a1i": 71.9,
+   "a1f": 72.7,
+   "r2f": 0.39
+  },
+  {
+   "tf": "1h",
+   "lado": "a",
+   "g": "SSL Channel 10 virando",
+   "k": [
+    "Bollinger: volta para dentro da banda",
+    "Aroon 25 cruzando"
+   ],
+   "c": "SSL Channel 10 virando + Bollinger: volta para dentro da banda + Aroon 25 cruzando",
+   "ni": 90,
+   "nf": 58,
+   "a1i": 71.1,
+   "a1f": 75.9,
+   "r2f": 0.42
+  },
+  {
+   "tf": "1d",
+   "lado": "a",
+   "g": "WaveTrend (LazyBear) cruzando em -60/+60",
+   "k": [
+    "RSI 14 cruzando 30/70",
+    "Engolfo no fundo/topo de 20 velas"
+   ],
+   "c": "WaveTrend (LazyBear) cruzando em -60/+60 + RSI 14 cruzando 30/70 + Engolfo no fundo/topo de 20 velas",
+   "ni": 123,
+   "nf": 68,
+   "a1i": 70.7,
+   "a1f": 73.5,
+   "r2f": 0.5
+  },
+  {
+   "tf": "1h",
+   "lado": "a",
+   "g": "Chandelier Exit (22, 3)",
+   "k": [
+    "DMI: +DI x -DI com ADX > 25",
+    "Aroon 25 cruzando"
+   ],
+   "c": "Chandelier Exit (22, 3) + DMI: +DI x -DI com ADX > 25 + Aroon 25 cruzando",
+   "ni": 147,
+   "nf": 98,
+   "a1i": 71.4,
+   "a1f": 70.4,
+   "r2f": 0.5
+  },
+  {
+   "tf": "1h",
+   "lado": "a",
+   "g": "Chandelier Exit (22, 3)",
+   "k": [
+    "Donchian 20: rompimento",
+    "DMI: +DI x -DI com ADX > 25"
+   ],
+   "c": "Chandelier Exit (22, 3) + Donchian 20: rompimento + DMI: +DI x -DI com ADX > 25",
+   "ni": 177,
+   "nf": 112,
+   "a1i": 70.1,
+   "a1f": 71.4,
+   "r2f": 0.51
+  },
+  {
+   "tf": "1h",
+   "lado": "a",
+   "g": "DMI: +DI x -DI com ADX > 25",
+   "k": [
+    "Bollinger: rompe a banda",
+    "Donchian 20: rompimento"
+   ],
+   "c": "DMI: +DI x -DI com ADX > 25 + Bollinger: rompe a banda + Donchian 20: rompimento",
+   "ni": 121,
+   "nf": 96,
+   "a1i": 71.1,
+   "a1f": 69.8,
+   "r2f": 0.43
+  },
+  {
+   "tf": "1h",
+   "lado": "a",
+   "g": "Chandelier Exit (22, 3)",
+   "k": [
+    "Bollinger: rompe a banda",
+    "DMI: +DI x -DI com ADX > 25"
+   ],
+   "c": "Chandelier Exit (22, 3) + Bollinger: rompe a banda + DMI: +DI x -DI com ADX > 25",
+   "ni": 172,
+   "nf": 125,
+   "a1i": 70.3,
+   "a1f": 69.6,
+   "r2f": 0.51
+  },
+  {
+   "tf": "1d",
+   "lado": "a",
+   "g": "WaveTrend (LazyBear) cruzando em -60/+60",
+   "k": [
+    "Williams %R saindo de -80/-20",
+    "Engolfo no fundo/topo de 20 velas"
+   ],
+   "c": "WaveTrend (LazyBear) cruzando em -60/+60 + Williams %R saindo de -80/-20 + Engolfo no fundo/topo de 20 velas",
+   "ni": 136,
+   "nf": 100,
+   "a1i": 72.1,
+   "a1f": 69.0,
+   "r2f": 0.18
+  },
+  {
+   "tf": "4h",
+   "lado": "b",
+   "g": "CCI 20 saindo de -100/+100",
+   "k": [
+    "Stoch RSI (cruza abaixo de 20 / acima de 80)",
+    "DMI: +DI x -DI com ADX > 25"
+   ],
+   "c": "CCI 20 saindo de -100/+100 + Stoch RSI (cruza abaixo de 20 / acima de 80) + DMI: +DI x -DI com ADX > 25",
+   "ni": 130,
+   "nf": 73,
+   "a1i": 69.2,
+   "a1f": 68.5,
+   "r2f": 0.65
+  },
+  {
+   "tf": "4h",
+   "lado": "b",
+   "g": "UT Bot (ATR 10, sensibilidade 1)",
+   "k": [
+    "Stoch RSI (cruza abaixo de 20 / acima de 80)",
+    "DMI: +DI x -DI com ADX > 25"
+   ],
+   "c": "UT Bot (ATR 10, sensibilidade 1) + Stoch RSI (cruza abaixo de 20 / acima de 80) + DMI: +DI x -DI com ADX > 25",
+   "ni": 143,
+   "nf": 76,
+   "a1i": 69.9,
+   "a1f": 68.4,
+   "r2f": 0.67
+  },
+  {
+   "tf": "1d",
+   "lado": "b",
+   "g": "Hull MA 55 virando",
+   "k": [
+    "Williams %R saindo de -80/-20",
+    "ADX > 25"
+   ],
+   "c": "Hull MA 55 virando + Williams %R saindo de -80/-20 + ADX > 25",
+   "ni": 136,
+   "nf": 88,
+   "a1i": 68.4,
+   "a1f": 72.7,
+   "r2f": 0.73
+  },
+  {
+   "tf": "4h",
+   "lado": "b",
+   "g": "Williams %R saindo de -80/-20",
+   "k": [
+    "Cruzamento EMA 9 x 21",
+    "Tendência a favor (EMA 200)"
+   ],
+   "c": "Williams %R saindo de -80/-20 + Cruzamento EMA 9 x 21 + Tendência a favor (EMA 200)",
+   "ni": 88,
+   "nf": 79,
+   "a1i": 77.3,
+   "a1f": 68.4,
+   "r2f": 0.65
+  },
+  {
+   "tf": "4h",
+   "lado": "b",
+   "g": "Williams %R saindo de -80/-20",
+   "k": [
+    "Cruzamento EMA 9 x 21 a favor da EMA 200",
+    "Tendência a favor (EMA 200)"
+   ],
+   "c": "Williams %R saindo de -80/-20 + Cruzamento EMA 9 x 21 a favor da EMA 200 + Tendência a favor (EMA 200)",
+   "ni": 88,
+   "nf": 79,
+   "a1i": 77.3,
+   "a1f": 68.4,
+   "r2f": 0.65
+  },
+  {
+   "tf": "1d",
+   "lado": "a",
+   "g": "Stoch RSI (cruza abaixo de 20 / acima de 80)",
+   "k": [
+    "UT Bot (ATR 10, sensibilidade 1)",
+    "BTC a favor (EMA 200 do BTC)"
+   ],
+   "c": "Stoch RSI (cruza abaixo de 20 / acima de 80) + UT Bot (ATR 10, sensibilidade 1) + BTC a favor (EMA 200 do BTC)",
+   "ni": 158,
+   "nf": 63,
+   "a1i": 68.4,
+   "a1f": 69.8,
+   "r2f": 0.72
+  },
+  {
+   "tf": "4h",
+   "lado": "b",
+   "g": "Estocástico 14,3 (cruza abaixo de 20 / acima de 80)",
+   "k": [
+    "Tendência a favor (EMA 200)",
+    "BTC a favor (EMA 200 do BTC)"
+   ],
+   "c": "Estocástico 14,3 (cruza abaixo de 20 / acima de 80) + Tendência a favor (EMA 200) + BTC a favor (EMA 200 do BTC)",
+   "ni": 154,
+   "nf": 1322,
+   "a1i": 68.2,
+   "a1f": 68.1,
+   "r2f": 0.65
+  },
+  {
+   "tf": "1h",
+   "lado": "a",
+   "g": "DMI: +DI x -DI com ADX > 25",
+   "k": [
+    "Bollinger: rompe a banda",
+    "Chandelier Exit (22, 3)"
+   ],
+   "c": "DMI: +DI x -DI com ADX > 25 + Bollinger: rompe a banda + Chandelier Exit (22, 3)",
+   "ni": 84,
+   "nf": 78,
+   "a1i": 67.9,
+   "a1f": 80.8,
+   "r2f": 0.65
+  },
+  {
+   "tf": "4h",
+   "lado": "b",
+   "g": "Williams %R saindo de -80/-20",
+   "k": [
+    "Cruzamento EMA 9 x 21 a favor da EMA 200"
+   ],
+   "c": "Williams %R saindo de -80/-20 + Cruzamento EMA 9 x 21 a favor da EMA 200",
+   "ni": 99,
+   "nf": 87,
+   "a1i": 75.8,
+   "a1f": 67.8,
+   "r2f": 0.66
+  },
+  {
+   "tf": "4h",
+   "lado": "b",
+   "g": "Williams %R saindo de -80/-20",
+   "k": [
+    "Cruzamento EMA 9 x 21",
+    "Cruzamento EMA 9 x 21 a favor da EMA 200"
+   ],
+   "c": "Williams %R saindo de -80/-20 + Cruzamento EMA 9 x 21 + Cruzamento EMA 9 x 21 a favor da EMA 200",
+   "ni": 99,
+   "nf": 87,
+   "a1i": 75.8,
+   "a1f": 67.8,
+   "r2f": 0.66
+  },
+  {
+   "tf": "1d",
+   "lado": "b",
+   "g": "Heikin Ashi: 2 velas virando de cor",
+   "k": [
+    "Cruzamento EMA 9 x 21",
+    "Volume > 1,5x a média"
+   ],
+   "c": "Heikin Ashi: 2 velas virando de cor + Cruzamento EMA 9 x 21 + Volume > 1,5x a média",
+   "ni": 87,
+   "nf": 49,
+   "a1i": 67.8,
+   "a1f": 69.4,
+   "r2f": 0.88
+  },
+  {
+   "tf": "1h",
+   "lado": "a",
+   "g": "QQE (RSI 14, 5, 4,236) cruzando",
+   "k": [
+    "Bollinger: volta para dentro da banda",
+    "Aroon 25 cruzando"
+   ],
+   "c": "QQE (RSI 14, 5, 4,236) cruzando + Bollinger: volta para dentro da banda + Aroon 25 cruzando",
+   "ni": 80,
+   "nf": 59,
+   "a1i": 68.8,
+   "a1f": 67.8,
+   "r2f": 0.38
+  },
+  {
+   "tf": "4h",
+   "lado": "b",
+   "g": "Williams %R saindo de -80/-20",
+   "k": [
+    "Parabolic SAR virando",
+    "Tendência a favor (EMA 200)"
+   ],
+   "c": "Williams %R saindo de -80/-20 + Parabolic SAR virando + Tendência a favor (EMA 200)",
+   "ni": 214,
+   "nf": 296,
+   "a1i": 71.5,
+   "a1f": 67.6,
+   "r2f": 0.57
+  },
+  {
+   "tf": "4h",
+   "lado": "b",
+   "g": "SSL Channel 10 virando",
+   "k": [
+    "RSI 2 (Connors) + média 200",
+    "Estocástico 14,3 (cruza abaixo de 20 / acima de 80)"
+   ],
+   "c": "SSL Channel 10 virando + RSI 2 (Connors) + média 200 + Estocástico 14,3 (cruza abaixo de 20 / acima de 80)",
+   "ni": 135,
+   "nf": 132,
+   "a1i": 67.4,
+   "a1f": 70.5,
+   "r2f": 0.36
+  },
+  {
+   "tf": "1h",
+   "lado": "a",
+   "g": "DMI: +DI x -DI com ADX > 25",
+   "k": [
+    "Donchian 20: rompimento",
+    "Heikin Ashi: 2 velas virando de cor"
+   ],
+   "c": "DMI: +DI x -DI com ADX > 25 + Donchian 20: rompimento + Heikin Ashi: 2 velas virando de cor",
+   "ni": 150,
+   "nf": 83,
+   "a1i": 67.3,
+   "a1f": 73.5,
+   "r2f": 0.49
+  },
+  {
+   "tf": "4h",
+   "lado": "b",
+   "g": "Ichimoku: Tenkan x Kijun fora da nuvem",
+   "k": [
+    "QQE (RSI 14, 5, 4,236) cruzando",
+    "Volume > 1,5x a média"
+   ],
+   "c": "Ichimoku: Tenkan x Kijun fora da nuvem + QQE (RSI 14, 5, 4,236) cruzando + Volume > 1,5x a média",
+   "ni": 94,
+   "nf": 110,
+   "a1i": 69.1,
+   "a1f": 67.3,
+   "r2f": 0.25
+  },
+  {
+   "tf": "1h",
+   "lado": "a",
+   "g": "Donchian 20: rompimento",
+   "k": [
+    "DMI: +DI x -DI com ADX > 25",
+    "Squeeze Momentum (LazyBear) soltando"
+   ],
+   "c": "Donchian 20: rompimento + DMI: +DI x -DI com ADX > 25 + Squeeze Momentum (LazyBear) soltando",
+   "ni": 167,
+   "nf": 58,
+   "a1i": 71.9,
+   "a1f": 67.2,
+   "r2f": 0.37
+  },
+  {
+   "tf": "1d",
+   "lado": "b",
+   "g": "UT Bot (ATR 10, sensibilidade 1)",
+   "k": [
+    "Aroon 25 cruzando",
+    "ADX > 25"
+   ],
+   "c": "UT Bot (ATR 10, sensibilidade 1) + Aroon 25 cruzando + ADX > 25",
+   "ni": 137,
+   "nf": 73,
+   "a1i": 69.3,
+   "a1f": 67.1,
+   "r2f": 0.55
+  },
+  {
+   "tf": "1h",
+   "lado": "a",
+   "g": "Chandelier Exit (22, 3)",
+   "k": [
+    "Bollinger: volta para dentro da banda",
+    "Aroon 25 cruzando"
+   ],
+   "c": "Chandelier Exit (22, 3) + Bollinger: volta para dentro da banda + Aroon 25 cruzando",
+   "ni": 85,
+   "nf": 53,
+   "a1i": 67.1,
+   "a1f": 71.7,
+   "r2f": 0.29
+  },
+  {
+   "tf": "1d",
+   "lado": "b",
+   "g": "DMI: +DI x -DI com ADX > 25",
+   "k": [
+    "UT Bot (ATR 10, sensibilidade 1)",
+    "BTC a favor (EMA 200 do BTC)"
+   ],
+   "c": "DMI: +DI x -DI com ADX > 25 + UT Bot (ATR 10, sensibilidade 1) + BTC a favor (EMA 200 do BTC)",
+   "ni": 137,
+   "nf": 145,
+   "a1i": 67.9,
+   "a1f": 66.9,
+   "r2f": 0.47
+  },
+  {
+   "tf": "4h",
+   "lado": "b",
+   "g": "SSL Channel 10 virando",
+   "k": [
+    "RSI 2 (Connors) + média 200",
+    "Fisher Transform 9 cruzando"
+   ],
+   "c": "SSL Channel 10 virando + RSI 2 (Connors) + média 200 + Fisher Transform 9 cruzando",
+   "ni": 187,
+   "nf": 183,
+   "a1i": 66.8,
+   "a1f": 72.1,
+   "r2f": 0.39
+  },
+  {
+   "tf": "1h",
+   "lado": "a",
+   "g": "Bollinger: rompe a banda",
+   "k": [
+    "DMI: +DI x -DI com ADX > 25",
+    "Squeeze Momentum (LazyBear) soltando"
+   ],
+   "c": "Bollinger: rompe a banda + DMI: +DI x -DI com ADX > 25 + Squeeze Momentum (LazyBear) soltando",
+   "ni": 122,
+   "nf": 57,
+   "a1i": 74.6,
+   "a1f": 66.7,
+   "r2f": 0.29
+  },
+  {
+   "tf": "4h",
+   "lado": "b",
+   "g": "CCI 20 saindo de -100/+100",
+   "k": [
+    "Bollinger: volta para dentro da banda",
+    "DMI: +DI x -DI com ADX > 25"
+   ],
+   "c": "CCI 20 saindo de -100/+100 + Bollinger: volta para dentro da banda + DMI: +DI x -DI com ADX > 25",
+   "ni": 113,
+   "nf": 45,
+   "a1i": 68.1,
+   "a1f": 66.7,
+   "r2f": 0.75
+  },
+  {
+   "tf": "4h",
+   "lado": "b",
+   "g": "DMI: +DI x -DI com ADX > 25",
+   "k": [
+    "RSI 2 (Connors) + média 200",
+    "CCI 20 saindo de -100/+100"
+   ],
+   "c": "DMI: +DI x -DI com ADX > 25 + RSI 2 (Connors) + média 200 + CCI 20 saindo de -100/+100",
+   "ni": 86,
+   "nf": 72,
+   "a1i": 68.6,
+   "a1f": 66.7,
+   "r2f": 0.57
+  },
+  {
+   "tf": "1d",
+   "lado": "a",
+   "g": "Estocástico 14,3 (cruza abaixo de 20 / acima de 80)",
+   "k": [
+    "UT Bot (ATR 10, sensibilidade 1)",
+    "Engolfo no fundo/topo de 20 velas"
+   ],
+   "c": "Estocástico 14,3 (cruza abaixo de 20 / acima de 80) + UT Bot (ATR 10, sensibilidade 1) + Engolfo no fundo/topo de 20 velas",
+   "ni": 130,
+   "nf": 60,
+   "a1i": 73.1,
+   "a1f": 66.7,
+   "r2f": 0.55
+  },
+  {
+   "tf": "1d",
+   "lado": "a",
+   "g": "QQE (RSI 14, 5, 4,236) cruzando",
+   "k": [
+    "WaveTrend (LazyBear) cruzando em -60/+60",
+    "Engolfo no fundo/topo de 20 velas"
+   ],
+   "c": "QQE (RSI 14, 5, 4,236) cruzando + WaveTrend (LazyBear) cruzando em -60/+60 + Engolfo no fundo/topo de 20 velas",
+   "ni": 93,
+   "nf": 56,
+   "a1i": 66.7,
+   "a1f": 67.9,
+   "r2f": 0.58
+  },
+  {
+   "tf": "1d",
+   "lado": "b",
+   "g": "Bollinger: rompe a banda",
+   "k": [
+    "RSI 2 (Connors) + média 200"
+   ],
+   "c": "Bollinger: rompe a banda + RSI 2 (Connors) + média 200",
+   "ni": 100,
+   "nf": 78,
+   "a1i": 71.0,
+   "a1f": 66.7,
+   "r2f": 0.21
+  },
+  {
+   "tf": "1d",
+   "lado": "b",
+   "g": "Bollinger: rompe a banda",
+   "k": [
+    "RSI 2 (Connors) + média 200",
+    "SSL Channel 10 virando"
+   ],
+   "c": "Bollinger: rompe a banda + RSI 2 (Connors) + média 200 + SSL Channel 10 virando",
+   "ni": 81,
+   "nf": 57,
+   "a1i": 72.8,
+   "a1f": 66.7,
+   "r2f": 0.02
+  },
+  {
+   "tf": "1d",
+   "lado": "b",
+   "g": "Bollinger: rompe a banda",
+   "k": [
+    "RSI 2 (Connors) + média 200",
+    "Tendência a favor (EMA 200)"
+   ],
+   "c": "Bollinger: rompe a banda + RSI 2 (Connors) + média 200 + Tendência a favor (EMA 200)",
+   "ni": 100,
+   "nf": 78,
+   "a1i": 71.0,
+   "a1f": 66.7,
+   "r2f": 0.21
+  },
+  {
+   "tf": "4h",
+   "lado": "b",
+   "g": "Bollinger: volta para dentro da banda",
+   "k": [
+    "Heikin Ashi: 2 velas virando de cor",
+    "BTC a favor (EMA 200 do BTC)"
+   ],
+   "c": "Bollinger: volta para dentro da banda + Heikin Ashi: 2 velas virando de cor + BTC a favor (EMA 200 do BTC)",
+   "ni": 80,
+   "nf": 271,
+   "a1i": 70.0,
+   "a1f": 66.4,
+   "r2f": 0.51
+  },
+  {
+   "tf": "4h",
+   "lado": "b",
+   "g": "Heikin Ashi: 2 velas virando de cor",
+   "k": [
+    "RSI 2 (Connors) + média 200",
+    "BTC a favor (EMA 200 do BTC)"
+   ],
+   "c": "Heikin Ashi: 2 velas virando de cor + RSI 2 (Connors) + média 200 + BTC a favor (EMA 200 do BTC)",
+   "ni": 428,
+   "nf": 1768,
+   "a1i": 66.4,
+   "a1f": 66.8,
+   "r2f": 0.47
+  },
+  {
+   "tf": "1h",
+   "lado": "a",
+   "g": "DMI: +DI x -DI com ADX > 25",
+   "k": [
+    "Donchian 20: rompimento"
+   ],
+   "c": "DMI: +DI x -DI com ADX > 25 + Donchian 20: rompimento",
+   "ni": 201,
+   "nf": 111,
+   "a1i": 66.2,
+   "a1f": 69.4,
+   "r2f": 0.39
+  },
+  {
+   "tf": "1h",
+   "lado": "a",
+   "g": "DMI: +DI x -DI com ADX > 25",
+   "k": [
+    "Donchian 20: rompimento",
+    "ADX > 25"
+   ],
+   "c": "DMI: +DI x -DI com ADX > 25 + Donchian 20: rompimento + ADX > 25",
+   "ni": 201,
+   "nf": 111,
+   "a1i": 66.2,
+   "a1f": 69.4,
+   "r2f": 0.39
+  },
+  {
+   "tf": "1d",
+   "lado": "b",
+   "g": "SSL Channel 10 virando",
+   "k": [
+    "Aroon 25 cruzando",
+    "ADX > 25"
+   ],
+   "c": "SSL Channel 10 virando + Aroon 25 cruzando + ADX > 25",
+   "ni": 119,
+   "nf": 59,
+   "a1i": 66.4,
+   "a1f": 66.1,
+   "r2f": 0.54
+  },
+  {
+   "tf": "1d",
+   "lado": "b",
+   "g": "Awesome Oscillator cruzando o zero",
+   "k": [
+    "DMI: +DI x -DI com ADX > 25",
+    "UT Bot (ATR 10, sensibilidade 1)"
+   ],
+   "c": "Awesome Oscillator cruzando o zero + DMI: +DI x -DI com ADX > 25 + UT Bot (ATR 10, sensibilidade 1)",
+   "ni": 118,
+   "nf": 83,
+   "a1i": 66.1,
+   "a1f": 67.5,
+   "r2f": 0.64
+  },
+  {
+   "tf": "4h",
+   "lado": "b",
+   "g": "Estocástico 14,3 (cruza abaixo de 20 / acima de 80)",
+   "k": [
+    "RSI 2 (Connors) + média 200",
+    "BTC a favor (EMA 200 do BTC)"
+   ],
+   "c": "Estocástico 14,3 (cruza abaixo de 20 / acima de 80) + RSI 2 (Connors) + média 200 + BTC a favor (EMA 200 do BTC)",
+   "ni": 138,
+   "nf": 1082,
+   "a1i": 68.8,
+   "a1f": 66.1,
+   "r2f": 0.59
+  },
+  {
+   "tf": "1d",
+   "lado": "a",
+   "g": "MFI 14 saindo de 20/80",
+   "k": [
+    "Bollinger: volta para dentro da banda",
+    "UT Bot (ATR 10, sensibilidade 1)"
+   ],
+   "c": "MFI 14 saindo de 20/80 + Bollinger: volta para dentro da banda + UT Bot (ATR 10, sensibilidade 1)",
+   "ni": 86,
+   "nf": 50,
+   "a1i": 68.6,
+   "a1f": 66.0,
+   "r2f": 0.41
+  },
+  {
+   "tf": "1d",
+   "lado": "a",
+   "g": "QQE (RSI 14, 5, 4,236) cruzando",
+   "k": [
+    "MFI 14 saindo de 20/80",
+    "Bollinger: volta para dentro da banda"
+   ],
+   "c": "QQE (RSI 14, 5, 4,236) cruzando + MFI 14 saindo de 20/80 + Bollinger: volta para dentro da banda",
+   "ni": 90,
+   "nf": 47,
+   "a1i": 68.9,
+   "a1f": 66.0,
+   "r2f": 0.4
+  },
+  {
+   "tf": "4h",
+   "lado": "b",
+   "g": "Williams %R saindo de -80/-20",
+   "k": [
+    "UT Bot (ATR 10, sensibilidade 1)",
+    "BTC a favor (EMA 200 do BTC)"
+   ],
+   "c": "Williams %R saindo de -80/-20 + UT Bot (ATR 10, sensibilidade 1) + BTC a favor (EMA 200 do BTC)",
+   "ni": 347,
+   "nf": 1115,
+   "a1i": 67.1,
+   "a1f": 65.9,
+   "r2f": 0.57
+  },
+  {
+   "tf": "4h",
+   "lado": "b",
+   "g": "Heikin Ashi: 2 velas virando de cor",
+   "k": [
+    "RSI 2 (Connors) + média 200",
+    "Estocástico 14,3 (cruza abaixo de 20 / acima de 80)"
+   ],
+   "c": "Heikin Ashi: 2 velas virando de cor + RSI 2 (Connors) + média 200 + Estocástico 14,3 (cruza abaixo de 20 / acima de 80)",
+   "ni": 234,
+   "nf": 579,
+   "a1i": 65.8,
+   "a1f": 68.9,
+   "r2f": 0.47
+  },
+  {
+   "tf": "4h",
+   "lado": "b",
+   "g": "Williams %R saindo de -80/-20",
+   "k": [
+    "Tendência a favor (EMA 200)",
+    "BTC a favor (EMA 200 do BTC)"
+   ],
+   "c": "Williams %R saindo de -80/-20 + Tendência a favor (EMA 200) + BTC a favor (EMA 200 do BTC)",
+   "ni": 760,
+   "nf": 3625,
+   "a1i": 65.8,
+   "a1f": 68.8,
+   "r2f": 0.67
+  },
+  {
+   "tf": "4h",
+   "lado": "b",
+   "g": "CCI 20 saindo de -100/+100",
+   "k": [
+    "DMI: +DI x -DI com ADX > 25",
+    "Tendência a favor (EMA 200)"
+   ],
+   "c": "CCI 20 saindo de -100/+100 + DMI: +DI x -DI com ADX > 25 + Tendência a favor (EMA 200)",
+   "ni": 108,
+   "nf": 95,
+   "a1i": 65.7,
+   "a1f": 70.5,
+   "r2f": 0.7
+  },
+  {
+   "tf": "4h",
+   "lado": "b",
+   "g": "Williams %R saindo de -80/-20",
+   "k": [
+    "MFI 14 saindo de 20/80",
+    "Tendência a favor (EMA 200)"
+   ],
+   "c": "Williams %R saindo de -80/-20 + MFI 14 saindo de 20/80 + Tendência a favor (EMA 200)",
+   "ni": 106,
+   "nf": 256,
+   "a1i": 66.0,
+   "a1f": 65.6,
+   "r2f": 0.43
+  },
+  {
+   "tf": "4h",
+   "lado": "b",
+   "g": "Ichimoku: Tenkan x Kijun fora da nuvem",
+   "k": [
+    "Aroon 25 cruzando",
+    "Volume > 1,5x a média"
+   ],
+   "c": "Ichimoku: Tenkan x Kijun fora da nuvem + Aroon 25 cruzando + Volume > 1,5x a média",
+   "ni": 113,
+   "nf": 96,
+   "a1i": 69.9,
+   "a1f": 65.6,
+   "r2f": 0.17
+  },
+  {
+   "tf": "4h",
+   "lado": "a",
+   "g": "Estocástico 14,3 (cruza abaixo de 20 / acima de 80)",
+   "k": [
+    "RSI 14 cruzando 30/70",
+    "CCI 20 saindo de -100/+100"
+   ],
+   "c": "Estocástico 14,3 (cruza abaixo de 20 / acima de 80) + RSI 14 cruzando 30/70 + CCI 20 saindo de -100/+100",
+   "ni": 225,
+   "nf": 206,
+   "a1i": 65.8,
+   "a1f": 65.5,
+   "r2f": 0.3
+  },
+  {
+   "tf": "4h",
+   "lado": "b",
+   "g": "Williams %R saindo de -80/-20",
+   "k": [
+    "Parabolic SAR virando",
+    "BTC a favor (EMA 200 do BTC)"
+   ],
+   "c": "Williams %R saindo de -80/-20 + Parabolic SAR virando + BTC a favor (EMA 200 do BTC)",
+   "ni": 141,
+   "nf": 380,
+   "a1i": 73.8,
+   "a1f": 65.5,
+   "r2f": 0.53
+  },
+  {
+   "tf": "4h",
+   "lado": "b",
+   "g": "Williams %R saindo de -80/-20",
+   "k": [
+    "MACD cruzando a linha de sinal",
+    "BTC a favor (EMA 200 do BTC)"
+   ],
+   "c": "Williams %R saindo de -80/-20 + MACD cruzando a linha de sinal + BTC a favor (EMA 200 do BTC)",
+   "ni": 87,
+   "nf": 204,
+   "a1i": 65.5,
+   "a1f": 66.2,
+   "r2f": 0.67
+  },
+  {
+   "tf": "1d",
+   "lado": "a",
+   "g": "CCI 20 saindo de -100/+100",
+   "k": [
+    "Stoch RSI (cruza abaixo de 20 / acima de 80)",
+    "QQE (RSI 14, 5, 4,236) cruzando"
+   ],
+   "c": "CCI 20 saindo de -100/+100 + Stoch RSI (cruza abaixo de 20 / acima de 80) + QQE (RSI 14, 5, 4,236) cruzando",
+   "ni": 84,
+   "nf": 46,
+   "a1i": 65.5,
+   "a1f": 80.4,
+   "r2f": 0.9
+  },
+  {
+   "tf": "4h",
+   "lado": "b",
+   "g": "Williams %R saindo de -80/-20",
+   "k": [
+    "SSL Channel 10 virando",
+    "Tendência a favor (EMA 200)"
+   ],
+   "c": "Williams %R saindo de -80/-20 + SSL Channel 10 virando + Tendência a favor (EMA 200)",
+   "ni": 272,
+   "nf": 305,
+   "a1i": 65.4,
+   "a1f": 68.9,
+   "r2f": 0.74
+  },
+  {
+   "tf": "1d",
+   "lado": "b",
+   "g": "Awesome Oscillator cruzando o zero",
+   "k": [
+    "DMI: +DI x -DI com ADX > 25",
+    "SSL Channel 10 virando"
+   ],
+   "c": "Awesome Oscillator cruzando o zero + DMI: +DI x -DI com ADX > 25 + SSL Channel 10 virando",
+   "ni": 136,
+   "nf": 136,
+   "a1i": 65.4,
+   "a1f": 73.5,
+   "r2f": 0.79
+  },
+  {
+   "tf": "4h",
+   "lado": "b",
+   "g": "Stoch RSI (cruza abaixo de 20 / acima de 80)",
+   "k": [
+    "UT Bot (ATR 10, sensibilidade 1)",
+    "BTC a favor (EMA 200 do BTC)"
+   ],
+   "c": "Stoch RSI (cruza abaixo de 20 / acima de 80) + UT Bot (ATR 10, sensibilidade 1) + BTC a favor (EMA 200 do BTC)",
+   "ni": 127,
+   "nf": 478,
+   "a1i": 65.4,
+   "a1f": 66.1,
+   "r2f": 0.41
+  },
+  {
+   "tf": "4h",
+   "lado": "b",
+   "g": "Bollinger: volta para dentro da banda",
+   "k": [
+    "Tendência a favor (EMA 200)",
+    "BTC a favor (EMA 200 do BTC)"
+   ],
+   "c": "Bollinger: volta para dentro da banda + Tendência a favor (EMA 200) + BTC a favor (EMA 200 do BTC)",
+   "ni": 225,
+   "nf": 1223,
+   "a1i": 71.1,
+   "a1f": 65.2,
+   "r2f": 0.49
+  },
+  {
+   "tf": "1h",
+   "lado": "b",
+   "g": "Cruzamento EMA 50 x 200",
+   "k": [
+    "Bollinger: rompe a banda",
+    "BTC a favor (EMA 200 do BTC)"
+   ],
+   "c": "Cruzamento EMA 50 x 200 + Bollinger: rompe a banda + BTC a favor (EMA 200 do BTC)",
+   "ni": 164,
+   "nf": 69,
+   "a1i": 70.1,
+   "a1f": 65.2,
+   "r2f": 0.14
+  },
+  {
+   "tf": "15m",
+   "lado": "a",
+   "g": "TRIX 15 cruzando o zero",
+   "k": [
+    "Ichimoku: Tenkan x Kijun fora da nuvem",
+    "Aroon 25 cruzando"
+   ],
+   "c": "TRIX 15 cruzando o zero + Ichimoku: Tenkan x Kijun fora da nuvem + Aroon 25 cruzando",
+   "ni": 349,
+   "nf": 109,
+   "a1i": 65.0,
+   "a1f": 65.1,
+   "r2f": 0.07
+  },
+  {
+   "tf": "1d",
+   "lado": "b",
+   "g": "DMI: +DI x -DI com ADX > 25",
+   "k": [
+    "SSL Channel 10 virando",
+    "Fisher Transform 9 cruzando"
+   ],
+   "c": "DMI: +DI x -DI com ADX > 25 + SSL Channel 10 virando + Fisher Transform 9 cruzando",
+   "ni": 100,
+   "nf": 62,
+   "a1i": 65.0,
+   "a1f": 67.7,
+   "r2f": 0.81
+  }
+ ]
+}
