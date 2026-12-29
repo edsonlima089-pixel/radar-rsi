@@ -5,6 +5,7 @@
 "tradfi:GPROUSDT": "c"
 },
 "bases": {
+"cripto:ICNTUSDT|1d": "b",
 "cripto:KMNOUSDT|1w": "b",
 "cripto:LISTAUSDT|1w": "a",
 "cripto:OKBUSDT|1w": "b",
@@ -19,6 +20,10 @@
 },
 "cripto:CHILLGUYUSDT|1d": {
 "t": 1798525360.6850216,
+"z": false
+},
+"cripto:ICNTUSDT|1d": {
+"t": 0,
 "z": false
 },
 "cripto:KMNOUSDT|1w": {
@@ -39,6 +44,19 @@
 }
 },
 "historico": [
+{
+"e": "bb",
+"m": "Cripto",
+"n": "ICNT",
+"r": [
+53.5,
+69.3,
+72.2,
+67.4
+],
+"t": "2026-12-29T03:44-03:00",
+"x": "Base do diário · RSI 1h 72,2 · -0,4% da média 12"
+},
 {
 "e": "eb",
 "m": "Cripto",
@@ -3743,18 +3761,6 @@
 23.3,
 39.1,
 20.0
-],
-"t": "2026-12-21T14:11-03:00"
-},
-{
-"e": "v",
-"m": "Cripto",
-"n": "BERA",
-"r": [
-17.7,
-19.2,
-34.8,
-8.9
 ],
 "t": "2026-12-21T14:11-03:00"
 }
