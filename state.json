@@ -9,8 +9,8 @@
 "cripto:AEVOUSDT|1w": "b",
 "cripto:BANDUSDT|1d": "a",
 "cripto:HUMAUSDT|1w": "b",
-"cripto:METUSDT|1d": "b",
 "cripto:OKBUSDT|1w": "b",
+"cripto:PUNDIXUSDT|1w": "b",
 "cripto:QNTUSDT|1d": "b"
 },
 "bases_iniciado": true,
@@ -18,11 +18,7 @@
 "entradas": {
 "cripto:AEVOUSDT|1w": {
 "t": 1798499410.2142248,
-"z": false
-},
-"cripto:BANDUSDT|1d": {
-"t": 0,
-"z": false
+"z": true
 },
 "cripto:METUSDT|1d": {
 "t": 1798502551.3249986,
@@ -32,12 +28,42 @@
 "t": 1798502289.0818486,
 "z": false
 },
+"cripto:PUNDIXUSDT|1w": {
+"t": 1798503002.4485826,
+"z": true
+},
 "cripto:QNTUSDT|1d": {
 "t": 1798502057.7578182,
 "z": false
 }
 },
 "historico": [
+{
+"e": "eb",
+"m": "Cripto",
+"n": "PUNDIX",
+"r": [
+60.2,
+73.5,
+87.0,
+95.8
+],
+"t": "2026-12-28T21:07-03:00",
+"x": "Base do semanal · RSI 4h 73,5 + RSI 5m 98,1"
+},
+{
+"e": "bb",
+"m": "Cripto",
+"n": "PUNDIX",
+"r": [
+60.2,
+73.5,
+87.0,
+95.8
+],
+"t": "2026-12-28T21:07-03:00",
+"x": "Base do semanal · RSI 4h 73,5 · -7,6% da média 12"
+},
 {
 "e": "ba",
 "m": "Cripto",
@@ -3695,30 +3721,6 @@
 14.4,
 13.9,
 8.5
-],
-"t": "2026-12-21T14:11-03:00"
-},
-{
-"e": "maxv",
-"m": "Cripto",
-"n": "KAITO",
-"r": [
-19.6,
-11.1,
-22.8,
-10.5
-],
-"t": "2026-12-21T14:11-03:00"
-},
-{
-"e": "maxv",
-"m": "Cripto",
-"n": "IOTA",
-"r": [
-16.5,
-17.9,
-19.2,
-10.9
 ],
 "t": "2026-12-21T14:11-03:00"
 }
