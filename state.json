@@ -17,24 +17,12 @@
 "bases_iniciado": true,
 "bases_regra": "abertura do dia",
 "entradas": {
-"cripto:AEVOUSDT|1w": {
-"t": 0,
-"z": false
-},
 "cripto:CHILLGUYUSDT|1d": {
 "t": 1798514181.081051,
 "z": false
 },
-"cripto:KMNOUSDT|1w": {
-"t": 1798511256.1787224,
-"z": true
-},
-"cripto:OKBUSDT|1w": {
+"cripto:LISTAUSDT|1w": {
 "t": 0,
-"z": false
-},
-"cripto:ZRXUSDT|1w": {
-"t": 1798511021.1393898,
 "z": false
 }
 },
