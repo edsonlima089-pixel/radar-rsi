@@ -1,0 +1,24 @@
+name: Varredura de indicadores (sem Telegram)
+
+on:
+  workflow_dispatch:
+    inputs:
+      moedas:
+        description: "Quantas criptos testar (as de maior volume)"
+        default: "300"
+
+permissions:
+  contents: read
+
+jobs:
+  varredura:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Testar todos os indicadores
+        run: python varredura.py ${{ github.event.inputs.moedas }}
