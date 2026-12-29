@@ -6,7 +6,6 @@
 },
 "bases": {
 "cripto:AEVOUSDT|1w": "b",
-"cripto:AKEUSDT|1d": "b",
 "cripto:KMNOUSDT|1w": "b",
 "cripto:LISTAUSDT|1w": "a",
 "cripto:OKBUSDT|1w": "b",
@@ -21,7 +20,7 @@
 },
 "cripto:AKEUSDT|1d": {
 "t": 1798511021.1393898,
-"z": true
+"z": false
 },
 "cripto:KMNOUSDT|1w": {
 "t": 1798511256.1787224,
