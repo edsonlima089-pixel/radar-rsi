@@ -8,7 +8,6 @@
 "bases": {
 "cripto:KMNOUSDT|1w": "b",
 "cripto:LISTAUSDT|1w": "a",
-"cripto:MMTUSDT|1d": "b",
 "cripto:OKBUSDT|1w": "b",
 "cripto:YBUSDT|1d": "b"
 },
