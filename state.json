@@ -1,5 +1,6 @@
 {
 "alertas": {
+"cripto:HOMEUSDT": "c",
 "cripto:MAGMAUSDT": "maxc",
 "tradfi:ANDURILUSDT": "c",
 "tradfi:GPROUSDT": "c"
@@ -7,10 +8,8 @@
 "bases": {
 "cripto:AEVOUSDT|1w": "b",
 "cripto:BBUSDT|1d": "b",
-"cripto:DODOXUSDT|1d": "b",
 "cripto:FIGHTUSDT|1d": "b",
 "cripto:LISTAUSDT|1w": "a",
-"cripto:STBLUSDT|1d": "b",
 "cripto:YBUSDT|1d": "b"
 },
 "bases_iniciado": true,
@@ -20,16 +19,24 @@
 "t": 1798538007.554239,
 "z": true
 },
-"cripto:DODOXUSDT|1d": {
-"t": 1798535340.837124,
-"z": false
-},
 "cripto:FIGHTUSDT|1d": {
 "t": 1798541013.448547,
-"z": false
+"z": true
 }
 },
 "historico": [
+{
+"e": "c",
+"m": "Cripto",
+"n": "HOME",
+"r": [
+80.1,
+75.1,
+58.3,
+52.3
+],
+"t": "2026-12-29T07:49-03:00"
+},
 {
 "e": "eb",
 "m": "Cripto",
@@ -3765,18 +3772,6 @@
 21.0,
 33.0,
 8.5
-],
-"t": "2026-12-21T14:11-03:00"
-},
-{
-"e": "v",
-"m": "Cripto",
-"n": "MOVE",
-"r": [
-15.4,
-17.1,
-40.1,
-11.8
 ],
 "t": "2026-12-21T14:11-03:00"
 }
