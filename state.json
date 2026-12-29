@@ -9,6 +9,7 @@
 "cripto:AEVOUSDT|1w": "b",
 "cripto:BBUSDT|1d": "b",
 "cripto:DODOXUSDT|1d": "b",
+"cripto:FIGHTUSDT|1d": "b",
 "cripto:LISTAUSDT|1w": "a",
 "cripto:OKBUSDT|1w": "b",
 "cripto:STBLUSDT|1d": "b",
@@ -17,10 +18,6 @@
 "bases_iniciado": true,
 "bases_regra": "abertura do dia",
 "entradas": {
-"cripto:AEVOUSDT|1w": {
-"t": 0,
-"z": false
-},
 "cripto:BBUSDT|1d": {
 "t": 1798538007.554239,
 "z": true
@@ -28,9 +25,39 @@
 "cripto:DODOXUSDT|1d": {
 "t": 1798535340.837124,
 "z": false
+},
+"cripto:FIGHTUSDT|1d": {
+"t": 1798541013.448547,
+"z": true
 }
 },
 "historico": [
+{
+"e": "eb",
+"m": "Cripto",
+"n": "FIGHT",
+"r": [
+44.9,
+51.2,
+70.3,
+73.4
+],
+"t": "2026-12-29T07:41-03:00",
+"x": "Base do diário · RSI 1h 70,3 + RSI 5m 75,8"
+},
+{
+"e": "bb",
+"m": "Cripto",
+"n": "FIGHT",
+"r": [
+44.9,
+51.2,
+70.3,
+73.4
+],
+"t": "2026-12-29T07:41-03:00",
+"x": "Base do diário · RSI 1h 70,3 · -16,0% da média 12"
+},
 {
 "e": "maxc",
 "m": "Cripto",
@@ -3752,30 +3779,6 @@
 17.1,
 40.1,
 11.8
-],
-"t": "2026-12-21T14:11-03:00"
-},
-{
-"e": "v",
-"m": "Cripto",
-"n": "MOCA",
-"r": [
-15.9,
-20.4,
-39.3,
-12.3
-],
-"t": "2026-12-21T14:11-03:00"
-},
-{
-"e": "v",
-"m": "Cripto",
-"n": "ME",
-"r": [
-15.8,
-18.1,
-38.9,
-14.9
 ],
 "t": "2026-12-21T14:11-03:00"
 }
