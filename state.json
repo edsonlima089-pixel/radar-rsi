@@ -1,6 +1,6 @@
 {
 "alertas": {
-"cripto:BANANAUSDT": "c",
+"cripto:BANANAUSDT": "maxc",
 "cripto:HOMEUSDT": "maxc",
 "cripto:MAGMAUSDT": "maxc",
 "tradfi:CYPHUSDT": "c"
@@ -2959,6 +2959,18 @@
 }
 },
 "historico": [
+{
+"e": "maxc",
+"m": "Cripto",
+"n": "BANANA",
+"r": [
+81.9,
+83.3,
+78.6,
+70.5
+],
+"t": "2026-12-29T18:26-03:00"
+},
 {
 "e": "c",
 "m": "Cripto",
@@ -6720,18 +6732,6 @@
 76.2
 ],
 "t": "2026-12-24T19:41-03:00"
-},
-{
-"e": "c",
-"m": "Cripto",
-"n": "HOME",
-"r": [
-82.9,
-67.1,
-53.7,
-54.2
-],
-"t": "2026-12-24T09:09-03:00"
 }
 ],
 "iniciado": true,
