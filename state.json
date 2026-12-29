@@ -1,6 +1,5 @@
 {
 "alertas": {
-"cripto:HOMEUSDT": "c",
 "cripto:MAGMAUSDT": "maxc",
 "tradfi:ANDURILUSDT": "c",
 "tradfi:GPROUSDT": "c"
@@ -9,8 +8,7 @@
 "cripto:AEVOUSDT|1w": "b",
 "cripto:BBUSDT|1d": "b",
 "cripto:FIGHTUSDT|1d": "b",
-"cripto:LISTAUSDT|1w": "a",
-"cripto:YBUSDT|1d": "b"
+"cripto:LISTAUSDT|1w": "a"
 },
 "bases_iniciado": true,
 "bases_regra": "abertura do dia",
