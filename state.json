@@ -1,6 +1,5 @@
 {
 "alertas": {
-"cripto:HOMEUSDT": "c",
 "cripto:MAGMAUSDT": "maxc",
 "tradfi:GPROUSDT": "c"
 },
@@ -8,6 +7,7 @@
 "cripto:AEVOUSDT|1w": "b",
 "cripto:BBUSDT|1d": "b",
 "cripto:DODOXUSDT|1d": "b",
+"cripto:FIGHTUSDT|1d": "b",
 "cripto:LISTAUSDT|1w": "a",
 "cripto:TAUSDT|1d": "b",
 "cripto:YBUSDT|1d": "b"
@@ -17,7 +17,7 @@
 "entradas": {
 "cripto:BBUSDT|1d": {
 "t": 1798543465.0665681,
-"z": true
+"z": false
 },
 "cripto:DODOXUSDT|1d": {
 "t": 0,
@@ -37,6 +37,19 @@
 }
 },
 "historico": [
+{
+"e": "bb",
+"m": "Cripto",
+"n": "FIGHT",
+"r": [
+45.7,
+53.2,
+72.9,
+70.3
+],
+"t": "2026-12-29T08:26-03:00",
+"x": "Base do diário · RSI 1h 72,9 · -14,8% da média 12"
+},
 {
 "e": "eb",
 "m": "Cripto",
@@ -3777,18 +3790,6 @@
 18.7,
 30.6,
 7.9
-],
-"t": "2026-12-21T14:11-03:00"
-},
-{
-"e": "v",
-"m": "Cripto",
-"n": "QUBIC",
-"r": [
-18.9,
-25.8,
-53.8,
-35.5
 ],
 "t": "2026-12-21T14:11-03:00"
 }
