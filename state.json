@@ -16,14 +16,6 @@
 "entradas": {
 "cripto:HYPERUSDT|1w": {
 "t": 1798505943.3097432,
-"z": true
-},
-"cripto:OKBUSDT|1w": {
-"t": 1798502289.0818486,
-"z": false
-},
-"cripto:ZRXUSDT|1d": {
-"t": 1798503256.3273776,
 "z": false
 }
 },
