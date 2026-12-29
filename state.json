@@ -23,7 +23,7 @@
 },
 "cripto:BBUSDT|1d": {
 "t": 1798538007.554239,
-"z": false
+"z": true
 },
 "cripto:DODOXUSDT|1d": {
 "t": 1798535340.837124,
@@ -31,14 +31,6 @@
 },
 "cripto:OKBUSDT|1w": {
 "t": 0,
-"z": false
-},
-"cripto:STBLUSDT|1d": {
-"t": 1798536329.3822303,
-"z": false
-},
-"cripto:ZEREBROUSDT|1d": {
-"t": 1798535340.837124,
 "z": false
 }
 },
