@@ -8,17 +8,11 @@
 "cripto:AEVOUSDT|1w": "b",
 "cripto:KMNOUSDT|1w": "b",
 "cripto:LISTAUSDT|1w": "a",
-"cripto:OKBUSDT|1w": "b",
-"cripto:SKYAIUSDT|1w": "a"
+"cripto:OKBUSDT|1w": "b"
 },
 "bases_iniciado": true,
 "bases_regra": "abertura do dia",
-"entradas": {
-"cripto:SKYAIUSDT|1w": {
-"t": 0,
-"z": false
-}
-},
+"entradas": {},
 "historico": [
 {
 "e": "ba",
