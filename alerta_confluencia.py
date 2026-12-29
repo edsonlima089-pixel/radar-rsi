@@ -29,7 +29,7 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 SEG = {"5m": 300, "15m": 900, "1h": 3600, "4h": 14400, "1d": 86400}
 JANELA = 5
 ATRASO_MAX = 20 * 60      # só avisa se a vela fechou há menos de 20 min
-MAX_ALERTAS = 20          # alertas individuais por rodada; o resto vai numa lista
+MAX_ALERTAS = 8           # alertas com Entry/Take/Stop por rodada; o resto só aparece pelo nome
 FILTROS = ["Tendência a favor (EMA 200)", "ADX > 25", "Volume > 1,5x a média", "BTC a favor (EMA 200 do BTC)"]
 STABLES = {"USDC", "FDUSD", "TUSD", "DAI", "USDP", "BUSD", "USD1", "PYUSD", "USDE", "USDS", "RLUSD", "PAXG", "XAUT", "WBTC"}
 
@@ -171,7 +171,7 @@ def acompanhar(wx, cf, send, agora, novos_eventos):
                 x["tp"] += 1
                 if x["tp"] == 1:
                     x["stop"] = x["entrada"]
-                if x["tp"] < 3:
+                if x["tp"] < 3 and not x.get("mudo"):
                     novos_eventos.append(f"✅ {x['nome']}/USDT {'LONG' if s == 1 else 'SHORT'} ({x['tf']}) bateu o Take {x['tp']} "
                                          f"({fmt(x['takes'][x['tp'] - 1], x['casas'])})"
                                          + (" · stop para a entrada" if x["tp"] == 1 else ""))
@@ -185,7 +185,8 @@ def acompanhar(wx, cf, send, agora, novos_eventos):
         if fim:
             x["fim"], x["saida"], x["r"], x["tf_fim"] = fim[0], fim[1], resultado_r(x, fim[1]), agora
             emo = "🏆" if fim[0] == "Take 3" else ("❌" if fim[0] == "Stop" else "⏹")
-            novos_eventos.append(f"{emo} {x['nome']}/USDT {'LONG' if s == 1 else 'SHORT'} ({x['tf']}) encerrado: {fim[0]} · resultado {x['r']:+.2f}R")
+            if not x.get("mudo"):
+                novos_eventos.append(f"{emo} {x['nome']}/USDT {'LONG' if s == 1 else 'SHORT'} ({x['tf']}) encerrado: {fim[0]} · resultado {x['r']:+.2f}R")
             cf.setdefault("fechadas", []).insert(0, x)
         else:
             ficam.append(x)
@@ -275,7 +276,7 @@ def rodar(st, wx, send, md):
     with ThreadPoolExecutor(12) as ex:
         sinais = [r for r in ex.map(lambda x: _seguro2(analisa, x), tarefas) if r]
     # um sinal por moeda (o de gráfico maior primeiro), e não repete moeda com sinal em andamento
-    sinais.sort(key=lambda x: (-SEG[x["tf"]], -x["acerto"], -x["n"]))
+    sinais.sort(key=lambda x: (-x["n"], -x["acerto"], -SEG[x["tf"]]))
     vistos, novos = set(abertos), []
     for x in sinais:
         if x["sym"] not in vistos:
@@ -287,11 +288,17 @@ def rodar(st, wx, send, md):
             enviados.append(x)
     resto = novos[MAX_ALERTAS:]
     if resto:
-        txt = f"Mais {len(resto)} sinais de confluência:\n" + "\n".join(
-            f"{x['nome']}/USDT {'LONG' if x['lado'] == 'a' else 'SHORT'} {x['tf']} · Entry {fmt(x['entrada'], x['casas'])} · "
-            f"Take {' '.join(fmt(p, x['casas']) for p in x['takes'])} · Stop {fmt(x['stop'], x['casas'])}" for x in resto)
-        if send(txt, True):
-            enviados += resto
+        grupos = {}
+        for x in resto:
+            grupos.setdefault((x["lado"], x["tf"]), []).append(x["nome"])
+        txt = (f"Outras {len(resto)} moedas deram o mesmo tipo de sinal agora. Quando muitas dão sinal juntas é o mercado "
+               "inteiro andando, então entrar em todas é repetir a mesma aposta. Mandei Entry/Take/Stop só das "
+               f"{len(enviados)} com mais confirmações; estas ficam só no placar:\n")
+        txt += "\n".join(f"{'LONG' if l == 'a' else 'SHORT'} {tf}: " + ", ".join(n) for (l, tf), n in grupos.items())
+        send(txt, True)
+        for x in resto:
+            x["mudo"] = True
+        enviados += resto
     cf.setdefault("abertas", []).extend(enviados)
     _eventos(eventos, send)
     md.append(f"\n### Confluência · velas fechadas: {', '.join(vez)}\n\n{len(syms)} criptos conferidas · "
@@ -321,7 +328,7 @@ def resumo(st):
     ab = cf.get("abertas", [])
     if not f and not ab:
         return ""
-    txt = f"\nSinais de confluência: {len(f)} encerrados, {len(ab)} em andamento."
+    txt = f"\nSinais de confluência: {len(f)} encerrados, {len(ab)} em andamento (contando os que foram só pelo nome)."
     if f:
         t1 = sum(1 for x in f if x["tp"] >= 1)
         st_ = sum(1 for x in f if x["fim"] == "Stop")
