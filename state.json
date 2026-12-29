@@ -8,7 +8,6 @@
 "bases": {
 "cripto:AEVOUSDT|1w": "b",
 "cripto:BANDUSDT|1d": "a",
-"cripto:HUMAUSDT|1w": "b",
 "cripto:OKBUSDT|1w": "b",
 "cripto:QNTUSDT|1d": "b",
 "cripto:ZRXUSDT|1d": "b"
@@ -38,7 +37,7 @@
 },
 "cripto:ZRXUSDT|1d": {
 "t": 1798503256.3273776,
-"z": true
+"z": false
 }
 },
 "historico": [
