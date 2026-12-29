@@ -1,6 +1,5 @@
 {
 "alertas": {
-"cripto:BANKUSDT": "maxc",
 "cripto:MAGMAUSDT": "c",
 "tradfi:ANDURILUSDT": "c",
 "tradfi:GPROUSDT": "c"
