@@ -1,13 +1,12 @@
 {
 "alertas": {
-"cripto:BANKUSDT": "c",
+"cripto:BANKUSDT": "maxc",
 "cripto:MAGMAUSDT": "c",
 "tradfi:ANDURILUSDT": "c",
 "tradfi:GPROUSDT": "c"
 },
 "bases": {
 "cripto:AEVOUSDT|1w": "b",
-"cripto:CHILLGUYUSDT|1d": "b",
 "cripto:ICNTUSDT|1d": "b",
 "cripto:KMNOUSDT|1w": "b",
 "cripto:LISTAUSDT|1w": "a",
@@ -48,6 +47,18 @@
 }
 },
 "historico": [
+{
+"e": "maxc",
+"m": "Cripto",
+"n": "BANK",
+"r": [
+81.8,
+92.3,
+84.6,
+71.2
+],
+"t": "2026-12-29T04:00-03:00"
+},
 {
 "e": "bb",
 "m": "Cripto",
@@ -3760,18 +3771,6 @@
 13.0
 ],
 "t": "2026-12-21T14:11-03:00"
-},
-{
-"e": "v",
-"m": "Cripto",
-"n": "DEEP",
-"r": [
-19.5,
-20.7,
-46.6,
-10.8
-],
-"t": "2026-12-21T14:11-03:00"
 }
 ],
 "iniciado": true,
@@ -3786,7 +3785,7 @@
 "cripto:BEATUSDT": "a1798387200",
 "cripto:BIOUSDT": "b1798444800",
 "cripto:BIRBUSDT": "b1798448400",
-"cripto:BLURUSDT": "b1798441200",
+"cripto:BLURUSDT": "b1798444800",
 "cripto:BRETTUSDT": "b1798434000",
 "cripto:CHRUSDT": "a1798383600",
 "cripto:COAIUSDT": "b1798441200",
@@ -3797,7 +3796,7 @@
 "cripto:ELSAUSDT": "a1798444800",
 "cripto:FHEUSDT": "b1798434000",
 "cripto:FIGHTUSDT": "b1798412400",
-"cripto:HMSTRUSDT": "b1798441200",
+"cripto:HMSTRUSDT": "b1798444800",
 "cripto:HUMAUSDT": "a1798491600",
 "cripto:HUSDT": "a1798466400",
 "cripto:INITUSDT": "a1798394400",
@@ -3812,7 +3811,7 @@
 "cripto:NIGHTUSDT": "a1798398000",
 "cripto:OPENUSDT": "b1798477200",
 "cripto:PIPPINUSDT": "a1798394400",
-"cripto:PROVEUSDT": "b1798441200",
+"cripto:PROVEUSDT": "b1798444800",
 "cripto:PUMPUSDT": "a1798405200",
 "cripto:PYTHUSDT": "b1798444800",
 "cripto:RUNEUSDT": "a1798394400",
@@ -3825,7 +3824,7 @@
 "cripto:VTHOUSDT": "a1798419600",
 "cripto:ZILUSDT": "a1798401600",
 "cripto:ZKCUSDT": "b1798444800",
-"cripto:ZKPUSDT": "b1798441200",
+"cripto:ZKPUSDT": "b1798444800",
 "cripto:我踏马来了USDT": "a1798376400",
 "tradfi:ALABUSDT": "b1798441200",
 "tradfi:ANDURILUSDT": "a1798394400",
