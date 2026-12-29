@@ -1,6 +1,6 @@
 {
 "alertas": {
-"cripto:CVCUSDT": "v",
+"cripto:BANANAUSDT": "c",
 "cripto:HOMEUSDT": "maxc",
 "cripto:MAGMAUSDT": "maxc",
 "tradfi:ANDURILUSDT": "c",
@@ -39,7 +39,7 @@
 ],
 "tf": "4h",
 "tp": 0,
-"visto": 1798574100
+"visto": 1798574700
 },
 {
 "acerto": 66.4,
@@ -61,7 +61,7 @@
 ],
 "tf": "4h",
 "tp": 0,
-"visto": 1798574100
+"visto": 1798574700
 },
 {
 "acerto": 66.4,
@@ -83,7 +83,7 @@
 ],
 "tf": "4h",
 "tp": 0,
-"visto": 1798574100
+"visto": 1798574700
 },
 {
 "acerto": 66.4,
@@ -105,7 +105,7 @@
 ],
 "tf": "4h",
 "tp": 0,
-"visto": 1798574100
+"visto": 1798574700
 },
 {
 "acerto": 66.4,
@@ -127,7 +127,7 @@
 ],
 "tf": "4h",
 "tp": 0,
-"visto": 1798574100
+"visto": 1798574700
 },
 {
 "acerto": 66.4,
@@ -149,7 +149,7 @@
 ],
 "tf": "4h",
 "tp": 0,
-"visto": 1798574100
+"visto": 1798574700
 },
 {
 "acerto": 66.4,
@@ -171,7 +171,7 @@
 ],
 "tf": "4h",
 "tp": 0,
-"visto": 1798574100
+"visto": 1798574700
 },
 {
 "acerto": 66.4,
@@ -193,7 +193,7 @@
 ],
 "tf": "4h",
 "tp": 0,
-"visto": 1798574100
+"visto": 1798574700
 },
 {
 "acerto": 66.4,
@@ -215,7 +215,7 @@
 ],
 "tf": "4h",
 "tp": 0,
-"visto": 1798574100
+"visto": 1798574700
 },
 {
 "acerto": 66.4,
@@ -237,7 +237,7 @@
 ],
 "tf": "4h",
 "tp": 0,
-"visto": 1798574100
+"visto": 1798574700
 },
 {
 "acerto": 66.4,
@@ -259,7 +259,7 @@
 ],
 "tf": "4h",
 "tp": 0,
-"visto": 1798574100
+"visto": 1798574700
 },
 {
 "acerto": 66.4,
@@ -281,7 +281,7 @@
 ],
 "tf": "4h",
 "tp": 0,
-"visto": 1798574100
+"visto": 1798574700
 },
 {
 "acerto": 66.4,
@@ -303,7 +303,7 @@
 ],
 "tf": "4h",
 "tp": 0,
-"visto": 1798574100
+"visto": 1798574700
 },
 {
 "acerto": 66.4,
@@ -325,7 +325,7 @@
 ],
 "tf": "4h",
 "tp": 0,
-"visto": 1798574100
+"visto": 1798574700
 },
 {
 "acerto": 66.4,
@@ -347,7 +347,7 @@
 ],
 "tf": "4h",
 "tp": 0,
-"visto": 1798574100
+"visto": 1798574700
 },
 {
 "acerto": 66.4,
@@ -369,7 +369,7 @@
 ],
 "tf": "4h",
 "tp": 0,
-"visto": 1798574100
+"visto": 1798574700
 },
 {
 "acerto": 66.4,
@@ -391,7 +391,7 @@
 ],
 "tf": "4h",
 "tp": 0,
-"visto": 1798574100
+"visto": 1798574700
 },
 {
 "acerto": 66.4,
@@ -413,7 +413,7 @@
 ],
 "tf": "4h",
 "tp": 0,
-"visto": 1798574100
+"visto": 1798574700
 },
 {
 "acerto": 66.4,
@@ -435,7 +435,7 @@
 ],
 "tf": "4h",
 "tp": 0,
-"visto": 1798574100
+"visto": 1798574700
 },
 {
 "acerto": 66.4,
@@ -457,7 +457,7 @@
 ],
 "tf": "4h",
 "tp": 0,
-"visto": 1798574100
+"visto": 1798574700
 },
 {
 "acerto": 66.4,
@@ -479,7 +479,7 @@
 ],
 "tf": "4h",
 "tp": 0,
-"visto": 1798574100
+"visto": 1798574700
 },
 {
 "acerto": 66.4,
@@ -501,7 +501,7 @@
 ],
 "tf": "4h",
 "tp": 0,
-"visto": 1798574100
+"visto": 1798574700
 },
 {
 "acerto": 66.4,
@@ -523,7 +523,7 @@
 ],
 "tf": "4h",
 "tp": 0,
-"visto": 1798574100
+"visto": 1798574700
 },
 {
 "acerto": 66.4,
@@ -545,7 +545,7 @@
 ],
 "tf": "4h",
 "tp": 0,
-"visto": 1798574100
+"visto": 1798574700
 },
 {
 "acerto": 66.4,
@@ -567,7 +567,7 @@
 ],
 "tf": "4h",
 "tp": 0,
-"visto": 1798574100
+"visto": 1798574700
 },
 {
 "acerto": 66.4,
@@ -589,7 +589,7 @@
 ],
 "tf": "4h",
 "tp": 0,
-"visto": 1798574100
+"visto": 1798574700
 },
 {
 "acerto": 66.4,
@@ -611,7 +611,7 @@
 ],
 "tf": "4h",
 "tp": 1,
-"visto": 1798574100
+"visto": 1798574700
 },
 {
 "acerto": 66.4,
@@ -633,7 +633,7 @@
 ],
 "tf": "4h",
 "tp": 0,
-"visto": 1798574100
+"visto": 1798574700
 },
 {
 "acerto": 66.4,
@@ -655,7 +655,7 @@
 ],
 "tf": "4h",
 "tp": 0,
-"visto": 1798574100
+"visto": 1798574700
 },
 {
 "acerto": 66.4,
@@ -677,7 +677,7 @@
 ],
 "tf": "4h",
 "tp": 0,
-"visto": 1798574100
+"visto": 1798574700
 },
 {
 "acerto": 66.4,
@@ -699,7 +699,7 @@
 ],
 "tf": "4h",
 "tp": 0,
-"visto": 1798574100
+"visto": 1798574700
 },
 {
 "acerto": 66.4,
@@ -721,7 +721,7 @@
 ],
 "tf": "4h",
 "tp": 0,
-"visto": 1798574100
+"visto": 1798574700
 },
 {
 "acerto": 66.4,
@@ -743,7 +743,7 @@
 ],
 "tf": "4h",
 "tp": 0,
-"visto": 1798574100
+"visto": 1798574700
 },
 {
 "acerto": 66.4,
@@ -765,7 +765,7 @@
 ],
 "tf": "4h",
 "tp": 0,
-"visto": 1798574100
+"visto": 1798574700
 },
 {
 "acerto": 66.4,
@@ -787,7 +787,7 @@
 ],
 "tf": "4h",
 "tp": 0,
-"visto": 1798574100
+"visto": 1798574700
 },
 {
 "acerto": 66.4,
@@ -809,7 +809,7 @@
 ],
 "tf": "4h",
 "tp": 2,
-"visto": 1798574100
+"visto": 1798574700
 },
 {
 "acerto": 66.4,
@@ -831,7 +831,7 @@
 ],
 "tf": "4h",
 "tp": 0,
-"visto": 1798574100
+"visto": 1798574700
 },
 {
 "acerto": 66.4,
@@ -853,7 +853,7 @@
 ],
 "tf": "4h",
 "tp": 0,
-"visto": 1798574100
+"visto": 1798574700
 },
 {
 "acerto": 66.4,
@@ -875,7 +875,7 @@
 ],
 "tf": "4h",
 "tp": 0,
-"visto": 1798574100
+"visto": 1798574700
 },
 {
 "acerto": 66.4,
@@ -897,7 +897,7 @@
 ],
 "tf": "4h",
 "tp": 0,
-"visto": 1798574100
+"visto": 1798574700
 },
 {
 "acerto": 66.4,
@@ -919,7 +919,7 @@
 ],
 "tf": "4h",
 "tp": 0,
-"visto": 1798574100
+"visto": 1798574700
 },
 {
 "acerto": 66.4,
@@ -941,7 +941,7 @@
 ],
 "tf": "4h",
 "tp": 0,
-"visto": 1798574100
+"visto": 1798574700
 },
 {
 "acerto": 66.4,
@@ -963,7 +963,7 @@
 ],
 "tf": "4h",
 "tp": 0,
-"visto": 1798574100
+"visto": 1798574700
 },
 {
 "acerto": 66.4,
@@ -985,7 +985,7 @@
 ],
 "tf": "4h",
 "tp": 0,
-"visto": 1798574100
+"visto": 1798574700
 },
 {
 "acerto": 66.4,
@@ -1007,7 +1007,7 @@
 ],
 "tf": "4h",
 "tp": 0,
-"visto": 1798574100
+"visto": 1798574700
 },
 {
 "acerto": 66.4,
@@ -1029,7 +1029,7 @@
 ],
 "tf": "4h",
 "tp": 0,
-"visto": 1798574100
+"visto": 1798574700
 },
 {
 "acerto": 66.4,
@@ -1051,7 +1051,7 @@
 ],
 "tf": "4h",
 "tp": 0,
-"visto": 1798574100
+"visto": 1798574700
 },
 {
 "acerto": 66.4,
@@ -1073,7 +1073,7 @@
 ],
 "tf": "4h",
 "tp": 0,
-"visto": 1798574100
+"visto": 1798574700
 },
 {
 "acerto": 65.9,
@@ -1095,7 +1095,7 @@
 ],
 "tf": "4h",
 "tp": 0,
-"visto": 1798574100
+"visto": 1798574700
 },
 {
 "acerto": 65.8,
@@ -1117,7 +1117,7 @@
 ],
 "tf": "4h",
 "tp": 0,
-"visto": 1798574100
+"visto": 1798574700
 },
 {
 "acerto": 65.8,
@@ -1139,7 +1139,7 @@
 ],
 "tf": "4h",
 "tp": 0,
-"visto": 1798574100
+"visto": 1798574700
 },
 {
 "acerto": 65.8,
@@ -1161,7 +1161,7 @@
 ],
 "tf": "4h",
 "tp": 0,
-"visto": 1798574100
+"visto": 1798574700
 },
 {
 "acerto": 65.8,
@@ -1183,7 +1183,7 @@
 ],
 "tf": "4h",
 "tp": 0,
-"visto": 1798574100
+"visto": 1798574700
 },
 {
 "acerto": 65.8,
@@ -1205,7 +1205,7 @@
 ],
 "tf": "4h",
 "tp": 0,
-"visto": 1798574100
+"visto": 1798574700
 },
 {
 "acerto": 65.8,
@@ -1227,7 +1227,7 @@
 ],
 "tf": "4h",
 "tp": 0,
-"visto": 1798574100
+"visto": 1798574700
 },
 {
 "acerto": 65.8,
@@ -1249,7 +1249,7 @@
 ],
 "tf": "4h",
 "tp": 0,
-"visto": 1798574100
+"visto": 1798574700
 },
 {
 "acerto": 65.4,
@@ -1271,7 +1271,7 @@
 ],
 "tf": "4h",
 "tp": 0,
-"visto": 1798574100
+"visto": 1798574700
 },
 {
 "acerto": 65.4,
@@ -1293,7 +1293,7 @@
 ],
 "tf": "4h",
 "tp": 0,
-"visto": 1798574100
+"visto": 1798574700
 },
 {
 "acerto": 65.4,
@@ -1315,7 +1315,7 @@
 ],
 "tf": "4h",
 "tp": 0,
-"visto": 1798574100
+"visto": 1798574700
 },
 {
 "acerto": 65.0,
@@ -1337,7 +1337,7 @@
 ],
 "tf": "15m",
 "tp": 0,
-"visto": 1798574100
+"visto": 1798574700
 },
 {
 "acerto": 70.1,
@@ -1359,7 +1359,7 @@
 ],
 "tf": "1h",
 "tp": 1,
-"visto": 1798574100
+"visto": 1798574700
 },
 {
 "acerto": 65.2,
@@ -1381,7 +1381,7 @@
 ],
 "tf": "1h",
 "tp": 0,
-"visto": 1798574100
+"visto": 1798574700
 },
 {
 "acerto": 65.2,
@@ -1403,7 +1403,7 @@
 ],
 "tf": "1h",
 "tp": 0,
-"visto": 1798574100
+"visto": 1798574700
 },
 {
 "acerto": 65.0,
@@ -1425,7 +1425,1126 @@
 ],
 "tf": "15m",
 "tp": 0,
-"visto": 1798574100
+"visto": 1798574700
+},
+{
+"acerto": 65.9,
+"atr": 0.00010894049974010814,
+"casas": 7,
+"combo": "Williams %R saindo de -80/-20 + UT Bot (ATR 10, sensibilidade 1) + BTC a favor (EMA 200 do BTC)",
+"entrada": 0.003227,
+"lado": "b",
+"n": 4,
+"nome": "PENGU",
+"stop": 0.003390410749610162,
+"stop0": 0.003390410749610162,
+"sym": "PENGUUSDT",
+"t": 1798574811,
+"takes": [
+0.0030969250433103106,
+0.0029338411151993687,
+0.002736767751169513
+],
+"tf": "4h",
+"tp": 0,
+"visto": 1798574700
+},
+{
+"acerto": 66.4,
+"atr": 0.0022246974221857845,
+"casas": 6,
+"combo": "Bollinger: volta para dentro da banda + Heikin Ashi: 2 velas virando de cor + BTC a favor (EMA 200 do BTC)",
+"entrada": 0.021123,
+"lado": "b",
+"n": 3,
+"nome": "FIGHT",
+"stop": 0.024460046133278675,
+"stop0": 0.024460046133278675,
+"sym": "FIGHTUSDT",
+"t": 1798574811,
+"takes": [
+0.018379948078444928,
+0.012686947375071506,
+0.003567912641531973
+],
+"tf": "4h",
+"tp": 0,
+"visto": 1798574700
+},
+{
+"acerto": 65.9,
+"atr": 0.0005430660435999354,
+"casas": 6,
+"combo": "Williams %R saindo de -80/-20 + UT Bot (ATR 10, sensibilidade 1) + BTC a favor (EMA 200 do BTC)",
+"entrada": 0.02284,
+"lado": "b",
+"n": 3,
+"nome": "POPCAT",
+"stop": 0.023654599065399903,
+"stop0": 0.023654599065399903,
+"sym": "POPCATUSDT",
+"t": 1798574811,
+"takes": [
+0.022044408246126093,
+0.021210801869200192,
+0.020534141578874673
+],
+"tf": "4h",
+"tp": 0,
+"visto": 1798574700
+},
+{
+"acerto": 65.9,
+"atr": 0.0001139041778493602,
+"casas": 7,
+"combo": "Williams %R saindo de -80/-20 + UT Bot (ATR 10, sensibilidade 1) + BTC a favor (EMA 200 do BTC)",
+"entrada": 0.004935,
+"lado": "b",
+"n": 3,
+"nome": "BANANAS31",
+"stop": 0.00510585626677404,
+"stop0": 0.00510585626677404,
+"sym": "BANANAS31USDT",
+"t": 1798574811,
+"takes": [
+0.004766421816782947,
+0.004664363673429921,
+0.0045714178643048425
+],
+"tf": "4h",
+"tp": 0,
+"visto": 1798574700
+},
+{
+"acerto": 66.7,
+"atr": 0.003917794795956149,
+"casas": 6,
+"combo": "CCI 20 saindo de -100/+100 + Bollinger: volta para dentro da banda + DMI: +DI x -DI com ADX > 25",
+"entrada": 0.08785,
+"lado": "b",
+"n": 2,
+"nome": "CC",
+"stop": 0.09372669219393422,
+"stop0": 0.09372669219393422,
+"sym": "CCUSDT",
+"t": 1798574811,
+"takes": [
+0.08141306315024405,
+0.07762063778775849,
+0.07311125597761296
+],
+"tf": "4h",
+"tp": 0,
+"visto": 1798574700
+},
+{
+"acerto": 65.9,
+"atr": 0.17374789545183772,
+"casas": 4,
+"combo": "Williams %R saindo de -80/-20 + UT Bot (ATR 10, sensibilidade 1) + BTC a favor (EMA 200 do BTC)",
+"entrada": 9.8,
+"lado": "b",
+"n": 2,
+"nome": "COMP",
+"stop": 10.060621843177758,
+"stop0": 10.060621843177758,
+"sym": "COMPUSDT",
+"t": 1798574811,
+"takes": [
+9.58733257596695,
+9.137325526746691,
+8.517393035774536
+],
+"tf": "4h",
+"tp": 0,
+"visto": 1798574700
+},
+{
+"acerto": 65.9,
+"atr": 0.005342075551193328,
+"casas": 5,
+"combo": "Williams %R saindo de -80/-20 + UT Bot (ATR 10, sensibilidade 1) + BTC a favor (EMA 200 do BTC)",
+"entrada": 0.1714,
+"lado": "b",
+"n": 2,
+"nome": "JTO",
+"stop": 0.17941311332679,
+"stop0": 0.17941311332679,
+"sym": "JTOUSDT",
+"t": 1798574811,
+"takes": [
+0.16338688667321,
+0.15873393886812062,
+0.15283628745960318
+],
+"tf": "4h",
+"tp": 0,
+"visto": 1798574700
+},
+{
+"acerto": 65.8,
+"atr": 1.128344138995722e-05,
+"casas": 8,
+"combo": "Williams %R saindo de -80/-20 + Tendência a favor (EMA 200) + BTC a favor (EMA 200 do BTC)",
+"entrada": 0.0004348,
+"lado": "b",
+"n": 2,
+"nome": "BOME",
+"stop": 0.00045172516208493585,
+"stop0": 0.00045172516208493585,
+"sym": "BOMEUSDT",
+"t": 1798574811,
+"takes": [
+0.00041832617557066245,
+0.0004095250912864958,
+0.0003983319174276583
+],
+"tf": "4h",
+"tp": 0,
+"visto": 1798574700
+},
+{
+"acerto": 65.8,
+"atr": 0.0006418485507537143,
+"casas": 6,
+"combo": "Williams %R saindo de -80/-20 + Tendência a favor (EMA 200) + BTC a favor (EMA 200 do BTC)",
+"entrada": 0.036352,
+"lado": "b",
+"mudo": true,
+"n": 2,
+"nome": "DODOX",
+"stop": 0.03731477282613058,
+"stop0": 0.03731477282613058,
+"sym": "DODOXUSDT",
+"t": 1798574811,
+"takes": [
+0.0353494325637227,
+0.03474802047166647,
+0.03407600503902733
+],
+"tf": "4h",
+"tp": 0,
+"visto": 1798574700
+},
+{
+"acerto": 66.4,
+"atr": 0.003005855478321357,
+"casas": 5,
+"combo": "Heikin Ashi: 2 velas virando de cor + RSI 2 (Connors) + média 200 + BTC a favor (EMA 200 do BTC)",
+"entrada": 0.1268,
+"lado": "b",
+"mudo": true,
+"n": 1,
+"nome": "SUSHI",
+"stop": 0.13130878321748204,
+"stop0": 0.13130878321748204,
+"sym": "SUSHIUSDT",
+"t": 1798574811,
+"takes": [
+0.12370096300185068,
+0.12089950569605518,
+0.11690171790988776
+],
+"tf": "4h",
+"tp": 0,
+"visto": 1798574700
+},
+{
+"acerto": 66.4,
+"atr": 0.0007973121378955745,
+"casas": 6,
+"combo": "Heikin Ashi: 2 velas virando de cor + RSI 2 (Connors) + média 200 + BTC a favor (EMA 200 do BTC)",
+"entrada": 0.04505,
+"lado": "b",
+"mudo": true,
+"n": 1,
+"nome": "MANA",
+"stop": 0.04624596820684336,
+"stop0": 0.04624596820684336,
+"sym": "MANAUSDT",
+"t": 1798574811,
+"takes": [
+0.044079671128181085,
+0.04320980358573701,
+0.04146209537946991
+],
+"tf": "4h",
+"tp": 0,
+"visto": 1798574700
+},
+{
+"acerto": 66.4,
+"atr": 0.00035188367576811735,
+"casas": 6,
+"combo": "Heikin Ashi: 2 velas virando de cor + RSI 2 (Connors) + média 200 + BTC a favor (EMA 200 do BTC)",
+"entrada": 0.01758,
+"lado": "b",
+"mudo": true,
+"n": 1,
+"nome": "YGG",
+"stop": 0.018107825513652174,
+"stop0": 0.018107825513652174,
+"sym": "YGGUSDT",
+"t": 1798574811,
+"takes": [
+0.017175333772866664,
+0.01638535492076724,
+0.01599652345904347
+],
+"tf": "4h",
+"tp": 0,
+"visto": 1798574700
+},
+{
+"acerto": 66.4,
+"atr": 8.331162912503483e-05,
+"casas": 7,
+"combo": "Heikin Ashi: 2 velas virando de cor + RSI 2 (Connors) + média 200 + BTC a favor (EMA 200 do BTC)",
+"entrada": 0.004183,
+"lado": "b",
+"mudo": true,
+"n": 1,
+"nome": "GMT",
+"stop": 0.004307967443687552,
+"stop0": 0.004307967443687552,
+"sym": "GMTUSDT",
+"t": 1798574811,
+"takes": [
+0.004099355124358465,
+0.003933065112624896,
+0.003759360365899198
+],
+"tf": "4h",
+"tp": 0,
+"visto": 1798574700
+},
+{
+"acerto": 66.4,
+"atr": 0.0005670771351127472,
+"casas": 6,
+"combo": "Heikin Ashi: 2 velas virando de cor + RSI 2 (Connors) + média 200 + BTC a favor (EMA 200 do BTC)",
+"entrada": 0.02902,
+"lado": "b",
+"mudo": true,
+"n": 1,
+"nome": "SEI",
+"stop": 0.02987061570266912,
+"stop0": 0.02987061570266912,
+"sym": "SEIUSDT",
+"t": 1798574811,
+"takes": [
+0.028426837316672067,
+0.0278767724956127,
+0.02652656183690925
+],
+"tf": "4h",
+"tp": 0,
+"visto": 1798574700
+},
+{
+"acerto": 66.4,
+"atr": 0.001388911546634715,
+"casas": 6,
+"combo": "Heikin Ashi: 2 velas virando de cor + RSI 2 (Connors) + média 200 + BTC a favor (EMA 200 do BTC)",
+"entrada": 0.07037,
+"lado": "b",
+"mudo": true,
+"n": 1,
+"nome": "GLM",
+"stop": 0.07245336731995207,
+"stop0": 0.07245336731995207,
+"sym": "GLMUSDT",
+"t": 1798574811,
+"takes": [
+0.06805885118639983,
+0.06620326536009585,
+0.06411989804014379
+],
+"tf": "4h",
+"tp": 0,
+"visto": 1798574700
+},
+{
+"acerto": 66.4,
+"atr": 0.0007203943928206422,
+"casas": 6,
+"combo": "Heikin Ashi: 2 velas virando de cor + RSI 2 (Connors) + média 200 + BTC a favor (EMA 200 do BTC)",
+"entrada": 0.03462,
+"lado": "b",
+"mudo": true,
+"n": 1,
+"nome": "MINA",
+"stop": 0.03570059158923096,
+"stop0": 0.03570059158923096,
+"sym": "MINAUSDT",
+"t": 1798574811,
+"takes": [
+0.033202263834928976,
+0.032458816821538075,
+0.031322034469667095
+],
+"tf": "4h",
+"tp": 0,
+"visto": 1798574700
+},
+{
+"acerto": 66.4,
+"atr": 0.0003143868492778311,
+"casas": 6,
+"combo": "Heikin Ashi: 2 velas virando de cor + RSI 2 (Connors) + média 200 + BTC a favor (EMA 200 do BTC)",
+"entrada": 0.01583,
+"lado": "b",
+"mudo": true,
+"n": 1,
+"nome": "OGN",
+"stop": 0.016301580273916746,
+"stop0": 0.016301580273916746,
+"sym": "OGNUSDT",
+"t": 1798574811,
+"takes": [
+0.015411551103611207,
+0.015081444911869484,
+0.014671484460411192
+],
+"tf": "4h",
+"tp": 0,
+"visto": 1798574700
+},
+{
+"acerto": 66.4,
+"atr": 5.3072695076443406e-05,
+"casas": 7,
+"combo": "Heikin Ashi: 2 velas virando de cor + RSI 2 (Connors) + média 200 + BTC a favor (EMA 200 do BTC)",
+"entrada": 0.002221,
+"lado": "b",
+"mudo": true,
+"n": 1,
+"nome": "REZ",
+"stop": 0.002300609042614665,
+"stop0": 0.002300609042614665,
+"sym": "REZUSDT",
+"t": 1798574811,
+"takes": [
+0.0021623015992454533,
+0.0020412958544711625,
+0.0019821728721560045
+],
+"tf": "4h",
+"tp": 0,
+"visto": 1798574700
+},
+{
+"acerto": 66.4,
+"atr": 0.005378071479717568,
+"casas": 5,
+"combo": "Heikin Ashi: 2 velas virando de cor + RSI 2 (Connors) + média 200 + BTC a favor (EMA 200 do BTC)",
+"entrada": 0.18298,
+"lado": "b",
+"mudo": true,
+"n": 1,
+"nome": "MNT",
+"stop": 0.19104710721957635,
+"stop0": 0.19104710721957635,
+"sym": "MNTUSDT",
+"t": 1798574811,
+"takes": [
+0.17753739166252583,
+0.1650979123299391,
+0.15877867834127096
+],
+"tf": "4h",
+"tp": 0,
+"visto": 1798574700
+},
+{
+"acerto": 66.4,
+"atr": 0.0006990259627375359,
+"casas": 6,
+"combo": "Heikin Ashi: 2 velas virando de cor + RSI 2 (Connors) + média 200 + BTC a favor (EMA 200 do BTC)",
+"entrada": 0.02645,
+"lado": "b",
+"mudo": true,
+"n": 1,
+"nome": "RONIN",
+"stop": 0.027498538944106306,
+"stop0": 0.027498538944106306,
+"sym": "RONINUSDT",
+"t": 1798574811,
+"takes": [
+0.02538957761452716,
+0.024352922111787394,
+0.02330438316768109
+],
+"tf": "4h",
+"tp": 0,
+"visto": 1798574700
+},
+{
+"acerto": 66.4,
+"atr": 0.0012642965438087322,
+"casas": 6,
+"combo": "Heikin Ashi: 2 velas virando de cor + RSI 2 (Connors) + média 200 + BTC a favor (EMA 200 do BTC)",
+"entrada": 0.05212,
+"lado": "b",
+"mudo": true,
+"n": 1,
+"nome": "DUSK",
+"stop": 0.0540164448157131,
+"stop0": 0.0540164448157131,
+"sym": "DUSKUSDT",
+"t": 1798574811,
+"takes": [
+0.05015654746746504,
+0.047126028651955504,
+0.04448617746848287
+],
+"tf": "4h",
+"tp": 0,
+"visto": 1798574700
+},
+{
+"acerto": 66.4,
+"atr": 0.000587021997361743,
+"casas": 6,
+"combo": "Heikin Ashi: 2 velas virando de cor + RSI 2 (Connors) + média 200 + BTC a favor (EMA 200 do BTC)",
+"entrada": 0.02744,
+"lado": "b",
+"mudo": true,
+"n": 1,
+"nome": "HIVE",
+"stop": 0.028320532996042612,
+"stop0": 0.028320532996042612,
+"sym": "HIVEUSDT",
+"t": 1798574811,
+"takes": [
+0.026828910100746426,
+0.02565897526000447,
+0.024168526408703005
+],
+"tf": "4h",
+"tp": 0,
+"visto": 1798574700
+},
+{
+"acerto": 66.4,
+"atr": 0.0017842323845767482,
+"casas": 6,
+"combo": "Heikin Ashi: 2 velas virando de cor + RSI 2 (Connors) + média 200 + BTC a favor (EMA 200 do BTC)",
+"entrada": 0.06334,
+"lado": "b",
+"mudo": true,
+"n": 1,
+"nome": "PUNDIX",
+"stop": 0.06601634857686511,
+"stop0": 0.06601634857686511,
+"sym": "PUNDIXUSDT",
+"t": 1798574811,
+"takes": [
+0.061329170102582,
+0.057237925244747516,
+0.055218174185406636
+],
+"tf": "4h",
+"tp": 0,
+"visto": 1798574700
+},
+{
+"acerto": 66.4,
+"atr": 0.0002882345078175619,
+"casas": 6,
+"combo": "Heikin Ashi: 2 velas virando de cor + RSI 2 (Connors) + média 200 + BTC a favor (EMA 200 do BTC)",
+"entrada": 0.01004,
+"lado": "b",
+"mudo": true,
+"n": 1,
+"nome": "USUAL",
+"stop": 0.010472351761726343,
+"stop0": 0.010472351761726343,
+"sym": "USUALUSDT",
+"t": 1798574811,
+"takes": [
+0.009709683254041075,
+0.009154831826492267,
+0.008727956520414458
+],
+"tf": "4h",
+"tp": 0,
+"visto": 1798574700
+},
+{
+"acerto": 66.4,
+"atr": 0.00013982462836429924,
+"casas": 7,
+"combo": "Heikin Ashi: 2 velas virando de cor + RSI 2 (Connors) + média 200 + BTC a favor (EMA 200 do BTC)",
+"entrada": 0.006062,
+"lado": "b",
+"mudo": true,
+"n": 1,
+"nome": "AVAAI",
+"stop": 0.006271736942546449,
+"stop0": 0.006271736942546449,
+"sym": "AVAAIUSDT",
+"t": 1798574811,
+"takes": [
+0.0059189594051833215,
+0.005767948806549878,
+0.005656928051628624
+],
+"tf": "4h",
+"tp": 0,
+"visto": 1798574700
+},
+{
+"acerto": 66.4,
+"atr": 0.00911200149226934,
+"casas": 5,
+"combo": "Heikin Ashi: 2 velas virando de cor + RSI 2 (Connors) + média 200 + BTC a favor (EMA 200 do BTC)",
+"entrada": 0.3499,
+"lado": "b",
+"mudo": true,
+"n": 1,
+"nome": "AKT",
+"stop": 0.363568002238404,
+"stop0": 0.363568002238404,
+"sym": "AKTUSDT",
+"t": 1798574811,
+"takes": [
+0.3405146384629626,
+0.33330704528257754,
+0.30889599328478795
+],
+"tf": "4h",
+"tp": 0,
+"visto": 1798574700
+},
+{
+"acerto": 66.4,
+"atr": 0.000412133612467118,
+"casas": 7,
+"combo": "Heikin Ashi: 2 velas virando de cor + RSI 2 (Connors) + média 200 + BTC a favor (EMA 200 do BTC)",
+"entrada": 0.00878,
+"lado": "b",
+"mudo": true,
+"n": 1,
+"nome": "SIREN",
+"stop": 0.009398200418700677,
+"stop0": 0.009398200418700677,
+"sym": "SIRENUSDT",
+"t": 1798574811,
+"takes": [
+0.008161799581299322,
+0.007543599162598646,
+0.0069253987438979685
+],
+"tf": "4h",
+"tp": 0,
+"visto": 1798574700
+},
+{
+"acerto": 66.4,
+"atr": 1.3294649039457848e-05,
+"casas": 8,
+"combo": "Heikin Ashi: 2 velas virando de cor + RSI 2 (Connors) + média 200 + BTC a favor (EMA 200 do BTC)",
+"entrada": 0.0005269,
+"lado": "b",
+"mudo": true,
+"n": 1,
+"nome": "SOPH",
+"stop": 0.0005468419735591868,
+"stop0": 0.0005468419735591868,
+"sym": "SOPHUSDT",
+"t": 1798574811,
+"takes": [
+0.0005069580264408131,
+0.00048701605288162643,
+0.0004670740793224396
+],
+"tf": "4h",
+"tp": 0,
+"visto": 1798574700
+},
+{
+"acerto": 66.4,
+"atr": 0.017477073203966343,
+"casas": 5,
+"combo": "Heikin Ashi: 2 velas virando de cor + RSI 2 (Connors) + média 200 + BTC a favor (EMA 200 do BTC)",
+"entrada": 0.467,
+"lado": "b",
+"mudo": true,
+"n": 1,
+"nome": "M",
+"stop": 0.49321560980594953,
+"stop0": 0.49321560980594953,
+"sym": "MUSDT",
+"t": 1798574811,
+"takes": [
+0.4477402653292291,
+0.42264318820833346,
+0.38835317058215146
+],
+"tf": "4h",
+"tp": 0,
+"visto": 1798574700
+},
+{
+"acerto": 66.4,
+"atr": 0.0001953314581609022,
+"casas": 7,
+"combo": "Heikin Ashi: 2 velas virando de cor + RSI 2 (Connors) + média 200 + BTC a favor (EMA 200 do BTC)",
+"entrada": 0.00471,
+"lado": "b",
+"mudo": true,
+"n": 1,
+"nome": "BULLA",
+"stop": 0.005002997187241353,
+"stop0": 0.005002997187241353,
+"sym": "BULLAUSDT",
+"t": 1798574811,
+"takes": [
+0.004417002812758647,
+0.004124005625517293,
+0.0038310084382759397
+],
+"tf": "4h",
+"tp": 0,
+"visto": 1798574700
+},
+{
+"acerto": 66.4,
+"atr": 2.5242080846754523e-05,
+"casas": 8,
+"combo": "Heikin Ashi: 2 velas virando de cor + RSI 2 (Connors) + média 200 + BTC a favor (EMA 200 do BTC)",
+"entrada": 0.0005356,
+"lado": "b",
+"mudo": true,
+"n": 1,
+"nome": "TAC",
+"stop": 0.0005734631212701318,
+"stop0": 0.0005734631212701318,
+"sym": "TACUSDT",
+"t": 1798574811,
+"takes": [
+0.0004977368787298682,
+0.0004758267525548853,
+0.00042201063618960464
+],
+"tf": "4h",
+"tp": 0,
+"visto": 1798574700
+},
+{
+"acerto": 66.4,
+"atr": 0.0015533145916221379,
+"casas": 6,
+"combo": "Heikin Ashi: 2 velas virando de cor + RSI 2 (Connors) + média 200 + BTC a favor (EMA 200 do BTC)",
+"entrada": 0.04985,
+"lado": "b",
+"mudo": true,
+"n": 1,
+"nome": "TAKE",
+"stop": 0.0521799718874332,
+"stop0": 0.0521799718874332,
+"sym": "TAKEUSDT",
+"t": 1798574811,
+"takes": [
+0.04760546041510601,
+0.04631465598946801,
+0.04476600134162074
+],
+"tf": "4h",
+"tp": 0,
+"visto": 1798574700
+},
+{
+"acerto": 66.4,
+"atr": 0.00031809621560137727,
+"casas": 6,
+"combo": "Heikin Ashi: 2 velas virando de cor + RSI 2 (Connors) + média 200 + BTC a favor (EMA 200 do BTC)",
+"entrada": 0.01327,
+"lado": "b",
+"mudo": true,
+"n": 1,
+"nome": "STBL",
+"stop": 0.013747144323402067,
+"stop0": 0.013747144323402067,
+"sym": "STBLUSDT",
+"t": 1798574811,
+"takes": [
+0.012792855676597934,
+0.012315711353195868,
+0.011838567029793802
+],
+"tf": "4h",
+"tp": 0,
+"visto": 1798574700
+},
+{
+"acerto": 66.4,
+"atr": 0.0043922680998780194,
+"casas": 5,
+"combo": "Heikin Ashi: 2 velas virando de cor + RSI 2 (Connors) + média 200 + BTC a favor (EMA 200 do BTC)",
+"entrada": 0.178,
+"lado": "b",
+"mudo": true,
+"n": 1,
+"nome": "SOON",
+"stop": 0.18458840214981703,
+"stop0": 0.18458840214981703,
+"sym": "SOONUSDT",
+"t": 1798574811,
+"takes": [
+0.17141159785018295,
+0.16482319570036594,
+0.1582347935505489
+],
+"tf": "4h",
+"tp": 0,
+"visto": 1798574700
+},
+{
+"acerto": 66.4,
+"atr": 9.303397128611426e-05,
+"casas": 7,
+"combo": "Heikin Ashi: 2 velas virando de cor + RSI 2 (Connors) + média 200 + BTC a favor (EMA 200 do BTC)",
+"entrada": 0.002734,
+"lado": "b",
+"mudo": true,
+"n": 1,
+"nome": "INX",
+"stop": 0.002873550956929171,
+"stop0": 0.002873550956929171,
+"sym": "INXUSDT",
+"t": 1798574811,
+"takes": [
+0.0025944490430708286,
+0.002524301428721098,
+0.002315347129212486
+],
+"tf": "4h",
+"tp": 0,
+"visto": 1798574700
+},
+{
+"acerto": 66.4,
+"atr": 0.0006388624916286363,
+"casas": 6,
+"combo": "Heikin Ashi: 2 velas virando de cor + RSI 2 (Connors) + média 200 + BTC a favor (EMA 200 do BTC)",
+"entrada": 0.02347,
+"lado": "b",
+"mudo": true,
+"n": 1,
+"nome": "XPL",
+"stop": 0.024428293737442954,
+"stop0": 0.024428293737442954,
+"sym": "XPLUSDT",
+"t": 1798574811,
+"takes": [
+0.02268419913529678,
+0.021984005844471792,
+0.02059511878767114
+],
+"tf": "4h",
+"tp": 0,
+"visto": 1798574700
+},
+{
+"acerto": 66.4,
+"atr": 9.69219491324676e-05,
+"casas": 7,
+"combo": "Heikin Ashi: 2 velas virando de cor + RSI 2 (Connors) + média 200 + BTC a favor (EMA 200 do BTC)",
+"entrada": 0.003298,
+"lado": "b",
+"mudo": true,
+"n": 1,
+"nome": "BILL",
+"stop": 0.0034433829236987018,
+"stop0": 0.0034433829236987018,
+"sym": "BILLUSDT",
+"t": 1798574811,
+"takes": [
+0.003181693661041039,
+0.0030072341526025973,
+0.0029086645303348776
+],
+"tf": "4h",
+"tp": 0,
+"visto": 1798574700
+},
+{
+"acerto": 66.4,
+"atr": 0.0018496452566031099,
+"casas": 6,
+"combo": "Heikin Ashi: 2 velas virando de cor + RSI 2 (Connors) + média 200 + BTC a favor (EMA 200 do BTC)",
+"entrada": 0.05851,
+"lado": "b",
+"mudo": true,
+"n": 1,
+"nome": "NES",
+"stop": 0.061284467884904666,
+"stop0": 0.061284467884904666,
+"sym": "NESUSDT",
+"t": 1798574811,
+"takes": [
+0.0566048653856988,
+0.05188457069084766,
+0.05018659634528601
+],
+"tf": "4h",
+"tp": 0,
+"visto": 1798574700
+},
+{
+"acerto": 66.4,
+"atr": 0.0013902481916668675,
+"casas": 6,
+"combo": "Heikin Ashi: 2 velas virando de cor + RSI 2 (Connors) + média 200 + BTC a favor (EMA 200 do BTC)",
+"entrada": 0.05734,
+"lado": "b",
+"mudo": true,
+"n": 1,
+"nome": "DATAIP",
+"stop": 0.059425372287500305,
+"stop0": 0.059425372287500305,
+"sym": "DATAIPUSDT",
+"t": 1798574811,
+"takes": [
+0.055828800215658114,
+0.05427867348194956,
+0.052449106861715965
+],
+"tf": "4h",
+"tp": 0,
+"visto": 1798574700
+},
+{
+"acerto": 65.9,
+"atr": 0.001128071175391265,
+"casas": 6,
+"combo": "Williams %R saindo de -80/-20 + UT Bot (ATR 10, sensibilidade 1) + BTC a favor (EMA 200 do BTC)",
+"entrada": 0.02175,
+"lado": "b",
+"mudo": true,
+"n": 1,
+"nome": "FHE",
+"stop": 0.023442106763086897,
+"stop0": 0.023442106763086897,
+"sym": "FHEUSDT",
+"t": 1798574811,
+"takes": [
+0.019552517350337813,
+0.01867262183353263,
+0.017762268394991877
+],
+"tf": "4h",
+"tp": 0,
+"visto": 1798574700
+},
+{
+"acerto": 65.9,
+"atr": 0.09457959158773907,
+"casas": 4,
+"combo": "Williams %R saindo de -80/-20 + UT Bot (ATR 10, sensibilidade 1) + BTC a favor (EMA 200 do BTC)",
+"entrada": 1.5759,
+"lado": "b",
+"mudo": true,
+"n": 1,
+"nome": "RIVER",
+"stop": 1.7177693873816087,
+"stop0": 1.7177693873816087,
+"sym": "RIVERUSDT",
+"t": 1798574811,
+"takes": [
+1.4340306126183915,
+1.2995384333806266,
+1.2108227764713273
+],
+"tf": "4h",
+"tp": 0,
+"visto": 1798574700
+},
+{
+"acerto": 65.8,
+"atr": 0.06051568881141269,
+"casas": 4,
+"combo": "Williams %R saindo de -80/-20 + Tendência a favor (EMA 200) + BTC a favor (EMA 200 do BTC)",
+"entrada": 2.259,
+"lado": "b",
+"mudo": true,
+"n": 1,
+"nome": "NEAR",
+"stop": 2.349773533217119,
+"stop0": 2.349773533217119,
+"sym": "NEARUSDT",
+"t": 1798574811,
+"takes": [
+2.172038955178,
+2.1250787806603437,
+2.0760610727230993
+],
+"tf": "4h",
+"tp": 0,
+"visto": 1798574700
+},
+{
+"acerto": 65.8,
+"atr": 0.0003375808005756565,
+"casas": 6,
+"combo": "Williams %R saindo de -80/-20 + Tendência a favor (EMA 200) + BTC a favor (EMA 200 do BTC)",
+"entrada": 0.01009,
+"lado": "b",
+"mudo": true,
+"n": 1,
+"nome": "1000RATS",
+"stop": 0.010596371200863484,
+"stop0": 0.010596371200863484,
+"sym": "1000RATSUSDT",
+"t": 1798574811,
+"takes": [
+0.009623800914405019,
+0.009223767665722865,
+0.008933785758028376
+],
+"tf": "4h",
+"tp": 0,
+"visto": 1798574700
+},
+{
+"acerto": 65.8,
+"atr": 0.001937231461035169,
+"casas": 6,
+"combo": "Williams %R saindo de -80/-20 + Tendência a favor (EMA 200) + BTC a favor (EMA 200 do BTC)",
+"entrada": 0.06751,
+"lado": "b",
+"mudo": true,
+"n": 1,
+"nome": "FARTCOIN",
+"stop": 0.07041584719155275,
+"stop0": 0.07041584719155275,
+"sym": "FARTCOINUSDT",
+"t": 1798574811,
+"takes": [
+0.06521438071867333,
+0.0635328638104948,
+0.060473975333520266
+],
+"tf": "4h",
+"tp": 0,
+"visto": 1798574700
+},
+{
+"acerto": 65.5,
+"atr": 0.02297071830085367,
+"casas": 5,
+"combo": "Estocástico 14,3 (cruza abaixo de 20 / acima de 80) + RSI 14 cruzando 30/70 + CCI 20 saindo de -100/+100",
+"entrada": 0.5246,
+"lado": "a",
+"mudo": true,
+"n": 1,
+"nome": "ZRO",
+"stop": 0.49014392254871947,
+"stop0": 0.49014392254871947,
+"sym": "ZROUSDT",
+"t": 1798574811,
+"takes": [
+0.5590560774512805,
+0.5935121549025609,
+0.6272101986499133
+],
+"tf": "4h",
+"tp": 0,
+"visto": 1798574700
+},
+{
+"acerto": 65.4,
+"atr": 0.00012065873834989313,
+"casas": 7,
+"combo": "Stoch RSI (cruza abaixo de 20 / acima de 80) + UT Bot (ATR 10, sensibilidade 1) + BTC a favor (EMA 200 do BTC)",
+"entrada": 0.006293,
+"lado": "b",
+"mudo": true,
+"n": 1,
+"nome": "SXT",
+"stop": 0.00647398810752484,
+"stop0": 0.00647398810752484,
+"sym": "SXTUSDT",
+"t": 1798574811,
+"takes": [
+0.00611201189247516,
+0.005964084279258191,
+0.005787077910098898
+],
+"tf": "4h",
+"tp": 0,
+"visto": 1798574700
+},
+{
+"acerto": 65.4,
+"atr": 0.009448590865557781,
+"casas": 5,
+"combo": "Stoch RSI (cruza abaixo de 20 / acima de 80) + UT Bot (ATR 10, sensibilidade 1) + BTC a favor (EMA 200 do BTC)",
+"entrada": 0.2145,
+"lado": "b",
+"mudo": true,
+"n": 1,
+"nome": "GENIUS",
+"stop": 0.22867288629833668,
+"stop0": 0.22867288629833668,
+"sym": "GENIUSUSDT",
+"t": 1798574811,
+"takes": [
+0.20204675723919485,
+0.19214463401209028,
+0.1791433729810828
+],
+"tf": "4h",
+"tp": 0,
+"visto": 1798574700
+},
+{
+"acerto": 65.2,
+"atr": 0.06279407115377074,
+"casas": 4,
+"combo": "Bollinger: volta para dentro da banda + Tendência a favor (EMA 200) + BTC a favor (EMA 200 do BTC)",
+"entrada": 1.775,
+"lado": "b",
+"mudo": true,
+"n": 1,
+"nome": "METIS",
+"stop": 1.8691911067306561,
+"stop0": 1.8691911067306561,
+"sym": "METISUSDT",
+"t": 1798574811,
+"takes": [
+1.7092546075020019,
+1.6543097952424526,
+1.5932739580809874
+],
+"tf": "4h",
+"tp": 0,
+"visto": 1798574700
+},
+{
+"acerto": 65.2,
+"atr": 4.658673570336222e-05,
+"casas": 7,
+"combo": "Cruzamento EMA 50 x 200 + Bollinger: rompe a banda + BTC a favor (EMA 200 do BTC)",
+"entrada": 0.003751,
+"lado": "b",
+"mudo": true,
+"n": 1,
+"nome": "MOVE",
+"stop": 0.0038208801035550435,
+"stop0": 0.0038208801035550435,
+"sym": "MOVEUSDT",
+"t": 1798574811,
+"takes": [
+0.003690670177264146,
+0.0036476706202099424,
+0.0036026678335204947
+],
+"tf": "1h",
+"tp": 0,
+"visto": 1798574700
 }
 ],
 "fechadas": [
@@ -1691,10 +2810,10 @@
 }
 ],
 "ult": {
-"15m": 1798572600,
+"15m": 1798573500,
 "1d": 1798416000,
-"1h": 1798567200,
-"4h": 1798545600
+"1h": 1798570800,
+"4h": 1798560000
 }
 },
 "entradas": {
@@ -1728,6 +2847,18 @@
 }
 },
 "historico": [
+{
+"e": "c",
+"m": "Cripto",
+"n": "BANANA",
+"r": [
+80.5,
+81.7,
+76.0,
+69.1
+],
+"t": "2026-12-29T17:04-03:00"
+},
 {
 "e": "v",
 "m": "Cripto",
@@ -5489,18 +6620,6 @@
 71.3
 ],
 "t": "2026-12-23T22:36-03:00"
-},
-{
-"e": "c",
-"m": "Cripto",
-"n": "DIA",
-"r": [
-82.4,
-70.4,
-64.1,
-55.4
-],
-"t": "2026-12-23T21:54-03:00"
 }
 ],
 "iniciado": true,
