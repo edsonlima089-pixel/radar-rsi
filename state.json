@@ -16,6 +16,10 @@
 "bases_iniciado": true,
 "bases_regra": "abertura do dia",
 "entradas": {
+"cripto:AEVOUSDT|1w": {
+"t": 0,
+"z": false
+},
 "cripto:BBUSDT|1d": {
 "t": 1798543465.0665681,
 "z": false
@@ -33,11 +37,24 @@
 "z": true
 },
 "cripto:YBUSDT|1d": {
-"t": 0,
-"z": false
+"t": 1798544682.904223,
+"z": true
 }
 },
 "historico": [
+{
+"e": "eb",
+"m": "Cripto",
+"n": "YB",
+"r": [
+44.0,
+60.6,
+76.2,
+72.8
+],
+"t": "2026-12-29T08:42-03:00",
+"x": "Base do diário · RSI 1h 76,2 + RSI 5m 71,8"
+},
 {
 "e": "c",
 "m": "Cripto",
@@ -3779,18 +3796,6 @@
 18.0,
 40.7,
 9.6
-],
-"t": "2026-12-21T14:11-03:00"
-},
-{
-"e": "v",
-"m": "Cripto",
-"n": "SAHARA",
-"r": [
-18.8,
-16.5,
-44.3,
-26.9
 ],
 "t": "2026-12-21T14:11-03:00"
 }
