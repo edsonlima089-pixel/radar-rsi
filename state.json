@@ -2,23 +2,17 @@
 "alertas": {
 "cripto:HOMEUSDT": "maxc",
 "cripto:MAGMAUSDT": "maxc",
-"tradfi:ANDURILUSDT": "c",
-"tradfi:GPROUSDT": "c"
+"tradfi:ANDURILUSDT": "c"
 },
 "bases": {
 "cripto:AEVOUSDT|1w": "b",
 "cripto:HYPERUSDT|1w": "b",
-"cripto:OKBUSDT|1w": "b",
-"cripto:ZRXUSDT|1d": "b"
+"cripto:OKBUSDT|1w": "b"
 },
 "bases_iniciado": true,
 "bases_regra": "abertura do dia",
 "entradas": {
 "cripto:AEVOUSDT|1w": {
-"t": 0,
-"z": false
-},
-"cripto:ZRXUSDT|1d": {
 "t": 0,
 "z": false
 }
