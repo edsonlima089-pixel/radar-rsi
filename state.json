@@ -2,25 +2,32 @@
 "alertas": {
 "cripto:HOMEUSDT": "c",
 "cripto:MAGMAUSDT": "c",
-"tradfi:ANDURILUSDT": "c"
+"tradfi:ANDURILUSDT": "c",
+"tradfi:GPROUSDT": "c"
 },
 "bases": {
 "cripto:AEVOUSDT|1w": "b",
 "cripto:KMNOUSDT|1w": "b",
 "cripto:LISTAUSDT|1w": "a",
 "cripto:OKBUSDT|1w": "b",
-"cripto:SKYAIUSDT|1w": "a",
 "cripto:ZRXUSDT|1w": "b"
 },
 "bases_iniciado": true,
 "bases_regra": "abertura do dia",
-"entradas": {
-"cripto:SKYAIUSDT|1w": {
-"t": 0,
-"z": false
-}
-},
+"entradas": {},
 "historico": [
+{
+"e": "c",
+"m": "TradFi",
+"n": "GPRO",
+"r": [
+80.8,
+70.2,
+60.6,
+50.1
+],
+"t": "2026-12-29T01:58-03:00"
+},
 {
 "e": "c",
 "m": "TradFi",
@@ -3713,18 +3720,6 @@
 18.3
 ],
 "t": "2026-12-21T14:11-03:00"
-},
-{
-"e": "c",
-"m": "Cripto",
-"n": "FIGHT",
-"r": [
-93.7,
-99.2,
-42.3,
-21.4
-],
-"t": "2026-12-21T14:11-03:00"
 }
 ],
 "iniciado": true,
@@ -3742,7 +3737,7 @@
 "cripto:BLURUSDT": "b1798441200",
 "cripto:BRETTUSDT": "b1798434000",
 "cripto:CHRUSDT": "a1798383600",
-"cripto:COAIUSDT": "b1798434000",
+"cripto:COAIUSDT": "b1798441200",
 "cripto:CROSSUSDT": "b1798441200",
 "cripto:CTRUSDT": "b1798390800",
 "cripto:CYSUSDT": "b1798448400",
