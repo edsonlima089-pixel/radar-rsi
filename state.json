@@ -1,6 +1,5 @@
 {
 "alertas": {
-"cripto:CVCUSDT": "v",
 "cripto:HOMEUSDT": "maxc",
 "cripto:MAGMAUSDT": "maxc",
 "tradfi:ANDURILUSDT": "maxc",
@@ -17,7 +16,15 @@
 },
 "bases_iniciado": true,
 "bases_regra": "abertura do dia",
-"conf": {},
+"conf": {
+"abertas": [],
+"ult": {
+"15m": 1798558200,
+"1d": 1798416000,
+"1h": 1798552800,
+"4h": 1798531200
+}
+},
 "entradas": {
 "cripto:AEVOUSDT|1w": {
 "t": 1798547349.2886553,
