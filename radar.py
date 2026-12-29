@@ -575,6 +575,16 @@ def main():
                         "e": x["estado"], "r": [r1(x["rsi"].get(t)) for t in TFS]})
     hist = hist[:300]
 
+    # alertas de entrada por confluência de indicadores (criptos da WEEX)
+    md_conf = []
+    if C("confluencia_alertas", True) and fonte_ok == "weex":
+        try:
+            import alerta_confluencia as AC
+            AC.rodar(st, wx, send, md_conf)
+        except Exception as e:  # noqa: BLE001
+            erros.append(f"Confluência: {str(e)[:150]}")
+            print("Confluência falhou:", repr(e))
+
     # resumo diário
     hora = C("resumo_diario_hora", 9)
     hoje = agora.date().isoformat()
@@ -587,6 +597,11 @@ def main():
                 txt += f"\n{TITULO[kind]} ({len(g)})\n" + "\n".join(linha_curta(x) for x in g[:40]) + "\n"
         if not em:
             txt += "\nNenhum ativo nas zonas de alerta agora."
+        try:
+            import alerta_confluencia as AC
+            txt += AC.resumo(st)
+        except Exception:  # noqa: BLE001
+            pass
         if C("endereco_do_site", ""):
             txt += "\nSite: " + C("endereco_do_site", "")
         if send(txt, True):
@@ -637,6 +652,7 @@ def main():
                   + " | ".join(num(r.get(t), 1) for t in TFS) + f" | {nome_estado[x['estado']]} |")
     if erros:
         md += ["", f"### Avisos ({len(erros)})", ""] + [f"- {e}" for e in erros[:60]]
+    md += md_conf
     painel = "\n".join(md)
     print(painel)
     if os.environ.get("GITHUB_STEP_SUMMARY"):

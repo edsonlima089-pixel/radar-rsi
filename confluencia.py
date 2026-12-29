@@ -108,9 +108,10 @@ def main(qtd):
             comp_m = np.concatenate([rec, np.nan_to_num(filt).astype(bool)])
             w1, r1, ok1 = tab[("1:1", lado)]
             w2, r2, ok2 = tab[("1:2", lado)]
-            ok = (ok1 & ok2).astype(np.float32)
-            vec = np.stack([ok, ok * np.nan_to_num(w1).astype(np.float32), ok * np.nan_to_num(r1).astype(np.float32),
-                            ok * np.nan_to_num(w2).astype(np.float32), ok * np.nan_to_num(r2).astype(np.float32)])  # (5, N)
+            okb = ok1 & ok2
+            ok = okb.astype(np.float32)
+            z = lambda x: np.where(okb, np.nan_to_num(x.astype(float), nan=0.0, posinf=0.0, neginf=0.0), 0.0).astype(np.float32)  # noqa: E731
+            vec = np.stack([ok, z(w1), z(r1), z(w2), z(r2)])  # (5, N)
             V2 = np.einsum("pn,mn->npm", per, vec).reshape(N, 10)  # medidas por período
             # combos: monta as máscaras em blocos para caber na memória
             res = np.zeros((len(combos), 10), np.float32)
@@ -141,7 +142,7 @@ def main(qtd):
         n_i, w1_i, r1_i, w2_i, r2_i, n_f, w1_f, r1_f, w2_f, r2_f = res.T
         for k, cb in enumerate(combos):
             if n_i[k] >= 80 and n_f[k] >= 40:
-                linhas.append({"c": nome_combo(cb), "tam": len(cb), "tf": tf, "lado": lado, "ni": int(n_i[k]), "nf": int(n_f[k]),
+                linhas.append({"c": nome_combo(cb), "g": nomes[cb[0]], "k": [comp[x] for x in cb[1:]], "tam": len(cb), "tf": tf, "lado": lado, "ni": int(n_i[k]), "nf": int(n_f[k]),
                                "a1i": w1_i[k] / n_i[k] * 100, "a1f": w1_f[k] / n_f[k] * 100,
                                "r1i": r1_i[k] / n_i[k], "r1f": r1_f[k] / n_f[k],
                                "a2i": w2_i[k] / n_i[k] * 100, "a2f": w2_f[k] / n_f[k] * 100,
@@ -182,6 +183,15 @@ def main(qtd):
     for x in sorted(lucro, key=lambda x: -min(x["r2i"], x["r2f"]))[:15]:
         md.append(f"- {x['c']} · {x['tf']} · {L(x['lado'])} · {x['ni']}+{x['nf']} sinais · acerto 1:1 {x['a1i']:.0f}%/{x['a1f']:.0f}% · "
                   f"R 1:2 {x['r2i']:+.2f}/{x['r2f']:+.2f}")
+    # lista usada pelos alertas ao vivo: acerto 1:1 >= 65% nos dois períodos
+    escolha = sorted([x for x in linhas if x["a1i"] >= 65 and x["a1f"] >= 65], key=lambda x: -min(x["a1i"], x["a1f"]))
+    import json
+    with open("combos.json", "w", encoding="utf-8") as f:
+        json.dump({"gerado": time.strftime("%Y-%m-%d %H:%M UTC", time.gmtime()), "moedas": qtd,
+                   "combos": [{"tf": x["tf"], "lado": x["lado"], "g": x["g"], "k": x["k"], "c": x["c"],
+                               "ni": x["ni"], "nf": x["nf"], "a1i": round(float(x["a1i"]), 1), "a1f": round(float(x["a1f"]), 1),
+                               "r2f": round(float(x["r2f"]), 2)} for x in escolha]}, f, ensure_ascii=False, indent=1)
+    md += ["", f"Lista salva para os alertas ao vivo (combos.json): **{len(escolha)}** combinações com acerto 1:1 ≥ 65% nos dois períodos"]
     md += ["", f"Tempo total: {time.time() - t0:.0f}s"]
     txt = "\n".join(md)
     print(txt)
