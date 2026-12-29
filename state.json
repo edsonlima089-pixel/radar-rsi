@@ -4,8 +4,7 @@
 "cripto:HOMEUSDT": "maxc",
 "cripto:MAGMAUSDT": "maxc",
 "tradfi:ANDURILUSDT": "maxc",
-"tradfi:CYPHUSDT": "maxc",
-"tradfi:DJTUSDT": "maxv"
+"tradfi:CYPHUSDT": "maxc"
 },
 "bases": {
 "cripto:BBUSDT|1d": "b",
@@ -17,6 +16,7 @@
 },
 "bases_iniciado": true,
 "bases_regra": "abertura do dia",
+"conf": {},
 "entradas": {
 "cripto:AEVOUSDT|1w": {
 "t": 1798547349.2886553,
