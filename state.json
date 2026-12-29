@@ -7,7 +7,6 @@
 "bases": {
 "cripto:BBUSDT|1d": "b",
 "cripto:EDENUSDT|1d": "b",
-"cripto:FIGHTUSDT|1d": "b",
 "cripto:GENIUSUSDT|1d": "b",
 "cripto:LISTAUSDT|1w": "a",
 "cripto:MEGAUSDT|1d": "b",
@@ -18,10 +17,6 @@
 "entradas": {
 "cripto:AEVOUSDT|1w": {
 "t": 1798547349.2886553,
-"z": false
-},
-"cripto:BBUSDT|1d": {
-"t": 0,
 "z": false
 },
 "cripto:EDENUSDT|1d": {
