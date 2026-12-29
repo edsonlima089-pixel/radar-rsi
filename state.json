@@ -8,9 +8,11 @@
 "cripto:AEVOUSDT|1w": "b",
 "cripto:BBUSDT|1d": "b",
 "cripto:DODOXUSDT|1d": "b",
+"cripto:FIGHTUSDT|1d": "b",
 "cripto:GENIUSUSDT|1d": "b",
 "cripto:LISTAUSDT|1w": "a",
 "cripto:MEGAUSDT|1d": "b",
+"cripto:PENGUUSDT|1w": "b",
 "cripto:YBUSDT|1d": "b"
 },
 "bases_iniciado": true,
@@ -18,11 +20,11 @@
 "entradas": {
 "cripto:AEVOUSDT|1w": {
 "t": 1798547349.2886553,
-"z": true
-},
-"cripto:BBUSDT|1d": {
-"t": 0,
 "z": false
+},
+"cripto:FIGHTUSDT|1d": {
+"t": 1798547607.900408,
+"z": true
 },
 "cripto:GENIUSUSDT|1d": {
 "t": 1798546409.8502345,
@@ -32,12 +34,68 @@
 "t": 1798546645.8047793,
 "z": true
 },
+"cripto:PENGUUSDT|1w": {
+"t": 1798547607.900408,
+"z": true
+},
 "cripto:YBUSDT|1d": {
 "t": 1798544682.904223,
 "z": false
 }
 },
 "historico": [
+{
+"e": "eb",
+"m": "Cripto",
+"n": "PENGU",
+"r": [
+49.5,
+70.8,
+85.0,
+91.9
+],
+"t": "2026-12-29T09:31-03:00",
+"x": "Base do semanal · RSI 4h 70,8 + RSI 5m 85,7"
+},
+{
+"e": "eb",
+"m": "Cripto",
+"n": "FIGHT",
+"r": [
+51.6,
+65.5,
+84.5,
+79.9
+],
+"t": "2026-12-29T09:31-03:00",
+"x": "Base do diário · RSI 1h 84,5 + RSI 5m 71,5"
+},
+{
+"e": "bb",
+"m": "Cripto",
+"n": "FIGHT",
+"r": [
+51.6,
+65.5,
+84.5,
+79.9
+],
+"t": "2026-12-29T09:31-03:00",
+"x": "Base do diário · RSI 1h 84,5 · -2,0% da média 12"
+},
+{
+"e": "bb",
+"m": "Cripto",
+"n": "PENGU",
+"r": [
+49.5,
+70.8,
+85.0,
+91.9
+],
+"t": "2026-12-29T09:31-03:00",
+"x": "Base do semanal · RSI 4h 70,8 · -28,1% da média 12"
+},
 {
 "e": "eb",
 "m": "Cripto",
@@ -3750,54 +3808,6 @@
 14.7,
 55.1,
 11.4
-],
-"t": "2026-12-21T14:11-03:00"
-},
-{
-"e": "v",
-"m": "Cripto",
-"n": "TRX",
-"r": [
-14.6,
-13.2,
-86.2,
-21.8
-],
-"t": "2026-12-21T14:11-03:00"
-},
-{
-"e": "v",
-"m": "Cripto",
-"n": "TRIA",
-"r": [
-19.8,
-33.9,
-26.9,
-18.4
-],
-"t": "2026-12-21T14:11-03:00"
-},
-{
-"e": "v",
-"m": "Cripto",
-"n": "THE",
-"r": [
-17.7,
-16.7,
-34.1,
-8.8
-],
-"t": "2026-12-21T14:11-03:00"
-},
-{
-"e": "v",
-"m": "Cripto",
-"n": "TFUEL",
-"r": [
-17.9,
-22.6,
-34.3,
-24.7
 ],
 "t": "2026-12-21T14:11-03:00"
 }
