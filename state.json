@@ -1,7 +1,6 @@
 {
 "alertas": {
 "cripto:BANKUSDT": "c",
-"cripto:HOMEUSDT": "c",
 "cripto:MAGMAUSDT": "c",
 "tradfi:ANDURILUSDT": "c",
 "tradfi:GPROUSDT": "c"
@@ -36,10 +35,6 @@
 "z": false
 },
 "cripto:YBUSDT|1d": {
-"t": 0,
-"z": false
-},
-"cripto:ZAMAUSDT|1d": {
 "t": 0,
 "z": false
 }
