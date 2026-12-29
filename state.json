@@ -8,12 +8,31 @@
 "cripto:AEVOUSDT|1w": "b",
 "cripto:KMNOUSDT|1w": "b",
 "cripto:LISTAUSDT|1w": "a",
-"cripto:OKBUSDT|1w": "b"
+"cripto:OKBUSDT|1w": "b",
+"cripto:SKYAIUSDT|1w": "a"
 },
 "bases_iniciado": true,
 "bases_regra": "abertura do dia",
-"entradas": {},
+"entradas": {
+"cripto:SKYAIUSDT|1w": {
+"t": 0,
+"z": false
+}
+},
 "historico": [
+{
+"e": "ba",
+"m": "Cripto",
+"n": "SKYAI",
+"r": [
+46.4,
+28.6,
+29.0,
+37.5
+],
+"t": "2026-12-29T02:31-03:00",
+"x": "Base do semanal · RSI 4h 28,6 · +0,9% da média 12"
+},
 {
 "e": "c",
 "m": "Cripto",
@@ -3704,18 +3723,6 @@
 24.4,
 53.5,
 11.4
-],
-"t": "2026-12-21T14:11-03:00"
-},
-{
-"e": "c",
-"m": "Cripto",
-"n": "PIEVERSE",
-"r": [
-83.1,
-91.0,
-17.0,
-31.0
 ],
 "t": "2026-12-21T14:11-03:00"
 }
