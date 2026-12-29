@@ -6,6 +6,7 @@
 },
 "bases": {
 "cripto:AEVOUSDT|1w": "b",
+"cripto:BBUSDT|1d": "b",
 "cripto:DODOXUSDT|1d": "b",
 "cripto:EDENUSDT|1d": "b",
 "cripto:LISTAUSDT|1w": "a",
@@ -22,12 +23,20 @@
 "t": 0,
 "z": false
 },
+"cripto:BBUSDT|1d": {
+"t": 0,
+"z": false
+},
 "cripto:BUSDT|1d": {
 "t": 1798535578.446295,
 "z": false
 },
 "cripto:DODOXUSDT|1d": {
 "t": 1798535340.837124,
+"z": false
+},
+"cripto:EDENUSDT|1d": {
+"t": 0,
 "z": false
 },
 "cripto:OKBUSDT|1w": {
@@ -48,6 +57,19 @@
 }
 },
 "historico": [
+{
+"e": "bb",
+"m": "Cripto",
+"n": "BB",
+"r": [
+35.7,
+47.1,
+70.5,
+73.6
+],
+"t": "2026-12-29T06:34-03:00",
+"x": "Base do diário · RSI 1h 70,5 · -9,2% da média 12"
+},
 {
 "e": "ta",
 "m": "Cripto",
@@ -3778,18 +3800,6 @@
 16.1,
 48.5,
 12.5
-],
-"t": "2026-12-21T14:11-03:00"
-},
-{
-"e": "v",
-"m": "Cripto",
-"n": "KSM",
-"r": [
-16.8,
-16.1,
-32.0,
-7.8
 ],
 "t": "2026-12-21T14:11-03:00"
 }
