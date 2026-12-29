@@ -91,8 +91,6 @@ tbody tr{cursor:pointer}tbody tr:hover{background:var(--sel)}
 .r{display:inline-block;min-width:44px;padding:2px 6px;border-radius:6px;text-align:center;font-weight:600}
 .r.h2{background:var(--red);color:#fff}.r.h1{background:var(--redS)}.r.l2{background:var(--blue);color:#fff}.r.l1{background:var(--blueS)}.r.na{color:var(--mute);font-weight:400}
 td.sig{text-align:left;font-size:13px}
-.sig .ba{color:var(--green,#1a7f37);font-weight:600;display:block}.sig .bb{color:#c2410c;font-weight:600;display:block}
-.sig .ta{color:var(--green,#1a7f37);font-weight:600}.sig .tb{color:#c2410c;font-weight:600}.sig small{display:block;color:var(--mute);font-weight:400}
 .sig .maxc,.sig .maxv{font-weight:700}.sig .maxc,.sig .c{color:var(--red)}.sig .maxv,.sig .v{color:var(--blue)}
 .more{display:flex;justify-content:center;padding:16px 0}
 .note{font-size:13px;color:var(--mute);margin:10px 0 0}
@@ -105,8 +103,6 @@ td.sig{text-align:left;font-size:13px}
    <button type="button" data-f="all" aria-pressed="true">Todos</button>
    <button type="button" data-f="alert" aria-pressed="false">Em alerta</button>
    <button type="button" data-f="perto" aria-pressed="false">Perto da zona</button>
-   <button type="button" data-f="tend" aria-pressed="false">Tendência 1h</button>
-   <button type="button" data-f="bases" aria-pressed="false">Bases de preço</button>
    <button type="button" data-f="Cripto" aria-pressed="false">Cripto</button>
    <button type="button" data-f="B3" aria-pressed="false">B3</button>
    <button type="button" data-f="EUA" aria-pressed="false">EUA</button>
@@ -137,7 +133,7 @@ td.sig{text-align:left;font-size:13px}
 </style>
 <section class="how">
  <div class="wrap">
-  <h2>Os níveis de alerta</h2>
+  <h2>Os quatro níveis de alerta</h2>
   <div class="lvl" id="lvl"></div>
   <details id="avisosW" hidden><summary>Avisos da última verificação (<span id="nAv">0</span>)</summary><ul id="avisos"></ul></details>
  </div>
@@ -172,13 +168,8 @@ dialog::backdrop{background:rgb(0 0 0/.55)}
 const $=function(s){return document.querySelector(s)};
 const esc=function(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})};
 const TFN=['1D','4h','1h','15m'];
-const ST={maxc:'Alerta máximo de sobrecompra',maxv:'Alerta máximo de sobrevenda',c:'Sobrecompra no diário',v:'Sobrevenda no diário',ta:'🎯 Entrada na tendência de alta (1h)',ba:'📍 Base de preço de alta',bb:'📍 Base de preço de baixa',ea:'🎯 Ponto de entrada de alta (base + 5m)',eb:'🎯 Ponto de entrada de baixa (base + 5m)',tb:'🎯 Entrada na tendência de baixa (1h)','':''};
-const pc1=function(x){return (x>0?'+':'')+f1(x)+'%'};
-const tTxt=function(t){return t?'Esticada de '+(t.d==='a'?'alta':'baixa')+' no 1h '+pc1(t.p)+' em '+t.h+'h, volume '+f1(t.vm)+'x · base '+fmtP(t.b):''};
+const ST={maxc:'Alerta máximo de sobrecompra',maxv:'Alerta máximo de sobrevenda',c:'Sobrecompra no diário',v:'Sobrevenda no diário','':''};
 const RANK={maxc:3,maxv:3,c:2,v:2,'':0};
-const NB={'1w':'semanal','1d':'diário','4h':'4h'};
-const bpDir=function(a){if(!a.bp)return null;const want=D.btc&&D.btc.d;const ks=Object.keys(a.bp).filter(function(k){return !want||a.bp[k]===want});return ks.length?{d:a.bp[ks[0]],k:ks}:null};
-const bpTxt=function(a){const b=bpDir(a);return b?'📍 Base de '+(b.d==='a'?'alta':'baixa')+': '+['1w','1d','4h'].filter(function(k){return b.k.indexOf(k)>=0}).map(function(k){return NB[k]}).join(' · ')+(a.r5!=null?' · RSI 5m '+f1(a.r5)+((b.d==='a'?a.r5<30:a.r5>70)?' 🎯':''):''):''};
 let D=null, filter='all', sortK='e', sortAsc=false, shown=200, curA=null, curTf='1d', ch1=null, ch2=null, gcache={};
 const LS=function(k,v){try{if(v===undefined)return JSON.parse(localStorage.getItem('rr_'+k));localStorage.setItem('rr_'+k,JSON.stringify(v))}catch(e){return null}};
 const saved=LS('f'); if(saved){filter=saved.filter||'all';sortK=saved.sortK||'e';sortAsc=!!saved.sortAsc}
@@ -202,21 +193,19 @@ function render(){
  const tot=cnt.maxc+cnt.maxv+cnt.c+cnt.v, mx=cnt.maxc+cnt.maxv;
  $('#headline').textContent=tot===0?'Nenhum dos '+A.length+' ativos está em alerta agora':(mx?mx+(mx>1?' ativos':' ativo')+' em alerta máximo e '+tot+' em alerta no total, entre '+A.length:tot+(tot>1?' ativos':' ativo')+' em alerta no diário, entre '+A.length+' monitorados');
  const t=new Date(D.atualizado), mins=Math.round((Date.now()-t)/60000);
- $('#status').textContent='Última verificação às '+t.toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit'})+' de '+t.toLocaleDateString('pt-BR')+' ('+(mins<1?'agora':'há '+mins+' min')+')'+(D.intervalo?' · próxima em ~'+Math.max(1,D.intervalo-mins)+' min':'')+' · '+A.filter(function(a){return a.m==='Cripto'}).length+' criptos'+(D.fonte_cripto?' da '+D.fonte_cripto:'')+', '+A.filter(function(a){return a.m==='B3'}).length+' da B3, '+A.filter(function(a){return a.m==='EUA'}).length+' dos EUA'+(A.some(function(a){return a.m==='TradFi'})?', '+A.filter(function(a){return a.m==='TradFi'}).length+' TradFi da WEEX':'')+(D.btc?' · BTC '+(D.btc.d==='a'?'🟢 em alta':'🔴 em baixa')+' no dia':'')+(mins>(D.intervalo||15)*2+5?' · atenção: a verificação está atrasada':'');
+ $('#status').textContent='Última verificação às '+t.toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit'})+' de '+t.toLocaleDateString('pt-BR')+' ('+(mins<1?'agora':'há '+mins+' min')+')'+(D.intervalo?' · próxima em ~'+Math.max(1,D.intervalo-mins)+' min':'')+' · '+A.filter(function(a){return a.m==='Cripto'}).length+' criptos'+(D.fonte_cripto?' da '+D.fonte_cripto:'')+', '+A.filter(function(a){return a.m==='B3'}).length+' da B3, '+A.filter(function(a){return a.m==='EUA'}).length+' dos EUA'+(A.some(function(a){return a.m==='TradFi'})?', '+A.filter(function(a){return a.m==='TradFi'}).length+' TradFi da WEEX':'')+(mins>(D.intervalo||15)*2+5?' · atenção: a verificação está atrasada':'');
  // chips
  const al=A.filter(function(a){return a.e}).sort(function(a,b){return RANK[b.e]-RANK[a.e]||dist(b)-dist(a)});
  $('#chips').innerHTML=al.length?al.map(function(a){return '<button type="button" class="chip '+a.e+'" data-n="'+esc(a.m+'|'+a.n)+'"><b>'+esc(a.n)+'</b> · '+ST[a.e]+'<br>RSI 1D '+f1(a.r[0])+' · 4h '+f1(a.r[1])+' · 1h '+f1(a.r[2])+' · 15m '+f1(a.r[3])+'</button>'}).join(''):'<p class="empty">Nenhum ativo nas zonas de alerta.</p>';
  const H=D.historico||[];
  $('#nLog').textContent=H.length;
- $('#log').innerHTML=H.map(function(h){const d=new Date(h.t);return '<li><time>'+d.toLocaleString('pt-BR',{day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'})+'</time><b>'+esc(h.n)+'</b> ('+esc(h.m)+') · '+(ST[h.e]||'')+' · '+(h.x?esc(h.x):'RSI 1D '+f1(h.r[0])+' | 4h '+f1(h.r[1])+' | 1h '+f1(h.r[2])+' | 15m '+f1(h.r[3]))+'</li>'}).join('');
+ $('#log').innerHTML=H.map(function(h){const d=new Date(h.t);return '<li><time>'+d.toLocaleString('pt-BR',{day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'})+'</time><b>'+esc(h.n)+'</b> ('+esc(h.m)+') · '+ST[h.e]+' · RSI 1D '+f1(h.r[0])+' | 4h '+f1(h.r[1])+' | 1h '+f1(h.r[2])+' | 15m '+f1(h.r[3])+'</li>'}).join('');
  // tabela
  const q=$('#q').value.trim().toUpperCase();
  let rows=A.filter(function(a){
   if(q&&a.n.toUpperCase().indexOf(q)<0)return false;
   if(filter==='all')return true; if(filter==='alert')return !!a.e;
   if(filter==='perto')return a.r[0]!=null&&(a.r[0]>=70||a.r[0]<=30);
-  if(filter==='tend')return !!a.t;
-  if(filter==='bases')return !!bpDir(a);
   if(ST[filter]!==undefined&&filter.length<=4)return a.e===filter;
   return a.m===filter;
  });
@@ -224,11 +213,11 @@ function render(){
  rows.sort(function(a,b){const x=key(a),y=key(b);if(x==null&&y==null)return 0;if(x==null)return 1;if(y==null)return -1;const r=typeof x==='string'?x.localeCompare(y):x-y;return (sortAsc?r:-r)||(b.q-a.q)});
  document.querySelectorAll('th[data-s]').forEach(function(th){if(th.dataset.s===sortK)th.setAttribute('aria-sort',sortAsc?'ascending':'descending');else th.removeAttribute('aria-sort')});
  const vis=rows.slice(0,shown);
- $('#rows').innerHTML=vis.map(function(a){return '<tr data-n="'+esc(a.m+'|'+a.n)+'"><td class="sym"><b>'+esc(a.n)+'</b><span class="mk">'+esc(a.s||a.m)+'</span></td><td>'+fmtP(a.p)+'</td><td class="hide-s '+(a.v>0?'up':a.v<0?'dn':'')+'">'+(a.v==null?'–':(a.v>0?'+':'')+a.v.toLocaleString('pt-BR',{minimumFractionDigits:2,maximumFractionDigits:2})+'%')+'</td>'+a.r.map(function(x,i){return '<td>'+rCell(x,i)+'</td>'}).join('')+'<td class="sig hide-s">'+(a.e?'<span class="'+a.e+'">'+ST[a.e]+'</span>':'')+(bpDir(a)?'<span class="b'+bpDir(a).d+'">'+bpTxt(a)+'</span>':'')+(a.t?'<span class="t'+a.t.d+'">'+(a.t.d==='a'?'▲':'▼')+' Esticada 1h '+pc1(a.t.p)+'<small>vol. '+f1(a.t.vm)+'x · base '+fmtP(a.t.b)+(a.t.g!=null?' · 5m RSI '+f1(a.t.g):' · aguardando recuo no 5m')+'</small></span>':'')+'</td></tr>'}).join('')||'<tr><td colspan="8" class="empty">Nenhum ativo neste filtro.</td></tr>';
+ $('#rows').innerHTML=vis.map(function(a){return '<tr data-n="'+esc(a.m+'|'+a.n)+'"><td class="sym"><b>'+esc(a.n)+'</b><span class="mk">'+esc(a.s||a.m)+'</span></td><td>'+fmtP(a.p)+'</td><td class="hide-s '+(a.v>0?'up':a.v<0?'dn':'')+'">'+(a.v==null?'–':(a.v>0?'+':'')+a.v.toLocaleString('pt-BR',{minimumFractionDigits:2,maximumFractionDigits:2})+'%')+'</td>'+a.r.map(function(x,i){return '<td>'+rCell(x,i)+'</td>'}).join('')+'<td class="sig hide-s">'+(a.e?'<span class="'+a.e+'">'+ST[a.e]+'</span>':'')+'</td></tr>'}).join('')||'<tr><td colspan="8" class="empty">Nenhum ativo neste filtro.</td></tr>';
  $('#moreW').hidden=rows.length<=shown;
  $('#count').textContent='Mostrando '+vis.length+' de '+rows.length+' ativos.';
  // níveis e avisos
- $('#lvl').innerHTML='<div style="background:var(--redS)"><b>Sobrecompra:</b> RSI 14 do diário acima de '+L.hiD+'.</div><div style="background:var(--red);color:#fff"><b>Alerta máximo de sobrecompra:</b> diário acima de '+L.hiD+' e 4h, 1h e 15m acima de '+L.hiL+'.</div><div style="background:var(--blueS)"><b>Sobrevenda:</b> RSI 14 do diário abaixo de '+L.loD+'.</div><div style="background:var(--blue);color:#fff"><b>Alerta máximo de sobrevenda:</b> diário abaixo de '+L.loD+' e 4h, 1h e 15m abaixo de '+L.loL+'.</div><div style="border:1px solid var(--rule)"><b>🎯 Entrada na tendência (1h):</b> o preço esticou forte no 1h, com volume acima da média e a favor da tendência (EMA 20 x EMA 50). O aviso vem no primeiro recuo: RSI do 5m em sobrevenda na alta, ou em sobrecompra na baixa. Filtro "Tendência 1h" mostra quem está com esticada agora.</div><div style="border:1px solid var(--rule)"><b>📍 Bases de preço (só criptos da WEEX):</b> semanal = preço acima da média 12 semanal e RSI 4h abaixo de 30; diário = acima da média 12 diária e RSI 1h abaixo de 30. Na baixa é o contrário (abaixo da média e RSI acima de 70). 🎯 Ponto de entrada: o ativo está numa base e o RSI do 5m também entrou na zona (abaixo de 30 na alta, acima de 70 na baixa). Só vale o lado do BTC: '+(D.btc?(D.btc.d==='a'?'agora o BTC está 🟢 em alta no dia (preço '+fmtP(D.btc.p)+' acima da '+(D.btc.r||'abertura do dia')+' '+fmtP(D.btc.m)+'), então só bases de alta':'agora o BTC está 🔴 em baixa no dia (preço '+fmtP(D.btc.p)+' abaixo da '+(D.btc.r||'abertura do dia')+' '+fmtP(D.btc.m)+'), então só bases de baixa'):'situação do BTC indisponível')+'.</div>';
+ $('#lvl').innerHTML='<div style="background:var(--redS)"><b>Sobrecompra:</b> RSI 14 do diário acima de '+L.hiD+'.</div><div style="background:var(--red);color:#fff"><b>Alerta máximo de sobrecompra:</b> diário acima de '+L.hiD+' e 4h, 1h e 15m acima de '+L.hiL+'.</div><div style="background:var(--blueS)"><b>Sobrevenda:</b> RSI 14 do diário abaixo de '+L.loD+'.</div><div style="background:var(--blue);color:#fff"><b>Alerta máximo de sobrevenda:</b> diário abaixo de '+L.loD+' e 4h, 1h e 15m abaixo de '+L.loL+'.</div>';
  const av=D.avisos||[]; $('#avisosW').hidden=!av.length; $('#nAv').textContent=av.length; $('#avisos').innerHTML=av.map(function(x){return '<li>'+esc(x)+'</li>'}).join('');
  LS('f',{filter:filter,sortK:sortK,sortAsc:sortAsc});
 }
@@ -273,7 +262,7 @@ async function drawChart(){
 function openChart(key){
  const a=D.ativos.find(function(x){return x.m+'|'+x.n===key}); if(!a)return; curA=a; curTf='1d';
  $('#cTitle').textContent=a.n+' · '+fmtP(a.p);
- $('#cSub').innerHTML=(a.e?'<b>'+ST[a.e]+'</b> · ':'')+(bpDir(a)?'<b>'+bpTxt(a)+'</b> · ':'')+(a.t?'<b>'+tTxt(a.t)+'</b> · ':'')+'RSI 1D '+f1(a.r[0])+' · 4h '+f1(a.r[1])+' · 1h '+f1(a.r[2])+' · 15m '+f1(a.r[3])+' · <a href="'+esc(a.l&&a.l.indexOf('https://')===0?a.l:'https://www.tradingview.com/chart/?symbol='+encodeURIComponent(a.tv))+'" target="_blank" rel="noopener">'+(a.l&&a.l.indexOf('weex.com')>0?'abrir na WEEX':'abrir no TradingView')+'</a>';
+ $('#cSub').innerHTML=(a.e?'<b>'+ST[a.e]+'</b> · ':'')+'RSI 1D '+f1(a.r[0])+' · 4h '+f1(a.r[1])+' · 1h '+f1(a.r[2])+' · 15m '+f1(a.r[3])+' · <a href="'+esc(a.l&&a.l.indexOf('https://')===0?a.l:'https://www.tradingview.com/chart/?symbol='+encodeURIComponent(a.tv))+'" target="_blank" rel="noopener">'+(a.l&&a.l.indexOf('weex.com')>0?'abrir na WEEX':'abrir no TradingView')+'</a>';
  $('#chart').showModal(); drawChart();
 }
 
