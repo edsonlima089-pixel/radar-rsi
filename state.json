@@ -13,7 +13,6 @@
 "cripto:KMNOUSDT|1w": "b",
 "cripto:LISTAUSDT|1w": "a",
 "cripto:OKBUSDT|1w": "b",
-"cripto:XVSUSDT|1d": "b",
 "cripto:ZRXUSDT|1w": "b"
 },
 "bases_iniciado": true,
@@ -29,17 +28,13 @@
 },
 "cripto:CHILLGUYUSDT|1d": {
 "t": 1798514181.081051,
-"z": true
+"z": false
 },
 "cripto:KMNOUSDT|1w": {
 "t": 1798511256.1787224,
 "z": true
 },
 "cripto:OKBUSDT|1w": {
-"t": 0,
-"z": false
-},
-"cripto:XVSUSDT|1d": {
 "t": 0,
 "z": false
 },
