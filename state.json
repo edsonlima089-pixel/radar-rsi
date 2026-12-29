@@ -7,6 +7,8 @@
 "bases": {
 "cripto:AEVOUSDT|1w": "b",
 "cripto:BBUSDT|1d": "b",
+"cripto:EDENUSDT|1d": "b",
+"cripto:FIGHTUSDT|1d": "b",
 "cripto:GENIUSUSDT|1d": "b",
 "cripto:LISTAUSDT|1w": "a",
 "cripto:MEGAUSDT|1d": "b",
@@ -23,6 +25,10 @@
 "cripto:BBUSDT|1d": {
 "t": 0,
 "z": false
+},
+"cripto:EDENUSDT|1d": {
+"t": 1798549309.458232,
+"z": true
 },
 "cripto:FIGHTUSDT|1d": {
 "t": 1798547607.900408,
@@ -46,6 +52,45 @@
 }
 },
 "historico": [
+{
+"e": "eb",
+"m": "Cripto",
+"n": "EDEN",
+"r": [
+46.8,
+57.0,
+72.8,
+71.9
+],
+"t": "2026-12-29T09:59-03:00",
+"x": "Base do diário · RSI 1h 72,8 + RSI 5m 80,7"
+},
+{
+"e": "bb",
+"m": "Cripto",
+"n": "EDEN",
+"r": [
+46.8,
+57.0,
+72.8,
+71.9
+],
+"t": "2026-12-29T09:59-03:00",
+"x": "Base do diário · RSI 1h 72,8 · -8,5% da média 12"
+},
+{
+"e": "bb",
+"m": "Cripto",
+"n": "FIGHT",
+"r": [
+52.9,
+67.7,
+86.0,
+86.6
+],
+"t": "2026-12-29T09:59-03:00",
+"x": "Base do diário · RSI 1h 86,0 · -0,2% da média 12"
+},
 {
 "e": "eb",
 "m": "Cripto",
@@ -3776,42 +3821,6 @@
 8.7
 ],
 "t": "2026-12-21T14:11-03:00"
-},
-{
-"e": "v",
-"m": "Cripto",
-"n": "VIRTUAL",
-"r": [
-19.1,
-17.0,
-73.5,
-21.6
-],
-"t": "2026-12-21T14:11-03:00"
-},
-{
-"e": "v",
-"m": "Cripto",
-"n": "UMA",
-"r": [
-17.9,
-17.7,
-32.6,
-10.1
-],
-"t": "2026-12-21T14:11-03:00"
-},
-{
-"e": "v",
-"m": "Cripto",
-"n": "TWT",
-"r": [
-17.4,
-14.7,
-55.1,
-11.4
-],
-"t": "2026-12-21T14:11-03:00"
 }
 ],
 "iniciado": true,
@@ -3867,7 +3876,6 @@
 "cripto:ZILUSDT": "a1798401600",
 "cripto:ZKCUSDT": "b1798444800",
 "cripto:ZKPUSDT": "b1798444800",
-"cripto:我踏马来了USDT": "a1798376400",
 "tradfi:ALABUSDT": "b1798441200",
 "tradfi:ANDURILUSDT": "a1798394400",
 "tradfi:ASMLUSDT": "b1798441200",
