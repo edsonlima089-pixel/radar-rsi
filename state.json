@@ -3,8 +3,7 @@
 "cripto:BANANAUSDT": "maxc",
 "cripto:HOMEUSDT": "maxc",
 "cripto:MAGMAUSDT": "maxc",
-"tradfi:CYPHUSDT": "c",
-"tradfi:DJTUSDT": "v"
+"tradfi:CYPHUSDT": "c"
 },
 "bases": {
 "cripto:BBUSDT|1d": "b",
