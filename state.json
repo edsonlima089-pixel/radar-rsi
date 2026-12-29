@@ -4,6 +4,8 @@
 "cripto:CVCUSDT": "v",
 "cripto:HOMEUSDT": "maxc",
 "cripto:MAGMAUSDT": "maxc",
+"cripto:WLFIUSDT": "v",
+"tradfi:ANDURILUSDT": "c",
 "tradfi:CYPHUSDT": "c",
 "tradfi:DJTUSDT": "maxv"
 },
@@ -1724,6 +1726,30 @@
 }
 },
 "historico": [
+{
+"e": "v",
+"m": "Cripto",
+"n": "WLFI",
+"r": [
+20.0,
+35.6,
+35.0,
+34.7
+],
+"t": "2026-12-29T16:41-03:00"
+},
+{
+"e": "c",
+"m": "TradFi",
+"n": "ANDURIL",
+"r": [
+80.8,
+60.7,
+48.9,
+39.1
+],
+"t": "2026-12-29T16:41-03:00"
+},
 {
 "e": "v",
 "m": "Cripto",
@@ -5473,30 +5499,6 @@
 55.4
 ],
 "t": "2026-12-23T21:54-03:00"
-},
-{
-"e": "v",
-"m": "Cripto",
-"n": "WLFI",
-"r": [
-19.5,
-53.3,
-56.7,
-45.2
-],
-"t": "2026-12-23T11:30-03:00"
-},
-{
-"e": "c",
-"m": "Cripto",
-"n": "HOME",
-"r": [
-82.7,
-70.6,
-58.9,
-59.2
-],
-"t": "2026-12-23T10:41-03:00"
 }
 ],
 "iniciado": true,
