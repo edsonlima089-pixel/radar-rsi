@@ -5,9 +5,11 @@
 "tradfi:GPROUSDT": "c"
 },
 "bases": {
+"cripto:AKEUSDT|1d": "b",
 "cripto:ICNTUSDT|1d": "b",
 "cripto:KMNOUSDT|1w": "b",
 "cripto:LISTAUSDT|1w": "a",
+"cripto:MUSDT|1d": "b",
 "cripto:OKBUSDT|1w": "b",
 "cripto:YBUSDT|1d": "b"
 },
@@ -16,6 +18,10 @@
 "entradas": {
 "cripto:AEVOUSDT|1w": {
 "t": 1798523890.3196683,
+"z": false
+},
+"cripto:AKEUSDT|1d": {
+"t": 0,
 "z": false
 },
 "cripto:CHILLGUYUSDT|1d": {
@@ -34,6 +40,10 @@
 "t": 1798523890.3196683,
 "z": false
 },
+"cripto:MUSDT|1d": {
+"t": 1798527057.785138,
+"z": true
+},
 "cripto:OKBUSDT|1w": {
 "t": 0,
 "z": false
@@ -44,6 +54,45 @@
 }
 },
 "historico": [
+{
+"e": "eb",
+"m": "Cripto",
+"n": "M",
+"r": [
+39.5,
+54.9,
+72.3,
+90.0
+],
+"t": "2026-12-29T03:48-03:00",
+"x": "Base do diário · RSI 1h 72,3 + RSI 5m 80,6"
+},
+{
+"e": "bb",
+"m": "Cripto",
+"n": "M",
+"r": [
+39.5,
+54.9,
+72.3,
+90.0
+],
+"t": "2026-12-29T03:48-03:00",
+"x": "Base do diário · RSI 1h 72,3 · -4,2% da média 12"
+},
+{
+"e": "bb",
+"m": "Cripto",
+"n": "AKE",
+"r": [
+33.6,
+61.0,
+71.0,
+61.9
+],
+"t": "2026-12-29T03:48-03:00",
+"x": "Base do diário · RSI 1h 71,0 · -0,1% da média 12"
+},
 {
 "e": "bb",
 "m": "Cripto",
@@ -3725,42 +3774,6 @@
 29.2,
 73.5,
 20.4
-],
-"t": "2026-12-21T14:11-03:00"
-},
-{
-"e": "v",
-"m": "Cripto",
-"n": "BNT",
-"r": [
-15.8,
-21.5,
-42.7,
-12.0
-],
-"t": "2026-12-21T14:11-03:00"
-},
-{
-"e": "v",
-"m": "Cripto",
-"n": "BNB",
-"r": [
-17.2,
-15.6,
-42.7,
-19.8
-],
-"t": "2026-12-21T14:11-03:00"
-},
-{
-"e": "v",
-"m": "Cripto",
-"n": "BIGTIME",
-"r": [
-16.4,
-23.3,
-39.1,
-20.0
 ],
 "t": "2026-12-21T14:11-03:00"
 }
