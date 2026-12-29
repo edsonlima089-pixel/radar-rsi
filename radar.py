@@ -1,9 +1,6 @@
 #!/usr/bin/env python3
 """Radar RSI — verifica o RSI 14 (1D, 4h, 1h, 15m), avisa no Telegram e gera os dados do site.
 
-Também avisa a "entrada na tendência": esticada forte com volume no 1h e o primeiro
-recuo do RSI 14 no 5m (sobrevenda na alta, sobrecompra na baixa).
-
 Roda sozinho no GitHub Actions a cada 15 minutos. As listas de ativos e os
 limites ficam em config.json. O token do Telegram e o chat ID ficam nos
 "Secrets" do repositório (TELEGRAM_TOKEN e TELEGRAM_CHAT_ID).
@@ -113,169 +110,6 @@ def pack(candles):
     for x, r in list(zip(candles, rs))[-VELAS:]:
         out.append([int(x[0])] + [float(f"{v:.6g}") for v in x[1:5]] + [None if r is None else round(r, 1)])
     return out
-
-
-def velas(ks):
-    """Klines da corretora -> [[tempo, abertura, máxima, mínima, fechamento, volume], ...] em ordem."""
-    return sorted({int(k[0]) // 1000: [int(k[0]) // 1000, float(k[1]), float(k[2]), float(k[3]), float(k[4]),
-                                       float(k[5]) if len(k) > 5 else 0.0] for k in ks}.values())
-
-
-# ---------------------------------------------------------------- Entrada na tendência (1h + 5m)
-def ema_series(v, n):
-    k, e, out = 2 / (n + 1), None, []
-    for x in v:
-        e = x if e is None else e + k * (x - e)
-        out.append(e)
-    return out
-
-
-def atr_series(c, n=14):
-    out = [None] * len(c)
-    if len(c) < n + 1:
-        return out
-    tr = [0.0] + [max(c[i][2] - c[i][3], abs(c[i][2] - c[i - 1][4]), abs(c[i][3] - c[i - 1][4]))
-                  for i in range(1, len(c))]
-    a = sum(tr[1:n + 1]) / n
-    out[n] = a
-    for i in range(n + 1, len(c)):
-        a = (a * (n - 1) + tr[i]) / n
-        out[i] = a
-    return out
-
-
-def tendencia_1h(c):
-    """Procura no gráfico de 1h uma esticada forte, com volume, a favor da tendência (EMA 20 x EMA 50).
-
-    Alta: nas últimas horas o preço subiu da base até o topo pelo menos X vezes o ATR normal,
-    com volume acima da média, a EMA 20 está acima da EMA 50 e o preço ainda está acima da base.
-    Baixa: o mesmo, ao contrário. Devolve None quando não há esticada válida.
-    """
-    if not C("tendencia_alerta", True) or len(c) < 80:
-        return None
-    if not any(len(x) > 5 and x[5] > 0 for x in c[-40:]):
-        return None  # sem volume (ex.: forex no Yahoo): não dá para medir
-    jan = int(C("tendencia_janela_horas", 24))
-    kmax = int(C("tendencia_impulso_max_velas", 12))
-    f_atr = float(C("tendencia_esticada_atr", 4))
-    f_vol = float(C("tendencia_volume_multiplo", 1.5))
-    fech = [x[4] for x in c]
-    e20, e50, atr = ema_series(fech, 20), ema_series(fech, 50), atr_series(c)
-    n, preco = len(c), fech[-1]
-    achados = []
-    for d in ("a", "b"):
-        faixa = range(n - jan, n)
-        if d == "a":
-            ie = max(faixa, key=lambda i: c[i][2])
-            ib = min(range(max(ie - kmax, 21), ie + 1), key=lambda i: c[i][3])
-            ext, base = c[ie][2], c[ib][3]
-            if not (e20[-1] > e50[-1] and preco > base):
-                continue
-        else:
-            ie = min(faixa, key=lambda i: c[i][3])
-            ib = max(range(max(ie - kmax, 21), ie + 1), key=lambda i: c[i][2])
-            ext, base = c[ie][3], c[ib][2]
-            if not (e20[-1] < e50[-1] and preco < base):
-                continue
-        if ib >= ie or not atr[ib - 1]:
-            continue
-        mov = abs(ext - base)
-        if mov < f_atr * atr[ib - 1]:
-            continue
-        antes = [x[5] for x in c[ib - 20:ib] if x[5] > 0]
-        imp = [x[5] for x in c[ib:ie + 1]]
-        if len(antes) < 10:
-            continue
-        vm = (sum(imp) / len(imp)) / (sum(antes) / len(antes))
-        if vm < f_vol:
-            continue
-        achados.append({"d": d, "i": ie, "t_ext": c[ie][0], "ext": ext, "base": base,
-                        "pct": (ext / base - 1) * 100, "atr": mov / atr[ib - 1], "vm": vm,
-                        "horas": ie - ib + 1, "ema20": e20[-1], "ema50": e50[-1]})
-    if not achados:
-        return None
-    t = max(achados, key=lambda m: m["i"])  # a esticada mais recente
-    t.pop("i")
-    return t
-
-
-def gatilho_5m(t, c5, agora=None):
-    """Primeira vela de 5m (já fechada) depois do topo/fundo em que o RSI 14 entrou na zona."""
-    agora = time.time() if agora is None else agora
-    seg = [i for i, x in enumerate(c5) if x[0] >= t["t_ext"]]
-    if not seg:
-        return None
-    if t["d"] == "a":
-        ie = max(seg, key=lambda i: c5[i][2])
-        lim, entra = float(C("tendencia_rsi5m_sobrevenda", 30)), (lambda v: v < lim)
-    else:
-        ie = min(seg, key=lambda i: c5[i][3])
-        lim, entra = float(C("tendencia_rsi5m_sobrecompra", 70)), (lambda v: v > lim)
-    rs = rsi_series([x[4] for x in c5])
-    for i in range(ie + 1, len(c5)):
-        if c5[i][0] + 300 > agora:
-            break  # vela ainda aberta
-        if rs[i] is not None and entra(rs[i]):
-            return {"t": c5[i][0] + 300, "rsi": rs[i], "preco": c5[i][4]}
-    return None
-
-
-# ---------------------------------------------------------------- Bases de preço (MA12 + RSI do tempo menor)
-# (gráfico da tendência, gráfico do RSI, nome)
-NIVEIS_TODOS = (("1w", "4h", "semanal"), ("1d", "1h", "diário"), ("4h", "15m", "4h"))
-NIVEIS = tuple(n for n in NIVEIS_TODOS if n[0] in C("bases_niveis", ["1w", "1d"]))
-
-
-def semanal(c1d):
-    """Velas diárias -> semanais (semana começando na segunda-feira, como na corretora)."""
-    sem = {}
-    for x in c1d:
-        d = dt.datetime.fromtimestamp(x[0], dt.timezone.utc)
-        k = int(x[0]) - d.weekday() * 86400 - (int(x[0]) % 86400)
-        if k not in sem:
-            sem[k] = [k, x[1], x[2], x[3], x[4]]
-        else:
-            s = sem[k]
-            s[2], s[3], s[4] = max(s[2], x[2]), min(s[3], x[3]), x[4]
-    return [sem[k] for k in sorted(sem)]
-
-
-def media(cs, n=None):
-    """Média dos últimos n fechamentos (simples ou exponencial, conforme config)."""
-    n = n or int(C("bases_media_periodos", 12))
-    fech = [x[4] for x in cs]
-    if len(fech) < n:
-        return None
-    if str(C("bases_media_tipo", "simples")).lower().startswith("exp"):
-        return ema_series(fech, n)[-1]
-    return sum(fech[-n:]) / n
-
-
-def bases_de(x):
-    """Níveis em que o ativo está numa base agora: {'1w': 'a', '4h': 'b', ...}."""
-    lo, hi = float(C("bases_rsi_sobrevenda", 30)), float(C("bases_rsi_sobrecompra", 70))
-    out = {}
-    for tf_t, tf_r, _ in NIVEIS:
-        m, r = (x.get("mm") or {}).get(tf_t), x["rsi"].get(tf_r)
-        if m is None or r is None:
-            continue
-        if x["preco"] > m and r < lo:
-            out[tf_t] = "a"
-        elif x["preco"] < m and r > hi:
-            out[tf_t] = "b"
-    return out
-
-
-def ainda_na_base(x, tf_t, d):
-    """Para não repetir o aviso: continua 'na base' até o RSI sair da zona com folga."""
-    folga = float(C("bases_folga_rsi", 5))
-    tf_r = {a: b for a, b, _ in NIVEIS_TODOS}[tf_t]
-    m, r = (x.get("mm") or {}).get(tf_t), x["rsi"].get(tf_r)
-    if m is None or r is None:
-        return True
-    if d == "a":
-        return x["preco"] > m and r < float(C("bases_rsi_sobrevenda", 30)) + folga
-    return x["preco"] < m and r > float(C("bases_rsi_sobrecompra", 70)) - folga
 
 
 def state_of(r):
@@ -421,39 +255,21 @@ def crypto_exchange(fonte):
     mult = 100.0 if fonte == "weex" else 1.0
 
     def one(sym):
-        r, g, todas = {}, {}, {}
+        r, g = {}, {}
         for tf in TFS:
-            cs = velas(api("klines", {"symbol": sym, "interval": tf, "limit": 250}))
+            ks = api("klines", {"symbol": sym, "interval": tf, "limit": 250})
+            cs = sorted({int(k[0]) // 1000: [int(k[0]) // 1000, float(k[1]), float(k[2]), float(k[3]), float(k[4])]
+                         for k in ks}.values())
             r[tf] = rsi([x[4] for x in cs])
             g[tf] = pack(cs)
-            todas[tf] = cs
-        mercado = "TradFi" if sym in tipo else "Cripto"
-        tend = tendencia_1h(todas["1h"]) if mercado in C("tendencia_mercados", ["Cripto"]) else None
-        mm = None
-        if mercado in C("bases_mercados", ["Cripto"]):
-            mm = {"4h": media(todas["4h"]), "1d": media(todas["1d"]), "1w": media(semanal(todas["1d"]))}
-        if tend:
-            try:
-                tend["gatilho"] = gatilho_5m(tend, velas(api("klines", {"symbol": sym, "interval": "5m", "limit": 300})))
-            except Exception as e:  # noqa: BLE001
-                print(f"{sym} 5m: {e}")
         t = by_sym[sym]
-        rsi5 = None
-        if mm and C("entrada_5m_alerta", True):
-            prov = {"mm": mm, "rsi": r, "preco": float(t["lastPrice"])}
-            if bases_de(prov):
-                try:
-                    rsi5 = rsi([x[4] for x in velas(api("klines", {"symbol": sym, "interval": "5m", "limit": 120}))])
-                except Exception as e:  # noqa: BLE001
-                    print(f"{sym} 5m: {e}")
         nome = base.get(sym) or sym[:-4]
         link = ("https://www.weex.com/pt/futures/" + nome + "-USDT" if fonte == "weex"
                 else "https://www.tradingview.com/chart/?symbol=BINANCE%3A" + sym)
-        return {"id": idf(sym), "nome": nome, "mercado": mercado,
+        return {"id": idf(sym), "nome": nome, "mercado": "TradFi" if sym in tipo else "Cripto",
                 "sub": tipo.get(sym, ""), "tv": "BINANCE:" + sym, "link": link,
                 "preco": float(t["lastPrice"]), "var": float(t["priceChangePercent"]) * mult,
-                "vol": float(t["quoteVolume"]), "rsi": r, "graf": g, "tend": tend, "mm": mm,
-                "abre_d": todas["1d"][-1][1] if todas.get("1d") else None, "rsi5": rsi5}
+                "vol": float(t["quoteVolume"]), "rsi": r, "graf": g}
 
     out = []
     with ThreadPoolExecutor(int(C("conexoes_paralelas", 12))) as ex:
@@ -475,9 +291,8 @@ def to_list(df):
     """DataFrame do Yahoo -> [[tempo, abertura, máxima, mínima, fechamento], ...]"""
     if df is None:
         return []
-    vol = df["Volume"] if "Volume" in df.columns else [0.0] * len(df)
-    return [[int(ts.timestamp()), float(o), float(h), float(l), float(c), float(v) if v == v else 0.0]
-            for ts, o, h, l, c, v in zip(df.index, df["Open"], df["High"], df["Low"], df["Close"], vol)]
+    return [[int(ts.timestamp()), float(o), float(h), float(l), float(c)]
+            for ts, o, h, l, c in zip(df.index, df["Open"], df["High"], df["Low"], df["Close"])]
 
 
 def four_h(df):
@@ -502,10 +317,10 @@ def yahoo(items):
 
     tickers = [i["yahoo"] for i in items]
 
-    def dl(period, interval, lista=None):
-        res, lista = {}, tickers if lista is None else lista
-        for i in range(0, len(lista), 60):
-            part = lista[i:i + 60]
+    def dl(period, interval):
+        res = {}
+        for i in range(0, len(tickers), 60):
+            part = tickers[i:i + 60]
             try:
                 df = yf.download(part, period=period, interval=interval, group_by="ticker",
                                  auto_adjust=False, progress=False, threads=4)
@@ -515,8 +330,7 @@ def yahoo(items):
             for t in part:
                 try:
                     sub = df[t] if isinstance(df.columns, pd.MultiIndex) else df
-                    cols = ["Open", "High", "Low", "Close"] + (["Volume"] if "Volume" in sub.columns else [])
-                    s = sub[cols].dropna(subset=["Open", "High", "Low", "Close"])
+                    s = sub[["Open", "High", "Low", "Close"]].dropna()
                     res[t] = s if len(s) else None
                 except Exception:  # noqa: BLE001
                     res[t] = None
@@ -539,18 +353,7 @@ def yahoo(items):
         out.append({"id": f"{it['mercado']}:{it['nome']}", "nome": it["nome"], "mercado": it["mercado"],
                     "tv": it["tv"], "link": "https://www.tradingview.com/chart/?symbol=" + it["tv"].replace(":", "%3A"),
                     "preco": preco, "var": var, "vol": 0, "rsi": r,
-                    "tend": tendencia_1h(cs["1h"]) if it["mercado"] in C("tendencia_mercados", ["Cripto"]) else None,
-                    "graf": {tf: pack(cs[tf]) for tf in TFS}, "_y": t})
-    # 5 minutos só para quem está com esticada forte no 1h
-    com = [x for x in out if x["tend"]]
-    if com:
-        m5 = dl("5d", "5m", [x["_y"] for x in com])
-        for x in com:
-            c5 = to_list(m5.get(x["_y"]))
-            if c5:
-                x["tend"]["gatilho"] = gatilho_5m(x["tend"], c5)
-    for x in out:
-        x.pop("_y", None)
+                    "graf": {tf: pack(cs[tf]) for tf in TFS}})
     return out, errs
 
 
@@ -663,36 +466,6 @@ def card(a):
             f"RSI {rsi_line(a['rsi'])}\n{link}")
 
 
-TIT_T = {"a": "🎯 ENTRADA NA TENDÊNCIA DE ALTA (1h)", "b": "🎯 ENTRADA NA TENDÊNCIA DE BAIXA (1h)"}
-
-
-def pct_txt(x):
-    return ("+" if x > 0 else "") + num(x, 1) + "%"
-
-
-def tend_resumo(a):
-    """Texto curto da esticada, usado no histórico do site."""
-    t, g = a["tend"], a["tend"].get("gatilho") or {}
-    zona = "sobrevenda" if t["d"] == "a" else "sobrecompra"
-    return (f"1h {pct_txt(t['pct'])} em {t['horas']}h, volume {num(t['vm'], 1)}x · "
-            f"5m RSI {num(g.get('rsi'), 1)} (1ª {zona}) · base {preco_txt(t['base'])}")
-
-
-def card_tend(a):
-    t, g = a["tend"], a["tend"]["gatilho"]
-    link = a.get("link") or "https://www.tradingview.com/chart/?symbol=" + a["tv"].replace(":", "%3A")
-    sobe = t["d"] == "a"
-    recuo = (a["preco"] - t["ext"]) / (t["base"] - t["ext"]) * 100 if t["base"] != t["ext"] else 0
-    return (f"{TIT_T[t['d']]}\n{a['nome']} ({mercado_txt(a)}) · {preco_txt(a['preco'])}\n"
-            f"1h: {'subiu' if sobe else 'caiu'} {pct_txt(t['pct'])} em {t['horas']}h "
-            f"({num(t['atr'], 1)}x o ATR) com volume {num(t['vm'], 1)}x a média\n"
-            f"5m: RSI {num(g['rsi'], 1)}, primeira {'sobrevenda' if sobe else 'sobrecompra'} desde o "
-            f"{'topo' if sobe else 'fundo'}\n"
-            f"{'Topo' if sobe else 'Fundo'} {preco_txt(t['ext'])} · Base da esticada {preco_txt(t['base'])} · "
-            f"devolveu {num(recuo, 0)}% do movimento\n"
-            f"Tendência perde força se {'perder' if sobe else 'passar'} a base de {preco_txt(t['base'])}\n{link}")
-
-
 def mercado_txt(a):
     return f"{a['sub']} WEEX" if a.get("sub") else a["mercado"]
 
@@ -800,225 +573,6 @@ def main():
     for x in enviados:
         hist.insert(0, {"t": agora.isoformat(timespec="minutes"), "n": x["nome"], "m": x["mercado"],
                         "e": x["estado"], "r": [r1(x["rsi"].get(t)) for t in TFS]})
-
-    # entrada na tendência (esticada no 1h + primeira sobrevenda/sobrecompra no 5m)
-    if C("tendencia_alerta", True):
-        if not st.get("tendencia_iniciado"):
-            if send("Radar RSI: novo alerta ligado 🎯 ENTRADA NA TENDÊNCIA.\n"
-                    f"Quando um ativo esticar forte no gráfico de 1h (pelo menos {num(float(C('tendencia_esticada_atr', 4)), 0)}x o ATR, "
-                    f"com volume {num(float(C('tendencia_volume_multiplo', 1.5)), 1)}x a média) a favor da tendência "
-                    "(EMA 20 acima da EMA 50 na alta, abaixo na baixa), o robô espera o primeiro recuo: "
-                    f"RSI 14 do 5m abaixo de {num(float(C('tendencia_rsi5m_sobrevenda', 30)), 0)} na alta "
-                    f"ou acima de {num(float(C('tendencia_rsi5m_sobrecompra', 70)), 0)} na baixa. "
-                    "Um aviso por esticada."):
-                st["tendencia_iniciado"] = True
-        ja = st.get("tendencia", {})
-        marcados, fila = {}, []
-        janela = float(C("tendencia_alerta_ate_minutos", 45)) * 60
-        for x in ativos:
-            t = x.get("tend")
-            if not t:
-                continue
-            chave = f"{t['d']}{t['t_ext']}"
-            g = t.get("gatilho")
-            if ja.get(x["id"]) == chave:
-                marcados[x["id"]] = chave  # já avisado nesta esticada
-            elif g:
-                valido = g["preco"] > t["base"] if t["d"] == "a" else g["preco"] < t["base"]
-                if valido and time.time() - g["t"] <= janela:
-                    fila.append(x)
-                else:
-                    marcados[x["id"]] = chave  # aconteceu há muito tempo: não avisa atrasado
-        fila.sort(key=lambda x: -x["tend"]["vm"])
-        lim = int(C("tendencia_max_avisos_por_vez", 15))
-        for x in fila[:lim]:
-            if send(card_tend(x)):
-                marcados[x["id"]] = f"{x['tend']['d']}{x['tend']['t_ext']}"
-                hist.insert(0, {"t": agora.isoformat(timespec="minutes"), "n": x["nome"], "m": x["mercado"],
-                                "e": "t" + x["tend"]["d"], "x": tend_resumo(x),
-                                "r": [r1(x["rsi"].get(t)) for t in TFS]})
-        resto = fila[lim:]
-        if resto:
-            txt = f"🎯 Mais {len(resto)} entradas na tendência agora:\n" + "\n".join(
-                f"• {x['nome']} ({mercado_txt(x)}) {'alta' if x['tend']['d'] == 'a' else 'baixa'} · "
-                f"1h {pct_txt(x['tend']['pct'])} · 5m RSI {num(x['tend']['gatilho']['rsi'], 1)}" for x in resto)
-            if C("endereco_do_site", ""):
-                txt += "\n\nDetalhes: " + C("endereco_do_site", "")
-            if send(txt):
-                for x in resto:
-                    marcados[x["id"]] = f"{x['tend']['d']}{x['tend']['t_ext']}"
-        for k, v in ja.items():  # guarda por 2 dias, para não repetir se a esticada sumir e voltar
-            if k not in marcados and time.time() - int(v[1:]) < 2 * 86400:
-                marcados[k] = v
-        st["tendencia"] = marcados
-        tend_enviados = len(fila)
-    else:
-        tend_enviados = 0
-
-    # bases de preço (MA12 no gráfico maior + RSI 30/70 no gráfico menor), filtradas pelo BTC
-    btc_dir, bases_enviadas = None, 0
-    btc = next((x for x in ativos if x["nome"] == "BTC" and x["mercado"] == "Cripto" and x.get("mm")), None)
-    regra_media = str(C("bases_btc_regra", "dia")).lower().startswith("media")
-    btc_ref = None  # abertura do dia (padrão) ou média 12 do diário
-    if btc:
-        btc_ref = btc["mm"].get("1d") if regra_media else btc.get("abre_d")
-    if btc_ref:
-        btc_dir = "a" if btc["preco"] > btc_ref else "b"
-    btc_regra = ("acima da média 12 do diário" if regra_media else "dia positivo: preço acima da abertura de hoje",
-                 "abaixo da média 12 do diário" if regra_media else "dia negativo: preço abaixo da abertura de hoje")
-    btc_ref_nome = "média 12 do diário" if regra_media else "abertura do dia"
-    if C("bases_alerta", True):
-        filtro = C("bases_filtro_btc", True) and btc_dir
-        ja = st.get("bases", {})
-        marc, novas = {}, {n[0]: [] for n in NIVEIS}
-        for x in ativos:
-            if not x.get("mm"):
-                continue
-            x["bases"] = bases_de(x)
-            for tf_t, d in x["bases"].items():
-                k = f"{x['id']}|{tf_t}"
-                if ja.get(k) == d:
-                    marc[k] = d
-                elif not filtro or d == btc_dir:
-                    novas[tf_t].append(x)
-            for tf_t, d in ((k.split("|")[1], v) for k, v in ja.items() if k.startswith(x["id"] + "|") and k.split("|")[1] in novas):
-                k = f"{x['id']}|{tf_t}"
-                if k not in marc and ainda_na_base(x, tf_t, d):
-                    marc[k] = d  # ainda perto da zona: não repete
-        if not st.get("bases_iniciado"):
-            # primeira vez: registra o que já está na base, sem disparar uma enxurrada de avisos
-            for tf_t, lst in novas.items():
-                for x in lst:
-                    marc[f"{x['id']}|{tf_t}"] = x["bases"][tf_t]
-            txt = ("Radar RSI: novo alerta ligado 📍 BASES DE PREÇO (só criptos da WEEX).\n"
-                   f"Semanal: preço acima da média {C('bases_media_periodos', 12)} semanal e RSI 4h abaixo de "
-                   f"{num(float(C('bases_rsi_sobrevenda', 30)), 0)} (alta) — ou abaixo da média e RSI 4h acima de "
-                   f"{num(float(C('bases_rsi_sobrecompra', 70)), 0)} (baixa).\n"
-                   "Diário: mesma regra com a média diária e o RSI 1h.\n"
-                   + (f"Filtro do BTC: {btc_regra[0]} → só avisos de alta; {btc_regra[1]} → só de baixa.\n"
-                      if C("bases_filtro_btc", True) else "")
-                   + (f"BTC agora: {'🟢 em alta' if btc_dir == 'a' else '🔴 em baixa'} no dia "
-                      f"(preço {preco_txt(btc['preco'])} · {btc_ref_nome} {preco_txt(btc_ref)})." if btc_dir else ""))
-            if send(txt):
-                st["bases_iniciado"] = True
-                st["bases_regra"] = btc_ref_nome
-            novas = {k: [] for k in novas}
-        elif st.get("bases_regra") != btc_ref_nome and C("bases_filtro_btc", True):
-            if send(f"Radar RSI · 📍 Bases de preço: o filtro do BTC agora usa a {btc_ref_nome}.\n"
-                    f"{btc_regra[0].capitalize()} → só avisos de alta; {btc_regra[1]} → só de baixa."
-                    + (f"\nBTC agora: {'🟢 em alta' if btc_dir == 'a' else '🔴 em baixa'} no dia "
-                       f"(preço {preco_txt(btc['preco'])} · {btc_ref_nome} {preco_txt(btc_ref)})." if btc_dir else "")):
-                st["bases_regra"] = btc_ref_nome
-        lado = {"a": ("🟢", "ALTA", "<", "acima"), "b": ("🔴", "BAIXA", ">", "abaixo")}
-        lim = int(C("bases_max_por_nivel", 25))
-        for d in ("a", "b"):
-            msgs, regs = [], []
-            for tf_t, tf_r, nome in NIVEIS:
-                lst = sorted([x for x in novas[tf_t] if x["bases"][tf_t] == d], key=lambda x: -(x.get("vol") or 0))
-                if not lst:
-                    continue
-                zona = num(float(C("bases_rsi_sobrevenda", 30) if d == "a" else C("bases_rsi_sobrecompra", 70)), 0)
-                linhas = []
-                for x in lst[:lim]:
-                    dist = pct_txt((x["preco"] / x["mm"][tf_t] - 1) * 100)
-                    estrela = " ⭐" if sum(1 for v in x["bases"].values() if v == d) > 1 else ""
-                    linhas.append(f"• {x['nome']} {preco_txt(x['preco'])} · RSI {tf_r} {num(x['rsi'][tf_r], 1)} · "
-                                  f"{dist} da média{estrela}")
-                    regs.append((x, tf_t, {"t": agora.isoformat(timespec="minutes"), "n": x["nome"], "m": x["mercado"],
-                                           "e": "b" + d, "x": f"Base do {nome} · RSI {tf_r} {num(x['rsi'][tf_r], 1)} · "
-                                                              f"{dist} da média {C('bases_media_periodos', 12)}",
-                                           "r": [r1(x["rsi"].get(t)) for t in TFS]}))
-                if len(lst) > lim:
-                    linhas.append(f"… e mais {len(lst) - lim} (veja no site)")
-                    regs += [(x, tf_t, None) for x in lst[lim:]]
-                msgs.append(f"Base do {nome.upper()} · preço {lado[d][3]} da média {C('bases_media_periodos', 12)} "
-                            f"do {nome} e RSI {tf_r} {lado[d][2]} {zona}:\n" + "\n".join(linhas))
-            if not msgs:
-                continue
-            cab = (f"📍 BASES DE PREÇO · tendência de {lado[d][1]} {lado[d][0]}\n"
-                   + (f"BTC em {lado[btc_dir][1].lower()} no dia ({btc_regra[0 if btc_dir == 'a' else 1]})\n" if btc_dir else ""))
-            rod = ("\n\n⭐ = base em mais de um tempo gráfico" if any("⭐" in m for m in msgs) else "")
-            if C("endereco_do_site", ""):
-                rod += "\nSite: " + C("endereco_do_site", "")
-            # junta os níveis numa mensagem só, se couber no Telegram
-            partes, atual = [], cab
-            for m in msgs:
-                if len(atual) + len(m) + len(rod) + 2 > 3900 and atual != cab:
-                    partes.append(atual)
-                    atual = cab
-                atual += "\n" + m + "\n"
-            partes.append(atual.rstrip() + rod)
-            ok = all([send(p) for p in partes])
-            if ok:
-                for x, tf_t, h in regs:
-                    marc[f"{x['id']}|{tf_t}"] = d
-                    if h:
-                        hist.insert(0, h)
-                bases_enviadas += len({x["id"] for x, _, _ in regs})
-        st["bases"] = marc
-
-        # 🎯 ponto de entrada: ativo numa base (semanal/diário) e o RSI 5m também na zona
-        if C("entrada_5m_alerta", True):
-            lo5, hi5 = float(C("entrada_rsi5m_sobrevenda", 30)), float(C("entrada_rsi5m_sobrecompra", 70))
-            folga = float(C("bases_folga_rsi", 5))
-            gap = float(C("entrada_intervalo_min_minutos", 60)) * 60
-            ent_ant, ent, sinais = st.get("entradas", {}), {}, []
-            agora_ts = time.time()
-            for x in ativos:
-                r5 = x.get("rsi5")
-                if r5 is None or not x.get("bases"):
-                    continue
-                for tf_t, tf_r, nome in NIVEIS:
-                    d = x["bases"].get(tf_t)
-                    if not d or (filtro and d != btc_dir):
-                        continue
-                    k = f"{x['id']}|{tf_t}"
-                    ant = ent_ant.get(k) or {}
-                    dentro = r5 < lo5 if d == "a" else r5 > hi5
-                    perto = r5 < lo5 + folga if d == "a" else r5 > hi5 - folga
-                    if dentro and not ant.get("z") and agora_ts - ant.get("t", 0) >= gap:
-                        sinais.append((x, tf_t, tf_r, nome, d))
-                        ent[k] = {"z": True, "t": agora_ts, "pend": True}
-                    else:
-                        ent[k] = {"z": bool(ant.get("z") and perto) or dentro, "t": ant.get("t", 0)}
-            for d in ("a", "b"):
-                lst = [s_ for s_ in sinais if s_[4] == d]
-                if not lst:
-                    continue
-                por = {}
-                for s_ in lst:
-                    por.setdefault(s_[0]["id"], []).append(s_)
-                grupos = sorted(por.values(), key=lambda g: (-len(g), g[0][1] != "1w", -(g[0][0].get("vol") or 0)))
-                linhas = []
-                for g in grupos[:30]:
-                    x = g[0][0]
-                    niveis = " + ".join(nome for _, _, _, nome, _ in g)
-                    rsis = " · ".join(f"RSI {tf_r} {num(x['rsi'][tf_r], 1)}" for _, _, tf_r, _, _ in g)
-                    estrela = " ⭐" if len(g) > 1 else ""
-                    linhas.append(f"• {x['nome']} {preco_txt(x['preco'])} · base do {niveis}{estrela}\n"
-                                  f"  {rsis} · RSI 5m {num(x['rsi5'], 1)}\n  {x['link']}")
-                if len(grupos) > 30:
-                    linhas.append(f"… e mais {len(grupos) - 30} (veja no site)")
-                if any(len(g) > 1 for g in grupos[:30]):
-                    linhas.append("⭐ = base no semanal e no diário ao mesmo tempo")
-                txt = (f"🎯 PONTO DE ENTRADA · {'ALTA 🟢' if d == 'a' else 'BAIXA 🔴'}\n"
-                       f"Base de preço + RSI 5m {'abaixo de ' + num(lo5, 0) if d == 'a' else 'acima de ' + num(hi5, 0)}"
-                       + (f" · BTC em {'alta' if btc_dir == 'a' else 'baixa'} no dia" if btc_dir else "") + "\n\n"
-                       + "\n".join(linhas))
-                if send(txt[:3990]):
-                    for x, tf_t, tf_r, nome, _ in lst:
-                        ent[f"{x['id']}|{tf_t}"].pop("pend", None)
-                        hist.insert(0, {"t": agora.isoformat(timespec="minutes"), "n": x["nome"], "m": x["mercado"],
-                                        "e": "e" + d, "x": f"Base do {nome} · RSI {tf_r} {num(x['rsi'][tf_r], 1)} + "
-                                                           f"RSI 5m {num(x['rsi5'], 1)}",
-                                        "r": [r1(x["rsi"].get(t)) for t in TFS]})
-            for k, v in ent_ant.items():
-                if k not in ent and agora_ts - v.get("t", 0) < gap:
-                    ent[k] = {"z": False, "t": v["t"]}
-            for k, v in list(ent.items()):
-                if v.pop("pend", None):
-                    ent[k] = {"z": False, "t": 0}  # não foi enviado: tenta de novo na próxima
-            st["entradas"] = ent
     hist = hist[:300]
 
     # resumo diário
@@ -1033,14 +587,6 @@ def main():
                 txt += f"\n{TITULO[kind]} ({len(g)})\n" + "\n".join(linha_curta(x) for x in g[:40]) + "\n"
         if not em:
             txt += "\nNenhum ativo nas zonas de alerta agora."
-        ta = sum(1 for x in ativos if x.get("tend") and x["tend"]["d"] == "a")
-        tb = sum(1 for x in ativos if x.get("tend") and x["tend"]["d"] == "b")
-        if C("tendencia_alerta", True):
-            txt += f"\n🎯 Com esticada forte no 1h agora: {ta} em alta, {tb} em baixa."
-        if C("bases_alerta", True) and btc_dir:
-            nb = sum(1 for x in ativos if any(v == btc_dir for v in (x.get("bases") or {}).values()))
-            txt += (f"\n📍 BTC {'🟢 em alta' if btc_dir == 'a' else '🔴 em baixa'} no dia · "
-                    f"{nb} criptos numa base de {'alta' if btc_dir == 'a' else 'baixa'} agora.")
         if C("endereco_do_site", ""):
             txt += "\nSite: " + C("endereco_do_site", "")
         if send(txt, True):
@@ -1065,15 +611,8 @@ def main():
         "limites": {"hiD": HI_D, "loD": LO_D, "hiL": HI_L, "loL": LO_L},
         "ativos": [{"n": x["nome"], "m": x["mercado"], "s": x.get("sub", ""), "tv": x["tv"], "l": x.get("link", ""), "p": sig(x["preco"]),
                     "v": None if x["var"] is None else round(x["var"], 2), "q": round(x.get("vol") or 0),
-                    "r": [r1(x["rsi"].get(t)) for t in TFS], "e": x["estado"],
-                    **({"t": {"d": x["tend"]["d"], "p": round(x["tend"]["pct"], 1), "h": x["tend"]["horas"],
-                              "vm": round(x["tend"]["vm"], 1), "a": round(x["tend"]["atr"], 1), "b": sig(x["tend"]["base"]), "x": sig(x["tend"]["ext"]),
-                              "g": r1((x["tend"].get("gatilho") or {}).get("rsi"))}} if x.get("tend") else {}),
-                    **({"bp": x["bases"]} if x.get("bases") else {}),
-                    **({"r5": r1(x["rsi5"])} if x.get("rsi5") is not None else {})}
-                   for x in ativos],
+                    "r": [r1(x["rsi"].get(t)) for t in TFS], "e": x["estado"]} for x in ativos],
         "historico": hist[:150],
-        "btc": {"d": btc_dir, "p": sig(btc["preco"]), "m": sig(btc_ref), "r": btc_ref_nome} if btc_dir else None,
         "avisos": erros[:60],
     }
     os.makedirs(os.path.join(ROOT, "site", "g"), exist_ok=True)
@@ -1090,9 +629,7 @@ def main():
     nome_estado = {"maxc": "**MÁXIMO sobrecompra**", "maxv": "**MÁXIMO sobrevenda**",
                    "c": "Sobrecompra", "v": "Sobrevenda"}
     md = [f"## Radar RSI · {agora:%d/%m/%Y %H:%M} (Brasília)", "",
-          f"{len(ativos)} ativos analisados · {len(em)} em alerta · {len(enviados)} avisos novos enviados · "
-          f"{sum(1 for x in ativos if x.get('tend'))} com esticada forte no 1h · {tend_enviados} entradas na tendência avisadas · "
-          f"BTC {'em alta' if btc_dir == 'a' else 'em baixa' if btc_dir else '?'} no dia · {bases_enviadas} criptos em bases de preço avisadas", "",
+          f"{len(ativos)} ativos analisados · {len(em)} em alerta · {len(enviados)} avisos novos enviados", "",
           "| Ativo | Mercado | Preço | RSI 1D | 4h | 1h | 15m | Sinal |", "|---|---|--:|--:|--:|--:|--:|---|"]
     for x in em:
         r = x["rsi"]
