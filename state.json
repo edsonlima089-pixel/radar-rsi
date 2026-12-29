@@ -7,6 +7,7 @@
 },
 "bases": {
 "cripto:AEVOUSDT|1w": "b",
+"cripto:BANDUSDT|1d": "a",
 "cripto:HUMAUSDT|1w": "b",
 "cripto:METUSDT|1d": "b",
 "cripto:OKBUSDT|1w": "b",
@@ -17,22 +18,39 @@
 "entradas": {
 "cripto:AEVOUSDT|1w": {
 "t": 1798499410.2142248,
-"z": true
+"z": false
+},
+"cripto:BANDUSDT|1d": {
+"t": 0,
+"z": false
 },
 "cripto:METUSDT|1d": {
 "t": 1798502551.3249986,
-"z": true
+"z": false
 },
 "cripto:OKBUSDT|1w": {
 "t": 1798502289.0818486,
-"z": true
+"z": false
 },
 "cripto:QNTUSDT|1d": {
 "t": 1798502057.7578182,
-"z": true
+"z": false
 }
 },
 "historico": [
+{
+"e": "ba",
+"m": "Cripto",
+"n": "BAND",
+"r": [
+48.0,
+38.1,
+26.6,
+33.1
+],
+"t": "2026-12-28T21:03-03:00",
+"x": "Base do diário · RSI 1h 26,6 · +0,6% da média 12"
+},
 {
 "e": "eb",
 "m": "Cripto",
@@ -3701,18 +3719,6 @@
 17.9,
 19.2,
 10.9
-],
-"t": "2026-12-21T14:11-03:00"
-},
-{
-"e": "maxv",
-"m": "Cripto",
-"n": "HBAR",
-"r": [
-13.1,
-18.9,
-28.6,
-8.0
 ],
 "t": "2026-12-21T14:11-03:00"
 }
