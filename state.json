@@ -8,7 +8,8 @@
 "bases": {
 "cripto:AEVOUSDT|1w": "b",
 "cripto:HYPERUSDT|1w": "b",
-"cripto:OKBUSDT|1w": "b"
+"cripto:OKBUSDT|1w": "b",
+"cripto:ZRXUSDT|1d": "b"
 },
 "bases_iniciado": true,
 "bases_regra": "abertura do dia",
@@ -21,16 +22,25 @@
 "t": 1798502289.0818486,
 "z": false
 },
-"cripto:PUNDIXUSDT|1w": {
-"t": 1798503002.4485826,
-"z": false
-},
 "cripto:ZRXUSDT|1d": {
 "t": 1798503256.3273776,
 "z": false
 }
 },
 "historico": [
+{
+"e": "bb",
+"m": "Cripto",
+"n": "ZRX",
+"r": [
+40.3,
+51.8,
+71.1,
+66.5
+],
+"t": "2026-12-28T22:08-03:00",
+"x": "Base do diário · RSI 1h 71,1 · -1,8% da média 12"
+},
 {
 "e": "eb",
 "m": "Cripto",
@@ -3706,18 +3716,6 @@
 21.1,
 26.6,
 9.2
-],
-"t": "2026-12-21T14:11-03:00"
-},
-{
-"e": "maxv",
-"m": "Cripto",
-"n": "MAV",
-"r": [
-19.4,
-18.9,
-28.9,
-16.2
 ],
 "t": "2026-12-21T14:11-03:00"
 }
