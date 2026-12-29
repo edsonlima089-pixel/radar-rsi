@@ -16,10 +16,6 @@
 "bases_iniciado": true,
 "bases_regra": "abertura do dia",
 "entradas": {
-"cripto:CHILLGUYUSDT|1d": {
-"t": 1798514181.081051,
-"z": false
-},
 "cripto:SKYAIUSDT|1w": {
 "t": 0,
 "z": false
