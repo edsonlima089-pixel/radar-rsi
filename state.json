@@ -49,6 +49,19 @@
 },
 "historico": [
 {
+"e": "ta",
+"m": "Cripto",
+"n": "H",
+"r": [
+30.9,
+54.9,
+47.7,
+36.0
+],
+"t": "2026-12-29T06:30-03:00",
+"x": "1h +40,3% em 11h, volume 8,4x · 5m RSI 25,6 (1ª sobrevenda) · base 0,003914"
+},
+{
 "e": "eb",
 "m": "Cripto",
 "n": "STBL",
@@ -3779,18 +3792,6 @@
 7.8
 ],
 "t": "2026-12-21T14:11-03:00"
-},
-{
-"e": "v",
-"m": "Cripto",
-"n": "KAVA",
-"r": [
-16.9,
-16.6,
-83.8,
-39.4
-],
-"t": "2026-12-21T14:11-03:00"
 }
 ],
 "iniciado": true,
@@ -3818,7 +3819,7 @@
 "cripto:FIGHTUSDT": "b1798412400",
 "cripto:HMSTRUSDT": "b1798448400",
 "cripto:HUMAUSDT": "a1798491600",
-"cripto:HUSDT": "a1798466400",
+"cripto:HUSDT": "a1798477200",
 "cripto:INITUSDT": "a1798394400",
 "cripto:INUSDT": "b1798444800",
 "cripto:KATUSDT": "b1798441200",
