@@ -1,6 +1,6 @@
 {
 "alertas": {
-"cripto:MAGMAUSDT": "maxc",
+"cripto:HOMEUSDT": "c",
 "tradfi:ANDURILUSDT": "c"
 },
 "bases": {
@@ -14,15 +14,19 @@
 "bases_iniciado": true,
 "bases_regra": "abertura do dia",
 "entradas": {
+"cripto:AEVOUSDT|1w": {
+"t": 0,
+"z": false
+},
 "cripto:AKEUSDT|1d": {
 "t": 1798511021.1393898,
-"z": false
+"z": true
 },
 "cripto:KMNOUSDT|1w": {
 "t": 1798511256.1787224,
-"z": false
+"z": true
 },
-"cripto:LISTAUSDT|1w": {
+"cripto:OKBUSDT|1w": {
 "t": 0,
 "z": false
 },
@@ -32,6 +36,18 @@
 }
 },
 "historico": [
+{
+"e": "c",
+"m": "Cripto",
+"n": "HOME",
+"r": [
+80.1,
+76.6,
+63.2,
+42.7
+],
+"t": "2026-12-28T23:41-03:00"
+},
 {
 "e": "ba",
 "m": "Cripto",
@@ -3716,18 +3732,6 @@
 11.1,
 26.2,
 8.6
-],
-"t": "2026-12-21T14:11-03:00"
-},
-{
-"e": "maxv",
-"m": "Cripto",
-"n": "RPL",
-"r": [
-19.9,
-16.7,
-9.9,
-8.4
 ],
 "t": "2026-12-21T14:11-03:00"
 }
