@@ -13,6 +13,10 @@
 "bases_iniciado": true,
 "bases_regra": "abertura do dia",
 "entradas": {
+"cripto:AEVOUSDT|1w": {
+"t": 0,
+"z": false
+},
 "cripto:METUSDT|1d": {
 "t": 1798502551.3249986,
 "z": false
@@ -23,10 +27,6 @@
 },
 "cripto:PUNDIXUSDT|1w": {
 "t": 1798503002.4485826,
-"z": false
-},
-"cripto:QNTUSDT|1d": {
-"t": 1798502057.7578182,
 "z": false
 },
 "cripto:ZRXUSDT|1d": {
