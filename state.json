@@ -1,7 +1,8 @@
 {
 "alertas": {
-"cripto:MAGMAUSDT": "c",
-"tradfi:ANDURILUSDT": "c"
+"cripto:HOMEUSDT": "c",
+"tradfi:ANDURILUSDT": "c",
+"tradfi:GPROUSDT": "c"
 },
 "bases": {
 "cripto:AEVOUSDT|1w": "b",
@@ -14,10 +15,6 @@
 "bases_iniciado": true,
 "bases_regra": "abertura do dia",
 "entradas": {
-"cripto:AEVOUSDT|1w": {
-"t": 0,
-"z": false
-},
 "cripto:AKEUSDT|1d": {
 "t": 1798511021.1393898,
 "z": true
@@ -36,6 +33,30 @@
 }
 },
 "historico": [
+{
+"e": "c",
+"m": "Cripto",
+"n": "HOME",
+"r": [
+80.2,
+76.8,
+63.4,
+43.1
+],
+"t": "2026-12-28T23:49-03:00"
+},
+{
+"e": "c",
+"m": "TradFi",
+"n": "GPRO",
+"r": [
+80.0,
+69.9,
+59.9,
+45.2
+],
+"t": "2026-12-28T23:49-03:00"
+},
 {
 "e": "c",
 "m": "Cripto",
@@ -3708,30 +3729,6 @@
 16.7,
 29.8,
 14.4
-],
-"t": "2026-12-21T14:11-03:00"
-},
-{
-"e": "maxv",
-"m": "Cripto",
-"n": "SLP",
-"r": [
-17.1,
-19.3,
-26.3,
-7.0
-],
-"t": "2026-12-21T14:11-03:00"
-},
-{
-"e": "maxv",
-"m": "Cripto",
-"n": "SANTOS",
-"r": [
-18.4,
-17.3,
-23.9,
-9.1
 ],
 "t": "2026-12-21T14:11-03:00"
 }
