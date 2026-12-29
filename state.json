@@ -6,9 +6,11 @@
 },
 "bases": {
 "cripto:AEVOUSDT|1w": "b",
+"cripto:BUSDT|1d": "b",
 "cripto:DODOXUSDT|1d": "b",
 "cripto:LISTAUSDT|1w": "a",
 "cripto:OKBUSDT|1w": "b",
+"cripto:STBLUSDT|1d": "b",
 "cripto:YBUSDT|1d": "b",
 "cripto:ZAMAUSDT|1d": "b",
 "cripto:ZEREBROUSDT|1d": "b"
@@ -32,6 +34,10 @@
 "t": 0,
 "z": false
 },
+"cripto:STBLUSDT|1d": {
+"t": 0,
+"z": false
+},
 "cripto:ZAMAUSDT|1d": {
 "t": 1798534117.5582333,
 "z": false
@@ -42,6 +48,32 @@
 }
 },
 "historico": [
+{
+"e": "bb",
+"m": "Cripto",
+"n": "STBL",
+"r": [
+39.3,
+54.7,
+70.1,
+70.4
+],
+"t": "2026-12-29T06:18-03:00",
+"x": "Base do diário · RSI 1h 70,1 · -1,9% da média 12"
+},
+{
+"e": "bb",
+"m": "Cripto",
+"n": "B",
+"r": [
+45.1,
+54.2,
+71.3,
+70.3
+],
+"t": "2026-12-29T06:18-03:00",
+"x": "Base do diário · RSI 1h 71,3 · -0,2% da média 12"
+},
 {
 "e": "eb",
 "m": "Cripto",
@@ -3755,30 +3787,6 @@
 23.8,
 62.5,
 10.8
-],
-"t": "2026-12-21T14:11-03:00"
-},
-{
-"e": "v",
-"m": "Cripto",
-"n": "JASMY",
-"r": [
-16.1,
-22.6,
-30.8,
-7.9
-],
-"t": "2026-12-21T14:11-03:00"
-},
-{
-"e": "v",
-"m": "Cripto",
-"n": "IQ",
-"r": [
-12.9,
-27.7,
-51.9,
-21.9
 ],
 "t": "2026-12-21T14:11-03:00"
 }
