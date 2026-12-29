@@ -8,8 +8,7 @@
 "bases": {
 "cripto:AEVOUSDT|1w": "b",
 "cripto:OKBUSDT|1w": "b",
-"cripto:QNTUSDT|1d": "b",
-"cripto:ZRXUSDT|1d": "b"
+"cripto:QNTUSDT|1d": "b"
 },
 "bases_iniciado": true,
 "bases_regra": "abertura do dia",
