@@ -1,11 +1,12 @@
 {
 "alertas": {
+"cripto:HOMEUSDT": "c",
 "cripto:MAGMAUSDT": "c",
-"tradfi:ANDURILUSDT": "c",
-"tradfi:GPROUSDT": "c"
+"tradfi:ANDURILUSDT": "c"
 },
 "bases": {
 "cripto:AEVOUSDT|1w": "b",
+"cripto:DUSKUSDT|1d": "b",
 "cripto:KMNOUSDT|1w": "b",
 "cripto:LISTAUSDT|1w": "a",
 "cripto:OKBUSDT|1w": "b",
@@ -22,6 +23,10 @@
 "t": 1798511021.1393898,
 "z": false
 },
+"cripto:DUSKUSDT|1d": {
+"t": 0,
+"z": false
+},
 "cripto:KMNOUSDT|1w": {
 "t": 1798511256.1787224,
 "z": true
@@ -36,6 +41,31 @@
 }
 },
 "historico": [
+{
+"e": "bb",
+"m": "Cripto",
+"n": "DUSK",
+"r": [
+46.8,
+54.0,
+71.1,
+78.7
+],
+"t": "2026-12-29T00:09-03:00",
+"x": "Base do diário · RSI 1h 71,1 · -1,6% da média 12"
+},
+{
+"e": "c",
+"m": "Cripto",
+"n": "HOME",
+"r": [
+80.2,
+76.8,
+63.5,
+43.3
+],
+"t": "2026-12-29T00:09-03:00"
+},
 {
 "e": "c",
 "m": "Cripto",
@@ -3708,30 +3738,6 @@
 19.0,
 28.1,
 8.2
-],
-"t": "2026-12-21T14:11-03:00"
-},
-{
-"e": "maxv",
-"m": "Cripto",
-"n": "TLM",
-"r": [
-17.1,
-19.3,
-20.4,
-15.1
-],
-"t": "2026-12-21T14:11-03:00"
-},
-{
-"e": "maxv",
-"m": "Cripto",
-"n": "TAC",
-"r": [
-19.1,
-19.2,
-7.7,
-3.4
 ],
 "t": "2026-12-21T14:11-03:00"
 }
