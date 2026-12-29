@@ -7,6 +7,8 @@
 },
 "bases": {
 "cripto:AEVOUSDT|1w": "b",
+"cripto:CHILLGUYUSDT|1d": "b",
+"cripto:ICNTUSDT|1d": "b",
 "cripto:KMNOUSDT|1w": "b",
 "cripto:LISTAUSDT|1w": "a",
 "cripto:MMTUSDT|1d": "b",
@@ -20,13 +22,21 @@
 "t": 1798523890.3196683,
 "z": true
 },
+"cripto:CHILLGUYUSDT|1d": {
+"t": 1798525360.6850216,
+"z": true
+},
+"cripto:ICNTUSDT|1d": {
+"t": 0,
+"z": false
+},
 "cripto:KMNOUSDT|1w": {
 "t": 0,
 "z": false
 },
 "cripto:MMTUSDT|1d": {
 "t": 1798523890.3196683,
-"z": false
+"z": true
 },
 "cripto:OKBUSDT|1w": {
 "t": 0,
@@ -38,6 +48,58 @@
 }
 },
 "historico": [
+{
+"e": "eb",
+"m": "Cripto",
+"n": "CHILLGUY",
+"r": [
+49.1,
+53.5,
+70.8,
+71.4
+],
+"t": "2026-12-29T03:20-03:00",
+"x": "Base do diário · RSI 1h 70,8 + RSI 5m 72,5"
+},
+{
+"e": "bb",
+"m": "Cripto",
+"n": "CHILLGUY",
+"r": [
+49.1,
+53.5,
+70.8,
+71.4
+],
+"t": "2026-12-29T03:20-03:00",
+"x": "Base do diário · RSI 1h 70,8 · -2,7% da média 12"
+},
+{
+"e": "bb",
+"m": "Cripto",
+"n": "ICNT",
+"r": [
+52.7,
+68.2,
+71.0,
+67.2
+],
+"t": "2026-12-29T03:20-03:00",
+"x": "Base do diário · RSI 1h 71,0 · -2,8% da média 12"
+},
+{
+"e": "ta",
+"m": "Cripto",
+"n": "BARD",
+"r": [
+60.6,
+59.2,
+53.2,
+39.9
+],
+"t": "2026-12-29T03:20-03:00",
+"x": "1h +16,2% em 12h, volume 4,9x · 5m RSI 29,6 (1ª sobrevenda) · base 0,08687"
+},
 {
 "e": "bb",
 "m": "Cripto",
@@ -3701,54 +3763,6 @@
 43.1
 ],
 "t": "2026-12-21T14:11-03:00"
-},
-{
-"e": "v",
-"m": "Cripto",
-"n": "ATH",
-"r": [
-18.6,
-14.7,
-35.0,
-13.8
-],
-"t": "2026-12-21T14:11-03:00"
-},
-{
-"e": "v",
-"m": "Cripto",
-"n": "ASTER",
-"r": [
-16.5,
-16.9,
-38.9,
-12.4
-],
-"t": "2026-12-21T14:11-03:00"
-},
-{
-"e": "v",
-"m": "Cripto",
-"n": "APT",
-"r": [
-16.7,
-20.4,
-59.2,
-13.5
-],
-"t": "2026-12-21T14:11-03:00"
-},
-{
-"e": "v",
-"m": "Cripto",
-"n": "ALPINE",
-"r": [
-16.7,
-17.4,
-37.9,
-11.4
-],
-"t": "2026-12-21T14:11-03:00"
 }
 ],
 "iniciado": true,
@@ -3759,7 +3773,7 @@
 "cripto:AKEUSDT": "b1798408800",
 "cripto:ARKUSDT": "b1798441200",
 "cripto:BANKUSDT": "a1798470000",
-"cripto:BARDUSDT": "a1798372800",
+"cripto:BARDUSDT": "a1798516800",
 "cripto:BEATUSDT": "a1798387200",
 "cripto:BIOUSDT": "b1798444800",
 "cripto:BIRBUSDT": "b1798448400",
