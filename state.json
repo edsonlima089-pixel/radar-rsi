@@ -11,11 +11,16 @@
 "cripto:DODOXUSDT|1d": "b",
 "cripto:FIGHTUSDT|1d": "b",
 "cripto:LISTAUSDT|1w": "a",
-"cripto:TAUSDT|1d": "b"
+"cripto:TAUSDT|1d": "b",
+"cripto:YBUSDT|1d": "b"
 },
 "bases_iniciado": true,
 "bases_regra": "abertura do dia",
 "entradas": {
+"cripto:AEVOUSDT|1w": {
+"t": 0,
+"z": false
+},
 "cripto:BBUSDT|1d": {
 "t": 1798538007.554239,
 "z": false
@@ -26,14 +31,31 @@
 },
 "cripto:FIGHTUSDT|1d": {
 "t": 1798541013.448547,
-"z": true
+"z": false
 },
 "cripto:TAUSDT|1d": {
 "t": 1798542261.038191,
 "z": true
+},
+"cripto:YBUSDT|1d": {
+"t": 0,
+"z": false
 }
 },
 "historico": [
+{
+"e": "bb",
+"m": "Cripto",
+"n": "YB",
+"r": [
+42.3,
+57.1,
+71.6,
+62.1
+],
+"t": "2026-12-29T08:09-03:00",
+"x": "Base do diário · RSI 1h 71,6 · -4,2% da média 12"
+},
 {
 "e": "eb",
 "m": "Cripto",
@@ -3772,18 +3794,6 @@
 15.2,
 65.9,
 12.7
-],
-"t": "2026-12-21T14:11-03:00"
-},
-{
-"e": "v",
-"m": "Cripto",
-"n": "POLYX",
-"r": [
-18.3,
-16.9,
-56.7,
-10.8
 ],
 "t": "2026-12-21T14:11-03:00"
 }
