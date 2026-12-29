@@ -2,14 +2,18 @@
 "alertas": {
 "cripto:HOMEUSDT": "c",
 "cripto:MAGMAUSDT": "c",
-"tradfi:ANDURILUSDT": "c"
+"tradfi:ANDURILUSDT": "c",
+"tradfi:GPROUSDT": "c"
 },
 "bases": {
 "cripto:AEVOUSDT|1w": "b",
+"cripto:AKEUSDT|1d": "b",
+"cripto:CHILLGUYUSDT|1d": "b",
 "cripto:DUSKUSDT|1d": "b",
 "cripto:KMNOUSDT|1w": "b",
 "cripto:LISTAUSDT|1w": "a",
 "cripto:OKBUSDT|1w": "b",
+"cripto:XVSUSDT|1d": "b",
 "cripto:ZRXUSDT|1w": "b"
 },
 "bases_iniciado": true,
@@ -21,11 +25,11 @@
 },
 "cripto:AKEUSDT|1d": {
 "t": 1798511021.1393898,
-"z": false
+"z": true
 },
-"cripto:DUSKUSDT|1d": {
-"t": 0,
-"z": false
+"cripto:CHILLGUYUSDT|1d": {
+"t": 1798514181.081051,
+"z": true
 },
 "cripto:KMNOUSDT|1w": {
 "t": 1798511256.1787224,
@@ -35,12 +39,80 @@
 "t": 0,
 "z": false
 },
+"cripto:XVSUSDT|1d": {
+"t": 0,
+"z": false
+},
 "cripto:ZRXUSDT|1w": {
 "t": 1798511021.1393898,
 "z": false
 }
 },
 "historico": [
+{
+"e": "eb",
+"m": "Cripto",
+"n": "CHILLGUY",
+"r": [
+48.2,
+50.8,
+70.3,
+82.6
+],
+"t": "2026-12-29T00:13-03:00",
+"x": "Base do diário · RSI 1h 70,3 + RSI 5m 82,6"
+},
+{
+"e": "bb",
+"m": "Cripto",
+"n": "CHILLGUY",
+"r": [
+48.2,
+50.8,
+70.3,
+82.6
+],
+"t": "2026-12-29T00:13-03:00",
+"x": "Base do diário · RSI 1h 70,3 · -0,9% da média 12"
+},
+{
+"e": "bb",
+"m": "Cripto",
+"n": "AKE",
+"r": [
+33.6,
+60.5,
+76.1,
+86.5
+],
+"t": "2026-12-29T00:13-03:00",
+"x": "Base do diário · RSI 1h 76,1 · -0,2% da média 12"
+},
+{
+"e": "bb",
+"m": "Cripto",
+"n": "XVS",
+"r": [
+52.8,
+51.8,
+70.1,
+78.1
+],
+"t": "2026-12-29T00:13-03:00",
+"x": "Base do diário · RSI 1h 70,1 · -0,1% da média 12"
+},
+{
+"e": "c",
+"m": "TradFi",
+"n": "GPRO",
+"r": [
+80.2,
+70.1,
+60.1,
+45.8
+],
+"t": "2026-12-29T00:13-03:00"
+},
 {
 "e": "bb",
 "m": "Cripto",
@@ -3678,66 +3750,6 @@
 15.5,
 20.9,
 15.9
-],
-"t": "2026-12-21T14:11-03:00"
-},
-{
-"e": "maxv",
-"m": "Cripto",
-"n": "XTZ",
-"r": [
-17.6,
-20.4,
-29.8,
-14.5
-],
-"t": "2026-12-21T14:11-03:00"
-},
-{
-"e": "maxv",
-"m": "Cripto",
-"n": "XEC",
-"r": [
-19.8,
-19.6,
-22.6,
-8.0
-],
-"t": "2026-12-21T14:11-03:00"
-},
-{
-"e": "maxc",
-"m": "Cripto",
-"n": "VVV",
-"r": [
-83.9,
-87.2,
-83.0,
-73.9
-],
-"t": "2026-12-21T14:11-03:00"
-},
-{
-"e": "maxv",
-"m": "Cripto",
-"n": "TOWNS",
-"r": [
-18.2,
-14.3,
-14.6,
-7.0
-],
-"t": "2026-12-21T14:11-03:00"
-},
-{
-"e": "maxv",
-"m": "Cripto",
-"n": "TOSHI",
-"r": [
-16.8,
-19.0,
-28.1,
-8.2
 ],
 "t": "2026-12-21T14:11-03:00"
 }
