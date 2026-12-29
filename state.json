@@ -38,7 +38,7 @@
 },
 "cripto:YBUSDT|1d": {
 "t": 1798544682.904223,
-"z": true
+"z": false
 }
 },
 "historico": [
@@ -3801,7 +3801,7 @@
 }
 ],
 "iniciado": true,
-"resumo": "2026-12-28",
+"resumo": "2026-12-29",
 "semana": "2026-53",
 "tendencia": {
 "cripto:1000RATSUSDT": "b1798430400",
