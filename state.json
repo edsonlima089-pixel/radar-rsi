@@ -3,7 +3,8 @@
 "cripto:CVCUSDT": "v",
 "cripto:HOMEUSDT": "maxc",
 "cripto:MAGMAUSDT": "maxc",
-"tradfi:ANDURILUSDT": "maxc"
+"tradfi:ANDURILUSDT": "maxc",
+"tradfi:CYPHUSDT": "maxc"
 },
 "bases": {
 "cripto:BBUSDT|1d": "b",
@@ -46,6 +47,18 @@
 }
 },
 "historico": [
+{
+"e": "maxc",
+"m": "TradFi",
+"n": "CYPH",
+"r": [
+80.4,
+70.9,
+78.5,
+84.1
+],
+"t": "2026-12-29T12:18-03:00"
+},
 {
 "e": "v",
 "m": "Cripto",
@@ -3807,18 +3820,6 @@
 48.8
 ],
 "t": "2026-12-21T19:28-03:00"
-},
-{
-"e": "maxc",
-"m": "TradFi",
-"n": "RBLX",
-"r": [
-80.1,
-79.8,
-93.5,
-87.4
-],
-"t": "2026-12-21T14:20-03:00"
 }
 ],
 "iniciado": true,
