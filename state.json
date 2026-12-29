@@ -6,8 +6,9 @@
 },
 "bases": {
 "cripto:AEVOUSDT|1w": "b",
-"cripto:HYPERUSDT|1w": "b",
-"cripto:OKBUSDT|1w": "b"
+"cripto:AKEUSDT|1d": "b",
+"cripto:OKBUSDT|1w": "b",
+"cripto:ZRXUSDT|1w": "b"
 },
 "bases_iniciado": true,
 "bases_regra": "abertura do dia",
@@ -15,9 +16,69 @@
 "cripto:AEVOUSDT|1w": {
 "t": 0,
 "z": false
+},
+"cripto:AKEUSDT|1d": {
+"t": 1798511021.1393898,
+"z": true
+},
+"cripto:ZRXUSDT|1w": {
+"t": 1798511021.1393898,
+"z": true
 }
 },
 "historico": [
+{
+"e": "eb",
+"m": "Cripto",
+"n": "ZRX",
+"r": [
+52.8,
+73.5,
+89.4,
+87.1
+],
+"t": "2026-12-28T23:21-03:00",
+"x": "Base do semanal · RSI 4h 73,5 + RSI 5m 86,0"
+},
+{
+"e": "eb",
+"m": "Cripto",
+"n": "AKE",
+"r": [
+33.3,
+57.7,
+72.9,
+82.9
+],
+"t": "2026-12-28T23:21-03:00",
+"x": "Base do diário · RSI 1h 72,9 + RSI 5m 83,1"
+},
+{
+"e": "bb",
+"m": "Cripto",
+"n": "AKE",
+"r": [
+33.3,
+57.7,
+72.9,
+82.9
+],
+"t": "2026-12-28T23:21-03:00",
+"x": "Base do diário · RSI 1h 72,9 · -3,1% da média 12"
+},
+{
+"e": "bb",
+"m": "Cripto",
+"n": "ZRX",
+"r": [
+52.8,
+73.5,
+89.4,
+87.1
+],
+"t": "2026-12-28T23:21-03:00",
+"x": "Base do semanal · RSI 4h 73,5 · -14,7% da média 12"
+},
 {
 "e": "c",
 "m": "TradFi",
@@ -3659,54 +3720,6 @@
 20.5,
 29.1,
 7.7
-],
-"t": "2026-12-21T14:11-03:00"
-},
-{
-"e": "maxv",
-"m": "Cripto",
-"n": "POL",
-"r": [
-15.7,
-16.4,
-16.2,
-7.4
-],
-"t": "2026-12-21T14:11-03:00"
-},
-{
-"e": "maxv",
-"m": "Cripto",
-"n": "MTL",
-"r": [
-15.8,
-16.2,
-24.9,
-6.8
-],
-"t": "2026-12-21T14:11-03:00"
-},
-{
-"e": "maxv",
-"m": "Cripto",
-"n": "MNT",
-"r": [
-14.3,
-13.7,
-20.0,
-18.9
-],
-"t": "2026-12-21T14:11-03:00"
-},
-{
-"e": "maxv",
-"m": "Cripto",
-"n": "MIRA",
-"r": [
-18.1,
-18.2,
-29.3,
-9.1
 ],
 "t": "2026-12-21T14:11-03:00"
 }
