@@ -1,0 +1,30 @@
+name: Teste dos sinais (dados reais, sem Telegram)
+
+on:
+  workflow_dispatch:
+    inputs:
+      moedas:
+        description: "Quantas criptos testar (as de maior volume)"
+        default: "200"
+
+permissions:
+  contents: read
+
+jobs:
+  teste:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Testar as estratégias
+        run: python sinais.py teste ${{ github.event.inputs.moedas }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: graficos-teste
+          path: teste_graficos/
+          if-no-files-found: ignore
