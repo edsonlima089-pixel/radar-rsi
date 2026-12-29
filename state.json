@@ -1,5 +1,6 @@
 {
 "alertas": {
+"cripto:HOMEUSDT": "c",
 "cripto:MAGMAUSDT": "maxc",
 "tradfi:GPROUSDT": "c"
 },
@@ -10,7 +11,6 @@
 "cripto:GENIUSUSDT|1d": "b",
 "cripto:LISTAUSDT|1w": "a",
 "cripto:MEGAUSDT|1d": "b",
-"cripto:TAUSDT|1d": "b",
 "cripto:YBUSDT|1d": "b"
 },
 "bases_iniciado": true,
@@ -22,6 +22,10 @@
 },
 "cripto:BBUSDT|1d": {
 "t": 1798543465.0665681,
+"z": false
+},
+"cripto:DODOXUSDT|1d": {
+"t": 0,
 "z": false
 },
 "cripto:FIGHTUSDT|1d": {
@@ -36,16 +40,24 @@
 "t": 1798546645.8047793,
 "z": true
 },
-"cripto:TAUSDT|1d": {
-"t": 0,
-"z": false
-},
 "cripto:YBUSDT|1d": {
 "t": 1798544682.904223,
 "z": false
 }
 },
 "historico": [
+{
+"e": "c",
+"m": "Cripto",
+"n": "HOME",
+"r": [
+80.4,
+71.9,
+57.0,
+50.8
+],
+"t": "2026-12-29T09:18-03:00"
+},
 {
 "e": "eb",
 "m": "Cripto",
@@ -3792,18 +3804,6 @@
 12.4,
 40.6,
 16.9
-],
-"t": "2026-12-21T14:11-03:00"
-},
-{
-"e": "v",
-"m": "Cripto",
-"n": "STEEM",
-"r": [
-19.4,
-20.0,
-61.4,
-7.8
 ],
 "t": "2026-12-21T14:11-03:00"
 }
