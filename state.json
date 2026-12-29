@@ -13,13 +13,9 @@
 "bases_iniciado": true,
 "bases_regra": "abertura do dia",
 "entradas": {
-"cripto:AEVOUSDT|1w": {
-"t": 0,
-"z": false
-},
 "cripto:HYPERUSDT|1w": {
 "t": 1798505943.3097432,
-"z": false
+"z": true
 },
 "cripto:OKBUSDT|1w": {
 "t": 1798502289.0818486,
