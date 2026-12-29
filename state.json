@@ -5,7 +5,6 @@
 "tradfi:GPROUSDT": "c"
 },
 "bases": {
-"cripto:AEVOUSDT|1w": "b",
 "cripto:DODOXUSDT|1d": "b",
 "cripto:EDENUSDT|1d": "b",
 "cripto:LISTAUSDT|1w": "a",
@@ -16,17 +15,13 @@
 "bases_iniciado": true,
 "bases_regra": "abertura do dia",
 "entradas": {
-"cripto:AEVOUSDT|1w": {
-"t": 0,
-"z": false
-},
 "cripto:DODOXUSDT|1d": {
 "t": 0,
 "z": false
 },
 "cripto:EDENUSDT|1d": {
 "t": 1798531403.0580628,
-"z": true
+"z": false
 },
 "cripto:OKBUSDT|1w": {
 "t": 0,
