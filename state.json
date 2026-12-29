@@ -2,12 +2,11 @@
 "alertas": {
 "cripto:HOMEUSDT": "c",
 "cripto:MAGMAUSDT": "c",
-"tradfi:ANDURILUSDT": "c"
+"tradfi:ANDURILUSDT": "c",
+"tradfi:GPROUSDT": "c"
 },
 "bases": {
 "cripto:AEVOUSDT|1w": "b",
-"cripto:AKEUSDT|1d": "b",
-"cripto:CHILLGUYUSDT|1d": "b",
 "cripto:DUSKUSDT|1d": "b",
 "cripto:KMNOUSDT|1w": "b",
 "cripto:LISTAUSDT|1w": "a",
@@ -20,13 +19,21 @@
 "cripto:CHILLGUYUSDT|1d": {
 "t": 1798514181.081051,
 "z": false
-},
-"cripto:LISTAUSDT|1w": {
-"t": 0,
-"z": false
 }
 },
 "historico": [
+{
+"e": "c",
+"m": "TradFi",
+"n": "GPRO",
+"r": [
+80.0,
+69.9,
+59.9,
+45.5
+],
+"t": "2026-12-29T00:37-03:00"
+},
 {
 "e": "eb",
 "m": "Cripto",
@@ -3716,18 +3723,6 @@
 38.3,
 19.2,
 22.8
-],
-"t": "2026-12-21T14:11-03:00"
-},
-{
-"e": "maxv",
-"m": "Cripto",
-"n": "ZETA",
-"r": [
-18.6,
-15.5,
-20.9,
-15.9
 ],
 "t": "2026-12-21T14:11-03:00"
 }
