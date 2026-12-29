@@ -8,7 +8,6 @@
 "cripto:AEVOUSDT|1w": "b",
 "cripto:BBUSDT|1d": "b",
 "cripto:DODOXUSDT|1d": "b",
-"cripto:EDENUSDT|1d": "b",
 "cripto:LISTAUSDT|1w": "a",
 "cripto:OKBUSDT|1w": "b",
 "cripto:STBLUSDT|1d": "b",
@@ -24,7 +23,7 @@
 },
 "cripto:BBUSDT|1d": {
 "t": 1798538007.554239,
-"z": true
+"z": false
 },
 "cripto:DODOXUSDT|1d": {
 "t": 1798535340.837124,
@@ -40,7 +39,7 @@
 },
 "cripto:ZEREBROUSDT|1d": {
 "t": 1798535340.837124,
-"z": true
+"z": false
 }
 },
 "historico": [
