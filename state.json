@@ -1,6 +1,5 @@
 {
 "alertas": {
-"cripto:HOMEUSDT": "c",
 "cripto:MAGMAUSDT": "maxc",
 "tradfi:ANDURILUSDT": "c",
 "tradfi:GPROUSDT": "c"
@@ -11,7 +10,6 @@
 "cripto:DODOXUSDT|1d": "b",
 "cripto:FIGHTUSDT|1d": "b",
 "cripto:LISTAUSDT|1w": "a",
-"cripto:OKBUSDT|1w": "b",
 "cripto:STBLUSDT|1d": "b",
 "cripto:YBUSDT|1d": "b"
 },
@@ -28,7 +26,7 @@
 },
 "cripto:FIGHTUSDT|1d": {
 "t": 1798541013.448547,
-"z": true
+"z": false
 }
 },
 "historico": [
