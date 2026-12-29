@@ -20,7 +20,7 @@
 "entradas": {
 "cripto:1000RATSUSDT|1w": {
 "t": 1798528715.8070881,
-"z": false
+"z": true
 },
 "cripto:AEVOUSDT|1w": {
 "t": 0,
