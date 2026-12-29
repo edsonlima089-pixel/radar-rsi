@@ -1,13 +1,14 @@
 {
 "alertas": {
+"cripto:BANKUSDT": "c",
 "cripto:MAGMAUSDT": "c",
+"cripto:TXUSDT": "maxv",
 "tradfi:ANDURILUSDT": "c",
 "tradfi:GPROUSDT": "c"
 },
 "bases": {
 "cripto:1000RATSUSDT|1w": "b",
 "cripto:AEVOUSDT|1w": "b",
-"cripto:AKEUSDT|1d": "b",
 "cripto:KMNOUSDT|1w": "b",
 "cripto:LISTAUSDT|1w": "a",
 "cripto:MUSDT|1d": "b",
@@ -23,10 +24,6 @@
 },
 "cripto:AEVOUSDT|1w": {
 "t": 1798523890.3196683,
-"z": false
-},
-"cripto:AKEUSDT|1d": {
-"t": 0,
 "z": false
 },
 "cripto:KMNOUSDT|1w": {
@@ -47,6 +44,30 @@
 }
 },
 "historico": [
+{
+"e": "c",
+"m": "Cripto",
+"n": "BANK",
+"r": [
+80.4,
+91.5,
+76.6,
+63.4
+],
+"t": "2026-12-29T04:28-03:00"
+},
+{
+"e": "maxv",
+"m": "Cripto",
+"n": "TX",
+"r": [
+19.6,
+9.1,
+5.5,
+6.6
+],
+"t": "2026-12-29T04:28-03:00"
+},
 {
 "e": "bb",
 "m": "Cripto",
@@ -3748,30 +3769,6 @@
 21.9,
 53.4,
 14.2
-],
-"t": "2026-12-21T14:11-03:00"
-},
-{
-"e": "v",
-"m": "Cripto",
-"n": "ENS",
-"r": [
-17.9,
-16.6,
-62.2,
-10.8
-],
-"t": "2026-12-21T14:11-03:00"
-},
-{
-"e": "v",
-"m": "Cripto",
-"n": "DYDX",
-"r": [
-19.1,
-13.1,
-30.4,
-12.2
 ],
 "t": "2026-12-21T14:11-03:00"
 }
