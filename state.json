@@ -13,12 +13,7 @@
 },
 "bases_iniciado": true,
 "bases_regra": "abertura do dia",
-"entradas": {
-"cripto:HYPERUSDT|1w": {
-"t": 1798505943.3097432,
-"z": false
-}
-},
+"entradas": {},
 "historico": [
 {
 "e": "ta",
