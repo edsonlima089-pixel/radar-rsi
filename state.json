@@ -8,6 +8,7 @@
 "bases": {
 "cripto:AEVOUSDT|1w": "b",
 "cripto:HUMAUSDT|1w": "b",
+"cripto:METUSDT|1d": "b",
 "cripto:OKBUSDT|1w": "b",
 "cripto:QNTUSDT|1d": "b"
 },
@@ -16,7 +17,11 @@
 "entradas": {
 "cripto:AEVOUSDT|1w": {
 "t": 1798499410.2142248,
-"z": false
+"z": true
+},
+"cripto:METUSDT|1d": {
+"t": 1798502551.3249986,
+"z": true
 },
 "cripto:OKBUSDT|1w": {
 "t": 1798502289.0818486,
@@ -24,10 +29,36 @@
 },
 "cripto:QNTUSDT|1d": {
 "t": 1798502057.7578182,
-"z": false
+"z": true
 }
 },
 "historico": [
+{
+"e": "eb",
+"m": "Cripto",
+"n": "MET",
+"r": [
+45.2,
+53.6,
+70.5,
+76.9
+],
+"t": "2026-12-28T20:59-03:00",
+"x": "Base do diário · RSI 1h 70,5 + RSI 5m 77,3"
+},
+{
+"e": "bb",
+"m": "Cripto",
+"n": "MET",
+"r": [
+45.2,
+53.6,
+70.5,
+76.9
+],
+"t": "2026-12-28T20:59-03:00",
+"x": "Base do diário · RSI 1h 70,5 · -0,3% da média 12"
+},
 {
 "e": "eb",
 "m": "Cripto",
@@ -3684,30 +3715,6 @@
 8.0
 ],
 "t": "2026-12-21T14:11-03:00"
-},
-{
-"e": "maxv",
-"m": "Cripto",
-"n": "GMT",
-"r": [
-19.7,
-14.7,
-27.0,
-6.8
-],
-"t": "2026-12-21T14:11-03:00"
-},
-{
-"e": "maxv",
-"m": "Cripto",
-"n": "GALA",
-"r": [
-16.9,
-15.1,
-11.7,
-20.8
-],
-"t": "2026-12-21T14:11-03:00"
 }
 ],
 "iniciado": true,
@@ -3756,7 +3763,7 @@
 "cripto:THEUSDT": "a1798408800",
 "cripto:TOWNSUSDT": "b1798441200",
 "cripto:TRUSTUSDT": "a1798455600",
-"cripto:VTHOUSDT": "a1798416000",
+"cripto:VTHOUSDT": "a1798419600",
 "cripto:ZILUSDT": "a1798401600",
 "cripto:ZKCUSDT": "b1798444800",
 "cripto:ZKPUSDT": "b1798441200",
