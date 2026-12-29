@@ -4,8 +4,7 @@
 "cripto:CVCUSDT": "v",
 "cripto:HOMEUSDT": "maxc",
 "cripto:MAGMAUSDT": "maxc",
-"tradfi:CYPHUSDT": "c",
-"tradfi:DJTUSDT": "maxv"
+"tradfi:CYPHUSDT": "c"
 },
 "bases": {
 "cripto:BBUSDT|1d": "b",
