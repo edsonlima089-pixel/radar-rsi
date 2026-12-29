@@ -5,7 +5,7 @@
 "tradfi:GPROUSDT": "c"
 },
 "bases": {
-"cripto:AKEUSDT|1d": "b",
+"cripto:AEVOUSDT|1w": "b",
 "cripto:ICNTUSDT|1d": "b",
 "cripto:KMNOUSDT|1w": "b",
 "cripto:LISTAUSDT|1w": "a",
@@ -20,10 +20,6 @@
 "t": 1798523890.3196683,
 "z": false
 },
-"cripto:AKEUSDT|1d": {
-"t": 0,
-"z": false
-},
 "cripto:CHILLGUYUSDT|1d": {
 "t": 1798525360.6850216,
 "z": false
@@ -34,7 +30,7 @@
 },
 "cripto:KMNOUSDT|1w": {
 "t": 1798526330.0427208,
-"z": true
+"z": false
 },
 "cripto:MMTUSDT|1d": {
 "t": 1798523890.3196683,
@@ -54,6 +50,19 @@
 }
 },
 "historico": [
+{
+"e": "bb",
+"m": "Cripto",
+"n": "AEVO",
+"r": [
+63.2,
+77.9,
+64.4,
+51.3
+],
+"t": "2026-12-29T03:52-03:00",
+"x": "Base do semanal · RSI 4h 77,9 · -2,5% da média 12"
+},
 {
 "e": "eb",
 "m": "Cripto",
@@ -3762,18 +3771,6 @@
 19.1,
 65.3,
 16.3
-],
-"t": "2026-12-21T14:11-03:00"
-},
-{
-"e": "v",
-"m": "Cripto",
-"n": "CC",
-"r": [
-16.2,
-29.2,
-73.5,
-20.4
 ],
 "t": "2026-12-21T14:11-03:00"
 }
