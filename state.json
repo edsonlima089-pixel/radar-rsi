@@ -10,6 +10,7 @@
 "cripto:KMNOUSDT|1w": "b",
 "cripto:LISTAUSDT|1w": "a",
 "cripto:OKBUSDT|1w": "b",
+"cripto:SKYAIUSDT|1w": "a",
 "cripto:ZRXUSDT|1w": "b"
 },
 "bases_iniciado": true,
@@ -18,9 +19,26 @@
 "cripto:CHILLGUYUSDT|1d": {
 "t": 1798514181.081051,
 "z": false
+},
+"cripto:SKYAIUSDT|1w": {
+"t": 0,
+"z": false
 }
 },
 "historico": [
+{
+"e": "ba",
+"m": "Cripto",
+"n": "SKYAI",
+"r": [
+46.9,
+29.4,
+30.3,
+37.9
+],
+"t": "2026-12-29T01:01-03:00",
+"x": "Base do semanal · RSI 4h 29,4 · +5,7% da média 12"
+},
 {
 "e": "c",
 "m": "Cripto",
@@ -3710,18 +3728,6 @@
 80.7,
 80.6,
 7.2
-],
-"t": "2026-12-21T14:11-03:00"
-},
-{
-"e": "c",
-"m": "Cripto",
-"n": "BEAMX",
-"r": [
-89.3,
-24.3,
-50.3,
-33.4
 ],
 "t": "2026-12-21T14:11-03:00"
 }
