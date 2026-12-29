@@ -6,6 +6,7 @@
 "tradfi:GPROUSDT": "c"
 },
 "bases": {
+"cripto:1000RATSUSDT|1w": "b",
 "cripto:AEVOUSDT|1w": "b",
 "cripto:KMNOUSDT|1w": "b",
 "cripto:LISTAUSDT|1w": "a",
@@ -16,6 +17,10 @@
 "bases_iniciado": true,
 "bases_regra": "abertura do dia",
 "entradas": {
+"cripto:1000RATSUSDT|1w": {
+"t": 1798528715.8070881,
+"z": true
+},
 "cripto:AEVOUSDT|1w": {
 "t": 1798523890.3196683,
 "z": false
@@ -30,7 +35,7 @@
 },
 "cripto:MUSDT|1d": {
 "t": 1798527057.785138,
-"z": false
+"z": true
 },
 "cripto:OKBUSDT|1w": {
 "t": 0,
@@ -42,6 +47,32 @@
 }
 },
 "historico": [
+{
+"e": "eb",
+"m": "Cripto",
+"n": "1000RATS",
+"r": [
+52.6,
+71.2,
+83.9,
+88.7
+],
+"t": "2026-12-29T04:16-03:00",
+"x": "Base do semanal · RSI 4h 71,2 + RSI 5m 89,7"
+},
+{
+"e": "bb",
+"m": "Cripto",
+"n": "1000RATS",
+"r": [
+52.6,
+71.2,
+83.9,
+88.7
+],
+"t": "2026-12-29T04:16-03:00",
+"x": "Base do semanal · RSI 4h 71,2 · -13,3% da média 12"
+},
 {
 "e": "maxc",
 "m": "Cripto",
@@ -3740,30 +3771,6 @@
 17.8,
 54.2,
 11.3
-],
-"t": "2026-12-21T14:11-03:00"
-},
-{
-"e": "v",
-"m": "Cripto",
-"n": "DOOD",
-"r": [
-17.4,
-19.0,
-37.2,
-9.1
-],
-"t": "2026-12-21T14:11-03:00"
-},
-{
-"e": "v",
-"m": "Cripto",
-"n": "DOGE",
-"r": [
-14.0,
-21.0,
-57.1,
-13.0
 ],
 "t": "2026-12-21T14:11-03:00"
 }
