@@ -1,6 +1,5 @@
 {
 "alertas": {
-"cripto:HOMEUSDT": "c",
 "cripto:MAGMAUSDT": "c",
 "tradfi:ANDURILUSDT": "c",
 "tradfi:GPROUSDT": "c"
@@ -14,7 +13,6 @@
 "cripto:OKBUSDT|1w": "b",
 "cripto:STBLUSDT|1d": "b",
 "cripto:YBUSDT|1d": "b",
-"cripto:ZAMAUSDT|1d": "b",
 "cripto:ZEREBROUSDT|1d": "b"
 },
 "bases_iniciado": true,
