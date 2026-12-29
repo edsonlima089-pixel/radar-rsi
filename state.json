@@ -6,7 +6,6 @@
 "tradfi:GPROUSDT": "c"
 },
 "bases": {
-"cripto:ICNTUSDT|1d": "b",
 "cripto:KMNOUSDT|1w": "b",
 "cripto:LISTAUSDT|1w": "a",
 "cripto:OKBUSDT|1w": "b",
