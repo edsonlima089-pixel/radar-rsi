@@ -28,7 +28,7 @@
 },
 "cripto:DODOXUSDT|1d": {
 "t": 1798535340.837124,
-"z": false
+"z": true
 },
 "cripto:EDENUSDT|1d": {
 "t": 0,
@@ -40,10 +40,6 @@
 },
 "cripto:STBLUSDT|1d": {
 "t": 1798536329.3822303,
-"z": true
-},
-"cripto:ZAMAUSDT|1d": {
-"t": 1798534117.5582333,
 "z": false
 },
 "cripto:ZEREBROUSDT|1d": {
