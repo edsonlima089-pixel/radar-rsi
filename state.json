@@ -5,7 +5,6 @@
 "tradfi:GPROUSDT": "c"
 },
 "bases": {
-"cripto:AEVOUSDT|1w": "b",
 "cripto:BBUSDT|1d": "b",
 "cripto:EDENUSDT|1d": "b",
 "cripto:FIGHTUSDT|1d": "b",
@@ -46,11 +45,24 @@
 "z": false
 },
 "cripto:YBUSDT|1d": {
-"t": 1798544682.904223,
-"z": false
+"t": 1798550063.5366287,
+"z": true
 }
 },
 "historico": [
+{
+"e": "eb",
+"m": "Cripto",
+"n": "YB",
+"r": [
+45.2,
+63.2,
+79.7,
+75.1
+],
+"t": "2026-12-29T10:11-03:00",
+"x": "Base do diário · RSI 1h 79,7 + RSI 5m 71,9"
+},
 {
 "e": "bb",
 "m": "Cripto",
@@ -3807,18 +3819,6 @@
 22.2,
 31.7,
 11.3
-],
-"t": "2026-12-21T14:11-03:00"
-},
-{
-"e": "v",
-"m": "Cripto",
-"n": "WAXP",
-"r": [
-15.1,
-21.7,
-35.2,
-11.9
 ],
 "t": "2026-12-21T14:11-03:00"
 }
