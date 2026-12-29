@@ -2,7 +2,8 @@
 "alertas": {
 "cripto:HOMEUSDT": "c",
 "cripto:MAGMAUSDT": "c",
-"tradfi:ANDURILUSDT": "c"
+"tradfi:ANDURILUSDT": "c",
+"tradfi:GPROUSDT": "c"
 },
 "bases": {
 "cripto:AEVOUSDT|1w": "b",
@@ -25,6 +26,18 @@
 }
 },
 "historico": [
+{
+"e": "c",
+"m": "TradFi",
+"n": "GPRO",
+"r": [
+80.0,
+69.7,
+59.7,
+45.9
+],
+"t": "2026-12-29T01:10-03:00"
+},
 {
 "e": "ba",
 "m": "Cripto",
@@ -3715,18 +3728,6 @@
 99.2,
 42.3,
 21.4
-],
-"t": "2026-12-21T14:11-03:00"
-},
-{
-"e": "c",
-"m": "Cripto",
-"n": "DODOX",
-"r": [
-83.1,
-80.7,
-80.6,
-7.2
 ],
 "t": "2026-12-21T14:11-03:00"
 }
