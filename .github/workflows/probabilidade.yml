@@ -1,0 +1,24 @@
+name: Estudo de probabilidade vela a vela (sem Telegram)
+
+on:
+  workflow_dispatch:
+    inputs:
+      moedas:
+        description: "Quantas criptos testar (as de maior volume)"
+        default: "120"
+
+permissions:
+  contents: read
+
+jobs:
+  probabilidade:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt scikit-learn
+      - name: Calcular as probabilidades
+        run: python probabilidade.py ${{ github.event.inputs.moedas }}
