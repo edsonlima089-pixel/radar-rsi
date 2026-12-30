@@ -7,6 +7,7 @@
 "cripto:MAGMAUSDT": "maxc",
 "cripto:TXUSDT": "maxv",
 "tradfi:CYPHUSDT": "maxc",
+"tradfi:DJTUSDT": "v",
 "tradfi:FTNTUSDT": "maxc",
 "tradfi:NECUSDT": "maxc"
 },
@@ -4493,6 +4494,18 @@
 "m": "TradFi",
 "n": "DJT",
 "r": [
+19.8,
+24.0,
+39.5,
+35.6
+],
+"t": "2026-12-30T11:27-03:00"
+},
+{
+"e": "v",
+"m": "TradFi",
+"n": "DJT",
+"r": [
 20.0,
 25.4,
 44.1,
@@ -8248,19 +8261,6 @@
 ],
 "t": "2026-12-28T08:25-03:00",
 "x": "1h -7,4% em 13h, volume 16,9x · 5m RSI 71,9 (1ª sobrecompra) · base 0,00283"
-},
-{
-"e": "tb",
-"m": "Cripto",
-"n": "PYTH",
-"r": [
-35.0,
-27.9,
-29.1,
-51.7
-],
-"t": "2026-12-28T08:25-03:00",
-"x": "1h -10,4% em 13h, volume 222,1x · 5m RSI 71,3 (1ª sobrecompra) · base 0,04027"
 }
 ],
 "iniciado": true,
