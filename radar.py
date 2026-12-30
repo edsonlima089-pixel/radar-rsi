@@ -548,11 +548,12 @@ def main():
     maximos = [x for x in disparar if x["estado"].startswith("max")]
     normais = [x for x in disparar if not x["estado"].startswith("max")]
     enviados = []
+    rsi_tg = C("telegram_alertas_rsi", True)
     for x in maximos:
-        if send(card(x), True):
+        if not rsi_tg or send(card(x), True):
             novos[x["id"]] = x["estado"]
             enviados.append(x)
-    if normais and C("telegram_alertas_normais", True):
+    if normais and rsi_tg and C("telegram_alertas_normais", True):
         site = C("endereco_do_site", "")
         for kind in ("c", "v"):
             grupo = [x for x in normais if x["estado"] == kind]
@@ -584,6 +585,14 @@ def main():
         except Exception as e:  # noqa: BLE001
             erros.append(f"Confluência: {str(e)[:150]}")
             print("Confluência falhou:", repr(e))
+    # alertas de rompimento de cunha (criptos da WEEX)
+    if C("cunha_alertas", False) and fonte_ok == "weex":
+        try:
+            import alerta_cunha as AK
+            AK.rodar(st, wx, send, md_conf)
+        except Exception as e:  # noqa: BLE001
+            erros.append(f"Cunha: {str(e)[:150]}")
+            print("Cunha falhou:", repr(e))
 
     # resumo diário
     hora = C("resumo_diario_hora", 9)
@@ -597,9 +606,15 @@ def main():
                 txt += f"\n{TITULO[kind]} ({len(g)})\n" + "\n".join(linha_curta(x) for x in g[:40]) + "\n"
         if not em:
             txt += "\nNenhum ativo nas zonas de alerta agora."
+        if not C("telegram_alertas_rsi", True):
+            txt = f"Resumo dos alertas · {agora:%d/%m %H:%M}"
         try:
-            import alerta_confluencia as AC
-            txt += AC.resumo(st)
+            if C("confluencia_alertas", True):
+                import alerta_confluencia as AC
+                txt += AC.resumo(st)
+            if C("cunha_alertas", False):
+                import alerta_cunha as AK
+                txt += AK.resumo(st) or "\nAlertas de cunha: nenhum sinal encerrado ainda."
         except Exception:  # noqa: BLE001
             pass
         if C("endereco_do_site", ""):
