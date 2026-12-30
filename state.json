@@ -4119,7 +4119,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798642500
+"visto": 1798642800
 },
 {
 "acerto": 0,
@@ -4148,7 +4148,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 0,
-"visto": 1798642500
+"visto": 1798642800
 },
 {
 "acerto": 0,
@@ -4177,7 +4177,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 0,
-"visto": 1798642500
+"visto": 1798642800
 },
 {
 "acerto": 0,
@@ -4206,7 +4206,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 0,
-"visto": 1798642500
+"visto": 1798642800
 },
 {
 "acerto": 0,
@@ -4235,7 +4235,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 0,
-"visto": 1798642500
+"visto": 1798642800
 },
 {
 "acerto": 0,
@@ -4264,7 +4264,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 0,
-"visto": 1798642500
+"visto": 1798642800
 },
 {
 "acerto": 0,
@@ -4293,7 +4293,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798642500
+"visto": 1798642800
 },
 {
 "acerto": 0,
@@ -4322,7 +4322,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798642500
+"visto": 1798642800
 },
 {
 "acerto": 0,
@@ -4351,7 +4351,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798642500
+"visto": 1798642800
 },
 {
 "acerto": 0,
@@ -4380,7 +4380,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798642500
+"visto": 1798642800
 },
 {
 "acerto": 0,
@@ -4409,7 +4409,36 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798642500
+"visto": 1798642800
+},
+{
+"acerto": 0,
+"casas": 6,
+"combo": "Exaustão · venda depois do pavio (1h)",
+"conf": "Pavio grande no topo depois de subida forte · vela seguinte não passou o pavio e fechou vermelha, perto da mínima",
+"entrada": 0.02131,
+"lado": "b",
+"n": 1,
+"nome": "CHIP",
+"nomes_takes": [
+"1R",
+"1,5R",
+"2R"
+],
+"stop": 0.022074615549044635,
+"stop0": 0.022074615549044635,
+"sym": "CHIPUSDT",
+"t": 1798642954,
+"takes": [
+0.020545384450955363,
+0.020163076676433044,
+0.019780768901910727
+],
+"teste": "No teste (18 meses): correção de 38,2% em 67% das vezes (sorteio 60%) · ganho médio pequeno",
+"tf": "1h",
+"titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
+"tp": 0,
+"visto": 1798642800
 }
 ],
 "avisado": true,
@@ -4454,7 +4483,7 @@
 }
 ],
 "ult": {
-"1h": 1798635600,
+"1h": 1798639200,
 "4h": 1798617600
 }
 },
