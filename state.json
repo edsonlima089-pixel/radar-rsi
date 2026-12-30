@@ -3,6 +3,7 @@
 "cripto:BANANAUSDT": "maxc",
 "cripto:BANUSDT": "c",
 "cripto:HOMEUSDT": "c",
+"cripto:JSTUSDT": "c",
 "cripto:MAGMAUSDT": "maxc",
 "cripto:TXUSDT": "maxv",
 "tradfi:CYPHUSDT": "maxc",
@@ -4118,7 +4119,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798638900
+"visto": 1798639200
 },
 {
 "acerto": 0,
@@ -4147,7 +4148,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 0,
-"visto": 1798638900
+"visto": 1798639200
 },
 {
 "acerto": 0,
@@ -4176,7 +4177,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 0,
-"visto": 1798638900
+"visto": 1798639200
 },
 {
 "acerto": 0,
@@ -4205,7 +4206,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 0,
-"visto": 1798638900
+"visto": 1798639200
 },
 {
 "acerto": 0,
@@ -4234,7 +4235,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 0,
-"visto": 1798638900
+"visto": 1798639200
 },
 {
 "acerto": 0,
@@ -4263,7 +4264,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 0,
-"visto": 1798638900
+"visto": 1798639200
 },
 {
 "acerto": 0,
@@ -4292,7 +4293,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798638900
+"visto": 1798639200
 },
 {
 "acerto": 0,
@@ -4321,7 +4322,94 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798638900
+"visto": 1798639200
+},
+{
+"acerto": 0,
+"casas": 6,
+"combo": "Exaustão · venda depois do pavio (1h)",
+"conf": "Pavio grande no topo depois de subida forte · vela seguinte não passou o pavio e fechou vermelha, perto da mínima",
+"entrada": 0.06931,
+"lado": "b",
+"n": 1,
+"nome": "IO",
+"nomes_takes": [
+"1R",
+"1,5R",
+"2R"
+],
+"stop": 0.07067986230341174,
+"stop0": 0.07067986230341174,
+"sym": "IOUSDT",
+"t": 1798639294,
+"takes": [
+0.06794013769658826,
+0.06725520654488239,
+0.06657027539317652
+],
+"teste": "No teste (18 meses): correção de 38,2% em 67% das vezes (sorteio 60%) · ganho médio pequeno",
+"tf": "1h",
+"titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
+"tp": 0,
+"visto": 1798639200
+},
+{
+"acerto": 0,
+"casas": 6,
+"combo": "Exaustão · venda depois do pavio (1h)",
+"conf": "Pavio grande no topo depois de subida forte · vela seguinte não passou o pavio e fechou vermelha, perto da mínima",
+"entrada": 0.0293,
+"lado": "b",
+"n": 1,
+"nome": "NEWT",
+"nomes_takes": [
+"1R",
+"1,5R",
+"2R"
+],
+"stop": 0.029991730604072484,
+"stop0": 0.029991730604072484,
+"sym": "NEWTUSDT",
+"t": 1798639294,
+"takes": [
+0.028608269395927515,
+0.028262404093891275,
+0.02791653879185503
+],
+"teste": "No teste (18 meses): correção de 38,2% em 67% das vezes (sorteio 60%) · ganho médio pequeno",
+"tf": "1h",
+"titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
+"tp": 0,
+"visto": 1798639200
+},
+{
+"acerto": 0,
+"casas": 5,
+"combo": "Exaustão · venda depois do pavio (1h)",
+"conf": "Pavio grande no topo depois de subida forte · vela seguinte não passou o pavio e fechou vermelha, perto da mínima",
+"entrada": 0.1717,
+"lado": "b",
+"n": 1,
+"nome": "SOMI",
+"nomes_takes": [
+"1R",
+"1,5R",
+"2R"
+],
+"stop": 0.18995468932637816,
+"stop0": 0.18995468932637816,
+"sym": "SOMIUSDT",
+"t": 1798639294,
+"takes": [
+0.15344531067362183,
+0.14431796601043273,
+0.13519062134724366
+],
+"teste": "No teste (18 meses): correção de 38,2% em 67% das vezes (sorteio 60%) · ganho médio pequeno",
+"tf": "1h",
+"titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
+"tp": 0,
+"visto": 1798639200
 }
 ],
 "avisado": true,
@@ -4366,7 +4454,7 @@
 }
 ],
 "ult": {
-"1h": 1798632000,
+"1h": 1798635600,
 "4h": 1798617600
 }
 },
@@ -4401,6 +4489,18 @@
 }
 },
 "historico": [
+{
+"e": "c",
+"m": "Cripto",
+"n": "JST",
+"r": [
+80.1,
+82.3,
+65.1,
+51.7
+],
+"t": "2026-12-30T10:58-03:00"
+},
 {
 "e": "v",
 "m": "TradFi",
@@ -8162,18 +8262,6 @@
 78.1
 ],
 "t": "2026-12-28T08:25-03:00"
-},
-{
-"e": "maxv",
-"m": "Cripto",
-"n": "CVC",
-"r": [
-20.0,
-28.5,
-24.2,
-29.5
-],
-"t": "2026-12-28T05:36-03:00"
 }
 ],
 "iniciado": true,
