@@ -1,7 +1,6 @@
 {
 "alertas": {
 "cripto:BANANAUSDT": "maxc",
-"cripto:BANUSDT": "c",
 "cripto:HOMEUSDT": "maxc",
 "cripto:JSTUSDT": "maxc",
 "cripto:MAGMAUSDT": "maxc",
@@ -4094,7 +4093,7 @@
 "avisado": true,
 "avisado2": true,
 "ult": {
-"1h": 1798614000,
+"1h": 1798617600,
 "4h": 1798574400
 }
 },
