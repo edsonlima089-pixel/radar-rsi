@@ -2,6 +2,7 @@
 "alertas": {
 "cripto:BANANAUSDT": "maxc",
 "cripto:BANUSDT": "maxc",
+"cripto:ENJUSDT": "maxc",
 "cripto:MAGMAUSDT": "maxc",
 "cripto:TXUSDT": "maxv",
 "tradfi:ANDURILUSDT": "c",
@@ -4929,6 +4930,18 @@
 },
 "historico": [
 {
+"e": "maxc",
+"m": "Cripto",
+"n": "ENJ",
+"r": [
+81.5,
+91.6,
+96.8,
+79.4
+],
+"t": "2026-12-30T18:42-03:00"
+},
+{
 "e": "c",
 "m": "Cripto",
 "n": "HOME",
@@ -8672,18 +8685,6 @@
 ],
 "t": "2026-12-28T09:35-03:00",
 "x": "Base do semanal · RSI 4h 71,4 · -79,0% da média 12"
-},
-{
-"e": "maxc",
-"m": "TradFi",
-"n": "GPRO",
-"r": [
-80.5,
-79.2,
-75.0,
-70.8
-],
-"t": "2026-12-28T09:07-03:00"
 }
 ],
 "iniciado": true,
