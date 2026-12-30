@@ -4,6 +4,7 @@
 "cripto:BANUSDT": "c",
 "cripto:COWUSDT": "maxc",
 "cripto:HOMEUSDT": "c",
+"cripto:JSTUSDT": "c",
 "cripto:MAGMAUSDT": "maxc",
 "cripto:TXUSDT": "maxv",
 "tradfi:CYPHUSDT": "maxc",
@@ -4118,7 +4119,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798635600
+"visto": 1798635900
 },
 {
 "acerto": 0,
@@ -4147,7 +4148,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 0,
-"visto": 1798635600
+"visto": 1798635900
 },
 {
 "acerto": 0,
@@ -4176,7 +4177,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 0,
-"visto": 1798635600
+"visto": 1798635900
 },
 {
 "acerto": 0,
@@ -4205,7 +4206,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 0,
-"visto": 1798635600
+"visto": 1798635900
 },
 {
 "acerto": 0,
@@ -4234,7 +4235,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 0,
-"visto": 1798635600
+"visto": 1798635900
 },
 {
 "acerto": 0,
@@ -4263,7 +4264,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 0,
-"visto": 1798635600
+"visto": 1798635900
 },
 {
 "acerto": 0,
@@ -4292,7 +4293,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798635600
+"visto": 1798635900
 },
 {
 "acerto": 0,
@@ -4321,7 +4322,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798635600
+"visto": 1798635900
 },
 {
 "acerto": 0,
@@ -4350,7 +4351,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798635600
+"visto": 1798635900
 }
 ],
 "avisado": true,
@@ -4396,6 +4397,18 @@
 }
 },
 "historico": [
+{
+"e": "c",
+"m": "Cripto",
+"n": "JST",
+"r": [
+80.2,
+82.5,
+65.6,
+51.7
+],
+"t": "2026-12-30T10:07-03:00"
+},
 {
 "e": "c",
 "m": "Cripto",
@@ -8157,18 +8170,6 @@
 63.2
 ],
 "t": "2026-12-28T03:30-03:00"
-},
-{
-"e": "c",
-"m": "TradFi",
-"n": "ANDURIL",
-"r": [
-80.3,
-62.3,
-53.4,
-58.0
-],
-"t": "2026-12-28T01:24-03:00"
 }
 ],
 "iniciado": true,
