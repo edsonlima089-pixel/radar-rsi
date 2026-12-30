@@ -6,6 +6,7 @@
 "cripto:MAGMAUSDT": "maxc",
 "cripto:TXUSDT": "maxv",
 "tradfi:ANDURILUSDT": "c",
+"tradfi:CSCOUSDT": "c",
 "tradfi:CYPHUSDT": "maxc",
 "tradfi:DJTUSDT": "maxv",
 "tradfi:FTNTUSDT": "maxc",
@@ -4522,6 +4523,18 @@
 {
 "e": "c",
 "m": "TradFi",
+"n": "CSCO",
+"r": [
+80.1,
+80.6,
+76.7,
+63.0
+],
+"t": "2026-12-30T12:12-03:00"
+},
+{
+"e": "c",
+"m": "TradFi",
 "n": "ANDURIL",
 "r": [
 85.2,
@@ -8273,19 +8286,6 @@
 ],
 "t": "2026-12-28T08:25-03:00",
 "x": "1h -5,8% em 11h, volume 2,3x · 5m RSI 73,0 (1ª sobrecompra) · base 0,003565"
-},
-{
-"e": "ta",
-"m": "TradFi",
-"n": "BRKB",
-"r": [
-64.8,
-63.6,
-52.7,
-40.3
-],
-"t": "2026-12-28T08:25-03:00",
-"x": "1h +0,9% em 7h, volume 2,4x · 5m RSI 21,1 (1ª sobrevenda) · base 586,82"
 }
 ],
 "iniciado": true,
