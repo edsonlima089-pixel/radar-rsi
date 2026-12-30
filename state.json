@@ -2,7 +2,7 @@
 "alertas": {
 "cripto:BANANAUSDT": "maxc",
 "cripto:BANUSDT": "maxc",
-"cripto:HOMEUSDT": "c",
+"cripto:ENJUSDT": "maxc",
 "cripto:MAGMAUSDT": "maxc",
 "cripto:TXUSDT": "maxv",
 "tradfi:ANDURILUSDT": "c",
@@ -4930,6 +4930,18 @@
 },
 "historico": [
 {
+"e": "maxc",
+"m": "Cripto",
+"n": "ENJ",
+"r": [
+80.6,
+90.9,
+96.5,
+81.2
+],
+"t": "2026-12-30T18:22-03:00"
+},
+{
 "e": "v",
 "m": "Cripto",
 "n": "CVC",
@@ -8674,19 +8686,6 @@
 ],
 "t": "2026-12-28T08:53-03:00",
 "x": "1h +1,8% em 7h, volume 2,7x · 5m RSI 28,3 (1ª sobrevenda) · base 124,19"
-},
-{
-"e": "tb",
-"m": "TradFi",
-"n": "IGV",
-"r": [
-56.5,
-37.6,
-36.4,
-54.7
-],
-"t": "2026-12-28T08:39-03:00",
-"x": "1h -2,5% em 8h, volume 3,5x · 5m RSI 72,5 (1ª sobrecompra) · base 104,97"
 }
 ],
 "iniciado": true,
