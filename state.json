@@ -1,6 +1,7 @@
 {
 "alertas": {
 "cripto:BANANAUSDT": "maxc",
+"cripto:BANUSDT": "c",
 "cripto:HOMEUSDT": "maxc",
 "cripto:MAGMAUSDT": "maxc",
 "cripto:TXUSDT": "maxv",
@@ -4127,6 +4128,18 @@
 },
 "historico": [
 {
+"e": "c",
+"m": "Cripto",
+"n": "BAN",
+"r": [
+80.3,
+89.2,
+67.4,
+62.2
+],
+"t": "2026-12-30T04:46-03:00"
+},
+{
 "e": "maxv",
 "m": "Cripto",
 "n": "TX",
@@ -7887,18 +7900,6 @@
 55.1
 ],
 "t": "2026-12-25T15:52-03:00"
-},
-{
-"e": "c",
-"m": "Cripto",
-"n": "BIRB",
-"r": [
-80.2,
-68.2,
-59.9,
-52.2
-],
-"t": "2026-12-25T15:24-03:00"
 }
 ],
 "iniciado": true,
