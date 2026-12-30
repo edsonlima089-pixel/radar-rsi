@@ -50,6 +50,19 @@ REGRAS += [
      "conf": "BTC abaixo da média de 50 dias · moeda abaixo da média de 50 dias · MACD negativo",
      "teste": "No teste (18 meses, BTC em baixa): Take 1 57% (56–57% por período) · Take 3 29%", "rs": (1.0, 2.0, 3.0)},
 ]
+# 2 compras para o BTC em ALTA (teste de 18 meses só com BTC acima da EMA 50 do diário; 163 firmes × 90 por sorte):
+REGRAS += [
+    {"id": "tri_asc_compra", "tf": "1h", "fam": "figuras", "fig": "Triângulo ascendente · toque na linha", "lado": "a",
+     "btc_up": True, "filtros": ("rsi55", "forca"), "alvo_tec": "linha de cima", "rs": (1.5, 2.0),
+     "titulo": "COMPRA NO SUPORTE DO TRIÂNGULO ASCENDENTE · 1h",
+     "conf": "BTC acima da média de 50 dias · RSI acima de 55 · vela de força no toque",
+     "teste": "No teste (18 meses, BTC em alta): linha de cima 61% (sorteio 33%) · 2R 42% (sorteio 29%)"},
+    {"id": "tri_desc_romp", "tf": "4h", "fam": "figuras", "fig": "Triângulo descendente · rompimento", "lado": "a",
+     "btc_up": True, "filtros": ("adx25",), "rs": (1.0, 1.5, 2.0),
+     "titulo": "TRIÂNGULO DESCENDENTE ROMPENDO PARA CIMA · 4h",
+     "conf": "BTC acima da média de 50 dias · ADX acima de 25",
+     "teste": "No teste (18 meses, BTC em alta): Take 1 62% (53–71% por semestre; sorteio 47%) · poucas operações"},
+]
 # Experimentais (pedido do Edson; no teste geral a exaustão empatou com o acaso — estas são as 2 melhores versões):
 REGRAS += [
     {"id": "exaustao_venda", "tf": "1h", "fam": "exaustao", "fig": "Exaustão · venda depois do pavio (1h)", "lado": "b",
@@ -237,6 +250,13 @@ def rodar(st, wx, send, md):
                 "Take 1 57% (bem estável), Take 3 29%.\n"
                 "Agora são 4 vendas no 4h com o BTC em baixa. Se o mercado todo cair junto, chegam até 8 alertas por vez.", True):
             cf["avisado5"] = True
+    if not cf.get("avisado6"):
+        if send("Teste com o BTC em ALTA pronto (18 meses, 81 moedas): aqui as estratégias ganharam do sorteio com folga "
+                "(163 combinações firmes contra 90 por sorte). Entram 2 COMPRAS, que só valem com o BTC acima da média de 50 dias:\n"
+                "• Triângulo ascendente (1h): toque no suporte com RSI acima de 55 e vela de força — alvo na linha de cima acertou 61% (sorteio 33%).\n"
+                "• Triângulo descendente (4h) rompendo para cima com ADX acima de 25 — Take 1 62% (sorteio 47%), poucas operações e stop largo.\n"
+                "A compra na cunha de alta (1h) continua. Com o BTC em baixa, como hoje, essas compras ficam paradas.", True):
+            cf["avisado6"] = True
     if not cf.get("avisado4"):
         if send("Alertas de EXAUSTÃO ligados em modo EXPERIMENTAL (valem com o BTC em alta ou em baixa):\n"
                 "• Venda no 1h: pavio grande no topo depois de subida forte; a vela seguinte não passa o pavio e fecha vermelha "
@@ -334,13 +354,20 @@ def rodar(st, wx, send, md):
             # 2 velas de enchimento no fim, para o detector olhar até a última vela fechada
             o2, h2, l2, c2 = (np.r_[x, c[-1], c[-1]] for x in (o, h, l, c))
             a2 = np.r_[atr, atr[-1], atr[-1]]
-            achou = None
+            achou = alvo_fig = None
             if r["fam"] == "figuras":
-                if not K.adx(h, l, c)[ult] > 25:
+                fs = r.get("filtros", ("adx25",))
+                if "adx25" in fs and not K.adx(h, l, c)[ult] > 25:
+                    return None
+                if "rsi55" in fs and not s * (F.rsi(c)[ult] - 50) > 5:
+                    return None
+                forca_v = (c[ult] - l[ult]) / (h[ult] - l[ult])
+                if "forca" in fs and not (forca_v > 0.67 if s == 1 else forca_v < 0.33):
                     return None
                 for (lado, i, ent, stp, tg, nm, stn, rz) in F.figuras(o2, h2, l2, c2, a2, F.rsi(c2)):
                     if i == ult and lado == r["lado"] and nm == r["fig"]:
                         achou = stp
+                        alvo_fig = tg
             else:
                 macd = C.ema(c, 12) - C.ema(c, 26)
                 mh = macd - C.ema(macd, 9)
@@ -350,13 +377,20 @@ def rodar(st, wx, send, md):
                 achou = fib_ultima(h, l, c, atr, s, ult)
             if achou is None:
                 return None
-            stp, alvo_alt = achou, None
+            stp, alvo_alt = achou, (alvo_fig if r.get("alvo_tec") else None)
         if s * (entrada - stp) <= 0:
             return None
         dist = s * (entrada - stp)
         if not (0.2 * atr[ult] <= dist <= 6 * atr[ult]):
             return None
-        if r["fam"] == "exaustao" and s == -1:
+        if r.get("alvo_tec") and alvo_alt is not None:
+            cand = [(float(entrada + s * k * dist), f"{k:g}R") for k in r["rs"]]
+            if s * (alvo_alt - entrada) > 0.5 * dist:
+                cand.append((float(alvo_alt), r["alvo_tec"]))
+            else:
+                cand.append((float(entrada + s * dist), "1R"))
+            cand.sort(key=lambda z: s * z[0])
+        elif r["fam"] == "exaustao" and s == -1:
             cand = [(float(entrada + s * 1.5 * dist), "1,5R"), (float(entrada + s * 2 * dist), "2R")]
             if s * (alvo_alt - entrada) > 0.5 * dist:
                 cand.append((alvo_alt, "correção de 38,2%"))
