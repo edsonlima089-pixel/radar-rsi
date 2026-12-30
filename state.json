@@ -4118,7 +4118,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798638600
+"visto": 1798638900
 },
 {
 "acerto": 0,
@@ -4147,7 +4147,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 0,
-"visto": 1798638600
+"visto": 1798638900
 },
 {
 "acerto": 0,
@@ -4176,7 +4176,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 0,
-"visto": 1798638600
+"visto": 1798638900
 },
 {
 "acerto": 0,
@@ -4205,7 +4205,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 0,
-"visto": 1798638600
+"visto": 1798638900
 },
 {
 "acerto": 0,
@@ -4234,7 +4234,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 0,
-"visto": 1798638600
+"visto": 1798638900
 },
 {
 "acerto": 0,
@@ -4263,7 +4263,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 0,
-"visto": 1798638600
+"visto": 1798638900
 },
 {
 "acerto": 0,
@@ -4292,36 +4292,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798638600
-},
-{
-"acerto": 0,
-"casas": 6,
-"combo": "Exaustão · venda depois do pavio (1h)",
-"conf": "Pavio grande no topo depois de subida forte · vela seguinte não passou o pavio e fechou vermelha, perto da mínima",
-"entrada": 0.06963,
-"lado": "b",
-"n": 1,
-"nome": "BERA",
-"nomes_takes": [
-"correção de 38,2%",
-"1,5R",
-"2R"
-],
-"stop": 0.07095201016166515,
-"stop0": 0.07095201016166515,
-"sym": "BERAUSDT",
-"t": 1798635647,
-"takes": [
-0.06893472,
-0.06764698475750228,
-0.0669859796766697
-],
-"teste": "No teste (18 meses): correção de 38,2% em 67% das vezes (sorteio 60%) · ganho médio pequeno",
-"tf": "1h",
-"titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
-"tp": 0,
-"visto": 1798638600
+"visto": 1798638900
 },
 {
 "acerto": 0,
@@ -4350,7 +4321,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798638600
+"visto": 1798638900
 }
 ],
 "avisado": true,
@@ -4359,7 +4330,41 @@
 "avisado4": true,
 "avisado5": true,
 "avisado6": true,
-"fechadas": [],
+"fechadas": [
+{
+"acerto": 0,
+"casas": 6,
+"combo": "Exaustão · venda depois do pavio (1h)",
+"conf": "Pavio grande no topo depois de subida forte · vela seguinte não passou o pavio e fechou vermelha, perto da mínima",
+"entrada": 0.06963,
+"fim": "Stop",
+"lado": "b",
+"n": 1,
+"nome": "BERA",
+"nomes_takes": [
+"correção de 38,2%",
+"1,5R",
+"2R"
+],
+"r": -1.06,
+"saida": 0.07095201016166515,
+"stop": 0.07095201016166515,
+"stop0": 0.07095201016166515,
+"sym": "BERAUSDT",
+"t": 1798635647,
+"takes": [
+0.06893472,
+0.06764698475750228,
+0.0669859796766697
+],
+"teste": "No teste (18 meses): correção de 38,2% em 67% das vezes (sorteio 60%) · ganho médio pequeno",
+"tf": "1h",
+"tf_fim": 1798639056,
+"titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
+"tp": 0,
+"visto": 1798638900
+}
+],
 "ult": {
 "1h": 1798632000,
 "4h": 1798617600
