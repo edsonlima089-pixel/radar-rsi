@@ -6,6 +6,7 @@
 "cripto:MAGMAUSDT": "maxc",
 "cripto:TXUSDT": "maxv",
 "tradfi:ANDURILUSDT": "c",
+"tradfi:BBXUSDT": "maxc",
 "tradfi:CSCOUSDT": "maxc",
 "tradfi:CYPHUSDT": "maxc",
 "tradfi:DJTUSDT": "maxv",
@@ -4522,6 +4523,18 @@
 "historico": [
 {
 "e": "maxc",
+"m": "TradFi",
+"n": "BBX",
+"r": [
+80.2,
+83.7,
+92.4,
+85.3
+],
+"t": "2026-12-30T12:52-03:00"
+},
+{
+"e": "maxc",
 "m": "Cripto",
 "n": "BAN",
 "r": [
@@ -8271,19 +8284,6 @@
 ],
 "t": "2026-12-28T08:25-03:00",
 "x": "1h -5,3% em 7h, volume 1,8x · 5m RSI 80,1 (1ª sobrecompra) · base 10,59"
-},
-{
-"e": "tb",
-"m": "TradFi",
-"n": "HIMS",
-"r": [
-35.7,
-29.2,
-23.9,
-46.1
-],
-"t": "2026-12-28T08:25-03:00",
-"x": "1h -4,0% em 13h, volume 2,0x · 5m RSI 70,3 (1ª sobrecompra) · base 13,35"
 }
 ],
 "iniciado": true,
