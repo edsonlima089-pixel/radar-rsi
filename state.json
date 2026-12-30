@@ -1,7 +1,6 @@
 {
 "alertas": {
 "cripto:BANANAUSDT": "c",
-"cripto:CVCUSDT": "v",
 "cripto:HOMEUSDT": "maxc",
 "cripto:MAGMAUSDT": "maxc",
 "tradfi:ANDURILUSDT": "c",
