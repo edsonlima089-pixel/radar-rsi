@@ -3,11 +3,11 @@
 "cripto:BANANAUSDT": "maxc",
 "cripto:BANUSDT": "c",
 "cripto:HOMEUSDT": "maxc",
+"cripto:JSTUSDT": "c",
 "cripto:MAGMAUSDT": "maxc",
 "cripto:TXUSDT": "maxv",
 "tradfi:ANDURILUSDT": "c",
 "tradfi:CYPHUSDT": "maxc",
-"tradfi:DJTUSDT": "v",
 "tradfi:FTNTUSDT": "maxc",
 "tradfi:NECUSDT": "maxc"
 },
@@ -4130,6 +4130,18 @@
 },
 "historico": [
 {
+"e": "c",
+"m": "Cripto",
+"n": "JST",
+"r": [
+80.1,
+84.4,
+84.8,
+61.4
+],
+"t": "2026-12-30T06:15-03:00"
+},
+{
 "e": "v",
 "m": "TradFi",
 "n": "DJT",
@@ -7890,18 +7902,6 @@
 70.1
 ],
 "t": "2026-12-26T23:12-03:00"
-},
-{
-"e": "c",
-"m": "Cripto",
-"n": "GWEI",
-"r": [
-80.9,
-75.8,
-56.4,
-55.5
-],
-"t": "2026-12-26T12:12-03:00"
 }
 ],
 "iniciado": true,
