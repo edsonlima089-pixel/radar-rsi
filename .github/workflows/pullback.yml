@@ -1,0 +1,24 @@
+name: Teste de rompimento e pullback (sem Telegram)
+
+on:
+  workflow_dispatch:
+    inputs:
+      moedas:
+        description: "Quantas criptos testar (as de maior volume)"
+        default: "60"
+
+permissions:
+  contents: read
+
+jobs:
+  pullback:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Testar pullbacks
+        run: python pullback.py ${{ github.event.inputs.moedas }}
