@@ -1,6 +1,7 @@
 {
 "alertas": {
 "cripto:BANANAUSDT": "c",
+"cripto:CVCUSDT": "v",
 "cripto:HOMEUSDT": "maxc",
 "cripto:MAGMAUSDT": "maxc",
 "tradfi:ANDURILUSDT": "c",
@@ -4126,6 +4127,18 @@
 },
 "historico": [
 {
+"e": "v",
+"m": "Cripto",
+"n": "CVC",
+"r": [
+20.0,
+38.1,
+42.9,
+45.7
+],
+"t": "2026-12-30T01:09-03:00"
+},
+{
 "e": "c",
 "m": "Cripto",
 "n": "BANANA",
@@ -7886,18 +7899,6 @@
 47.1
 ],
 "t": "2026-12-25T12:07-03:00"
-},
-{
-"e": "c",
-"m": "TradFi",
-"n": "ANDURIL",
-"r": [
-80.2,
-74.5,
-55.4,
-44.6
-],
-"t": "2026-12-25T11:39-03:00"
 }
 ],
 "iniciado": true,
