@@ -4,6 +4,7 @@
 "cripto:HOMEUSDT": "maxc",
 "cripto:JSTUSDT": "maxc",
 "cripto:MAGMAUSDT": "maxc",
+"cripto:REDUSDT": "maxc",
 "cripto:TXUSDT": "maxv",
 "tradfi:ANDURILUSDT": "c",
 "tradfi:CYPHUSDT": "maxc",
@@ -4133,6 +4134,18 @@
 "m": "Cripto",
 "n": "RED",
 "r": [
+80.2,
+92.0,
+97.6,
+87.8
+],
+"t": "2026-12-30T07:56-03:00"
+},
+{
+"e": "maxc",
+"m": "Cripto",
+"n": "RED",
+"r": [
 80.1,
 92.0,
 97.6,
@@ -7889,18 +7902,6 @@
 56.0
 ],
 "t": "2026-12-27T10:40-03:00"
-},
-{
-"e": "maxc",
-"m": "Cripto",
-"n": "MAGMA",
-"r": [
-80.7,
-91.9,
-83.5,
-74.1
-],
-"t": "2026-12-27T10:25-03:00"
 }
 ],
 "iniciado": true,
