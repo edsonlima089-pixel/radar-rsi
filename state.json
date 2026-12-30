@@ -1,11 +1,13 @@
 {
 "alertas": {
 "cripto:BANANAUSDT": "maxc",
+"cripto:BANUSDT": "c",
 "cripto:HOMEUSDT": "maxc",
 "cripto:JSTUSDT": "c",
 "cripto:MAGMAUSDT": "maxc",
 "cripto:TXUSDT": "maxv",
 "tradfi:ANDURILUSDT": "c",
+"tradfi:CSCOUSDT": "maxc",
 "tradfi:CYPHUSDT": "maxc",
 "tradfi:DJTUSDT": "v",
 "tradfi:FTNTUSDT": "maxc",
@@ -4130,6 +4132,30 @@
 },
 "historico": [
 {
+"e": "c",
+"m": "Cripto",
+"n": "BAN",
+"r": [
+80.4,
+88.2,
+66.4,
+59.6
+],
+"t": "2026-12-30T06:52-03:00"
+},
+{
+"e": "maxc",
+"m": "TradFi",
+"n": "CSCO",
+"r": [
+80.1,
+80.5,
+82.4,
+83.6
+],
+"t": "2026-12-30T06:52-03:00"
+},
+{
 "e": "v",
 "m": "TradFi",
 "n": "DJT",
@@ -7878,30 +7904,6 @@
 65.6
 ],
 "t": "2026-12-27T05:31-03:00"
-},
-{
-"e": "maxc",
-"m": "TradFi",
-"n": "ANDURIL",
-"r": [
-81.1,
-74.7,
-71.6,
-70.6
-],
-"t": "2026-12-27T02:42-03:00"
-},
-{
-"e": "c",
-"m": "TradFi",
-"n": "ANDURIL",
-"r": [
-80.1,
-72.5,
-66.6,
-61.1
-],
-"t": "2026-12-27T00:36-03:00"
 }
 ],
 "iniciado": true,
