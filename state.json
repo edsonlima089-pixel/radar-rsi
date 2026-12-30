@@ -8,6 +8,7 @@
 "cripto:TXUSDT": "maxv",
 "tradfi:ANDURILUSDT": "c",
 "tradfi:CYPHUSDT": "maxc",
+"tradfi:DJTUSDT": "v",
 "tradfi:FTNTUSDT": "maxc",
 "tradfi:NECUSDT": "maxc"
 },
@@ -4131,6 +4132,18 @@
 },
 "historico": [
 {
+"e": "v",
+"m": "TradFi",
+"n": "DJT",
+"r": [
+19.9,
+24.9,
+42.0,
+39.9
+],
+"t": "2026-12-30T08:28-03:00"
+},
+{
 "e": "maxc",
 "m": "Cripto",
 "n": "RED",
@@ -7891,18 +7904,6 @@
 99.0
 ],
 "t": "2026-12-27T11:07-03:00"
-},
-{
-"e": "c",
-"m": "TradFi",
-"n": "ANDURIL",
-"r": [
-80.6,
-70.2,
-58.5,
-56.0
-],
-"t": "2026-12-27T10:40-03:00"
 }
 ],
 "iniciado": true,
