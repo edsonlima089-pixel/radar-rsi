@@ -18,13 +18,27 @@ import cruzamento as C
 import cunha_conf as K
 import figuras as F
 
-# Versão 2 (teste com 110 moedas): a venda na cunha de baixa do 4h perdeu em 2 de 4 trimestres -> desligada.
-# A compra na cunha de alta do 1h ganhou confluência: vela de força (fecha no terço de cima) no rompimento.
+# Versão 3:
+# - Mercado em ALTA (BTC acima da EMA 50 do diário): compra no rompimento para cima da cunha de alta no 1h + vela de força.
+# - Mercado em BAIXA (BTC abaixo da EMA 50 do diário): as 2 vendas mais certeiras do teste de 18 meses com BTC em baixa:
+#     A) Triângulo simétrico no 4h: preço encosta na linha de cima e fecha abaixo dela, com ADX > 25 -> venda.
+#        Stop 0,5 ATR acima da linha. Take 1 (1R) acertou 64% (61/68/64% nos 3 semestres) · acaso 56%.
+#     B) Repique até 61,8% de Fibonacci no 4h: depois de uma queda de 3+ ATR o preço sobe até 61,8% e a vela fecha
+#        abaixo dele, com preço abaixo da EMA 200 do 4h e MACD negativo -> venda. Stop acima do topo onde a queda começou.
+#        Take 1 (1R) 58% · 2R 35% · 3R 20% · acaso 50% / 29% / 14%.
 REGRAS = [
-    {"tf": "1h", "fig": "Cunha de alta (subindo) · rompe para cima", "lado": "a", "btc_up": True,
-     "titulo": "ROMPIMENTO DE CUNHA DE ALTA · 1h",
+    {"id": "cunha", "tf": "1h", "fam": "cunha", "fig": "Cunha de alta (subindo) · rompe para cima", "lado": "a", "btc_up": True,
+     "titulo": "ROMPIMENTO DE CUNHA DE ALTA · 1h", "conf": "BTC acima da média de 50 dias · vela de força no rompimento",
      "teste": "No teste (12 meses, 110 moedas): altura da cunha 56% · 2R 30% · 3R 19% de acerto"},
+    {"id": "triangulo", "tf": "4h", "fam": "figuras", "fig": "Triângulo simétrico · toque na linha", "lado": "b", "btc_up": False,
+     "titulo": "VENDA NO TOPO DO TRIÂNGULO SIMÉTRICO · 4h", "conf": "BTC abaixo da média de 50 dias · ADX acima de 25",
+     "teste": "No teste (18 meses, BTC em baixa): Take 1 acertou 64% (61–68% por semestre)", "rs": (1.0, 1.5, 2.0)},
+    {"id": "fibo", "tf": "4h", "fam": "fib", "fig": "Fibonacci 61,8% · vela fecha a favor", "stn": "abaixo do fundo do impulso",
+     "lado": "b", "btc_up": False,
+     "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h", "conf": "BTC abaixo da média de 50 dias · abaixo da EMA 200 do 4h · MACD negativo",
+     "teste": "No teste (18 meses, BTC em baixa): Take 1 58% · Take 2 35% · Take 3 20%", "rs": (1.0, 2.0, 3.0)},
 ]
+F.HZ = -2          # no ao vivo, a última vela fechada também conta (as séries ganham 2 velas de enchimento no fim)
 MAX_ALERTAS = 8
 
 
@@ -47,13 +61,54 @@ def texto(x):
     return (f"{'🔺' if x['lado'] == 'a' else '🔻'} {x['titulo']}\n{x['nome']}/USDT {lado}\n\n"
             f"Entry: {AC.fmt(x['entrada'], d)}\n\nTake: {takes}\n" + (f"({nomes})\n" if nomes else "") + f"\nStop: {AC.fmt(x['stop'], d)}\n\n"
             f"Stop a {stop_pct:.1f}% da entrada · com alavancagem acima de {alav}x a liquidação vem antes do stop\n"
-            f"BTC {'acima' if x['lado'] == 'a' else 'abaixo'} da média de 50 dias · vela de força no rompimento\n{x['teste']}\n"
+            f"{x.get('conf', '')}\n{x['teste']}\n"
             f"https://www.weex.com/pt/futures/{x['nome']}-USDT")
 
 
+def fib_ultima(h, l, c, a, s, ult):
+    """Mesma regra de figuras.fibonacci ('vela fecha a favor', stop além do início do impulso), só para a última vela.
+    Venda (s=-1): queda de 3+ ATR de um topo até um fundo (pivôs, até 60 velas); o preço volta até 61,8% sem fazer
+    novo fundo e a vela fecha abaixo do 61,8% -> venda; stop 0,1 ATR acima do topo onde a queda começou."""
+    pa, pb = (F.pivos(l, 3, False), F.pivos(h, 3, True)) if s == 1 else (F.pivos(h, 3, True), F.pivos(l, 3, False))
+    ext_a = l if s == 1 else h
+    ext_b = h if s == 1 else l
+    for tb in pb[::-1]:
+        if tb + 3 > ult:
+            continue
+        if ult - (tb + 3) >= 37:
+            break
+        ant = pa[pa < tb]
+        if not len(ant):
+            continue
+        ta = ant[-1]
+        A_, B_ = ext_a[ta], ext_b[tb]
+        imp = s * (B_ - A_)
+        if not np.isfinite(a[tb]) or imp < 3 * a[tb] or tb - ta > 60:
+            continue
+        n618 = B_ - s * 0.618 * imp
+        for j in range(tb + 3, min(ult + 1, tb + 40)):
+            if s * ((h[j] if s == 1 else l[j]) - B_) > 0:
+                break
+            if (l[j] <= n618) if s == 1 else (h[j] >= n618):
+                if j == ult and s * (c[j] - n618) > 0:
+                    return float(A_ - s * 0.1 * a[j])
+                break
+    return None
+
+
 def resumo(st):
-    t = AC.resumo({"conf": st.get("cunha", {})})
-    return t.replace("Sinais de confluência", "Alertas de cunha") if t else ""
+    cf = st.get("cunha", {})
+    f, ab = cf.get("fechadas", []), cf.get("abertas", [])
+    if not f and not ab:
+        return ""
+    txt = f"\nAlertas de entrada: {len(f)} encerrados, {len(ab)} em andamento."
+    for r in REGRAS:
+        g = [x for x in f if x.get("combo") == r["fig"]]
+        if g:
+            t1 = sum(1 for x in g if x["tp"] >= 1)
+            txt += (f"\n  {r['titulo'].title()}: {len(g)} sinais · Take 1 em {100 * t1 / len(g):.0f}% · "
+                    f"{sum(x['r'] for x in g):+.1f}R")
+    return txt
 
 
 def rodar(st, wx, send, md):
@@ -74,6 +129,13 @@ def rodar(st, wx, send, md):
                 "• Takes: altura da cunha (acerto 56% no teste), 2R (30%) e 3R (19%).\n"
                 "Com o BTC abaixo da média de 50 dias, não sai alerta — é de propósito.", True):
             cf["avisado2"] = True
+    if not cf.get("avisado3"):
+        if send("Novos alertas para o MERCADO EM BAIXA (BTC abaixo da média de 50 dias), os 2 mais certeiros do teste de 18 meses:\n"
+                "• Venda no topo do triângulo simétrico (4h), com ADX acima de 25 — Take 1 acertou 64%.\n"
+                "• Venda no repique de 61,8% de Fibonacci (4h), abaixo da EMA 200 e com MACD negativo — Take 1 58%, Take 3 20%.\n"
+                "Com o BTC acima da média de 50 dias continua valendo a compra na cunha de alta (1h). "
+                "Os alertas de 4h saem quando a vela fecha: 21h, 01h, 05h, 09h, 13h e 17h.", True):
+            cf["avisado3"] = True
     eventos = []
     AC.acompanhar(wx, cf, send, agora, eventos)
     vez = []
@@ -117,34 +179,62 @@ def rodar(st, wx, send, md):
         t, o, h, l, c, v = a_.T
         atr = C.atr(h, l, c)
         ult = len(c) - 1
-        if h[ult] <= l[ult]:
+        if h[ult] <= l[ult] or not np.isfinite(atr[ult]):
             return None
-        forca = (c[ult] - l[ult]) / (h[ult] - l[ult])
-        if (forca <= 0.67) if r["lado"] == "a" else (forca >= 0.33):     # vela de força
+        s = 1 if r["lado"] == "a" else -1
+        entrada = preco[sym]
+        if s * (entrada - c[ult]) > 0.5 * atr[ult]:          # já andou demais desde o fechamento
             return None
-        ops = K.cunhas(h, l, c, atr)
-        for (lado, i, ent, stp, lin, alt, dur, nm) in ops:
-            if i == ult and lado == r["lado"] and nm == r["fig"]:
-                s = 1 if lado == "a" else -1
-                entrada = preco[sym]
-                if s * (entrada - c[ult]) > 0.5 * atr[ult] or s * (entrada - stp) <= 0:
+        if r["fam"] == "cunha":
+            forca = (c[ult] - l[ult]) / (h[ult] - l[ult])
+            if forca <= 0.67:                                 # vela de força
+                return None
+            achou = None
+            for (lado, i, ent, stp, lin, alt, dur, nm) in K.cunhas(h, l, c, atr):
+                if i == ult and lado == r["lado"] and nm == r["fig"]:
+                    achou = (stp, float(c[ult] + s * alt))
+            if not achou:
+                return None
+            stp, alvo_alt = achou
+        else:
+            # 2 velas de enchimento no fim, para o detector olhar até a última vela fechada
+            o2, h2, l2, c2 = (np.r_[x, c[-1], c[-1]] for x in (o, h, l, c))
+            a2 = np.r_[atr, atr[-1], atr[-1]]
+            achou = None
+            if r["fam"] == "figuras":
+                if not K.adx(h, l, c)[ult] > 25:
                     return None
-                dist = s * (entrada - stp)
-                if not (0.2 * atr[ult] <= dist <= 6 * atr[ult]):
+                for (lado, i, ent, stp, tg, nm, stn, rz) in F.figuras(o2, h2, l2, c2, a2, F.rsi(c2)):
+                    if i == ult and lado == r["lado"] and nm == r["fig"]:
+                        achou = stp
+            else:
+                macd = C.ema(c, 12) - C.ema(c, 26)
+                mh = macd - C.ema(macd, 9)
+                e200 = C.ema(c, 200)
+                if not (s * (c[ult] - e200[ult]) > 0 and s * mh[ult] > 0):
                     return None
-                alvo_alt = float(c[ult] + s * alt)
-                cand = [(float(entrada + s * 2 * dist), "2R"), (float(entrada + s * 3 * dist), "3R")]
-                if s * (alvo_alt - entrada) > 0.5 * dist:
-                    cand.append((alvo_alt, "altura da cunha"))
-                else:
-                    cand.append((float(entrada + s * dist), "1R"))
-                cand.sort(key=lambda z: s * z[0])
-                takes = [z[0] for z in cand]
-                return {"sym": sym, "nome": nome.get(sym, sym[:-4]), "tf": r["tf"], "lado": lado, "t": agora,
-                        "entrada": entrada, "takes": takes, "stop": float(stp), "stop0": float(stp), "tp": 0,
-                        "casas": AC.casas(entrada), "titulo": r["titulo"], "teste": r["teste"], "nomes_takes": [z[1] for z in cand],
-                        "visto": agora - agora % 300, "n": 1, "acerto": 0, "combo": r["fig"]}
-        return None
+                achou = fib_ultima(h, l, c, atr, s, ult)
+            if achou is None:
+                return None
+            stp, alvo_alt = achou, None
+        if s * (entrada - stp) <= 0:
+            return None
+        dist = s * (entrada - stp)
+        if not (0.2 * atr[ult] <= dist <= 6 * atr[ult]):
+            return None
+        if r["fam"] == "cunha":
+            cand = [(float(entrada + s * 2 * dist), "2R"), (float(entrada + s * 3 * dist), "3R")]
+            if s * (alvo_alt - entrada) > 0.5 * dist:
+                cand.append((alvo_alt, "altura da cunha"))
+            else:
+                cand.append((float(entrada + s * dist), "1R"))
+            cand.sort(key=lambda z: s * z[0])
+        else:
+            cand = [(float(entrada + s * k * dist), f"{k:g}R") for k in r["rs"]]
+        return {"sym": sym, "nome": nome.get(sym, sym[:-4]), "tf": r["tf"], "lado": r["lado"], "t": agora,
+                "entrada": entrada, "takes": [z[0] for z in cand], "stop": float(stp), "stop0": float(stp), "tp": 0,
+                "casas": AC.casas(entrada), "titulo": r["titulo"], "teste": r["teste"], "conf": r["conf"],
+                "nomes_takes": [z[1] for z in cand], "visto": agora - agora % 300, "n": 1, "acerto": 0, "combo": r["fig"]}
 
     from concurrent.futures import ThreadPoolExecutor
     tarefas = [(s, r) for r in regras for s in syms if s not in abertos]
@@ -162,7 +252,7 @@ def rodar(st, wx, send, md):
             enviados.append(x)
     resto = novos[MAX_ALERTAS:]
     if resto:
-        send(f"Mais {len(resto)} rompimentos de cunha agora (mercado andando junto, ficam só no placar): "
+        send(f"Mais {len(resto)} sinais agora (mercado andando junto, ficam só no placar): "
              + ", ".join(f"{x['nome']} {'LONG' if x['lado'] == 'a' else 'SHORT'}" for x in resto), True)
         for x in resto:
             x["mudo"] = True
