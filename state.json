@@ -6,6 +6,7 @@
 "cripto:MAGMAUSDT": "maxc",
 "cripto:TXUSDT": "maxv",
 "tradfi:ANDURILUSDT": "c",
+"tradfi:BBXUSDT": "maxc",
 "tradfi:CSCOUSDT": "c",
 "tradfi:CYPHUSDT": "maxc",
 "tradfi:DJTUSDT": "maxv",
@@ -4121,7 +4122,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798651200
+"visto": 1798651500
 },
 {
 "acerto": 0,
@@ -4150,7 +4151,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 0,
-"visto": 1798651200
+"visto": 1798651500
 },
 {
 "acerto": 0,
@@ -4179,7 +4180,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 0,
-"visto": 1798651200
+"visto": 1798651500
 },
 {
 "acerto": 0,
@@ -4208,7 +4209,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 0,
-"visto": 1798651200
+"visto": 1798651500
 },
 {
 "acerto": 0,
@@ -4237,7 +4238,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 0,
-"visto": 1798651200
+"visto": 1798651500
 },
 {
 "acerto": 0,
@@ -4266,7 +4267,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 0,
-"visto": 1798651200
+"visto": 1798651500
 },
 {
 "acerto": 0,
@@ -4295,7 +4296,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798651200
+"visto": 1798651500
 },
 {
 "acerto": 0,
@@ -4324,7 +4325,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798651200
+"visto": 1798651500
 },
 {
 "acerto": 0,
@@ -4353,7 +4354,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 2,
-"visto": 1798651200
+"visto": 1798651500
 },
 {
 "acerto": 0,
@@ -4382,7 +4383,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798651200
+"visto": 1798651500
 },
 {
 "acerto": 0,
@@ -4411,7 +4412,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798651200
+"visto": 1798651500
 },
 {
 "acerto": 0,
@@ -4440,7 +4441,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798651200
+"visto": 1798651500
 },
 {
 "acerto": 0,
@@ -4469,7 +4470,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798651200
+"visto": 1798651500
 },
 {
 "acerto": 0,
@@ -4498,7 +4499,7 @@
 "tf": "4h",
 "titulo": "BANDEIRA DE BAIXA · REPIQUE NO 38,2% · 4h",
 "tp": 0,
-"visto": 1798651200
+"visto": 1798651500
 },
 {
 "acerto": 0,
@@ -4527,7 +4528,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798651200
+"visto": 1798651500
 },
 {
 "acerto": 0,
@@ -4556,7 +4557,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798651200
+"visto": 1798651500
 },
 {
 "acerto": 0,
@@ -4585,7 +4586,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798651200
+"visto": 1798651500
 },
 {
 "acerto": 0,
@@ -4614,7 +4615,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 0,
-"visto": 1798651200
+"visto": 1798651500
 },
 {
 "acerto": 0,
@@ -4643,7 +4644,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798651200
+"visto": 1798651500
 },
 {
 "acerto": 0,
@@ -4672,7 +4673,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798651200
+"visto": 1798651500
 },
 {
 "acerto": 0,
@@ -4701,7 +4702,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798651200
+"visto": 1798651500
 }
 ],
 "avisado": true,
@@ -4781,6 +4782,18 @@
 }
 },
 "historico": [
+{
+"e": "maxc",
+"m": "TradFi",
+"n": "BBX",
+"r": [
+80.0,
+81.4,
+82.4,
+73.8
+],
+"t": "2026-12-30T14:25-03:00"
+},
 {
 "e": "c",
 "m": "TradFi",
@@ -8530,19 +8543,6 @@
 ],
 "t": "2026-12-28T08:25-03:00",
 "x": "1h -3,1% em 13h, volume 1,7x · 5m RSI 71,9 (1ª sobrecompra) · base 504,80"
-},
-{
-"e": "tb",
-"m": "Cripto",
-"n": "KAT",
-"r": [
-43.8,
-40.1,
-40.7,
-55.6
-],
-"t": "2026-12-28T08:25-03:00",
-"x": "1h -7,8% em 10h, volume 1,7x · 5m RSI 71,9 (1ª sobrecompra) · base 0,00239"
 }
 ],
 "iniciado": true,
