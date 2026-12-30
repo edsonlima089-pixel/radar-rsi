@@ -2,7 +2,6 @@
 "alertas": {
 "cripto:BANANAUSDT": "maxc",
 "cripto:BANUSDT": "c",
-"cripto:COWUSDT": "maxc",
 "cripto:MAGMAUSDT": "maxc",
 "cripto:TXUSDT": "maxv",
 "tradfi:CYPHUSDT": "maxc",
@@ -4117,7 +4116,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798635000
+"visto": 1798635300
 },
 {
 "acerto": 0,
@@ -4146,7 +4145,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 0,
-"visto": 1798635000
+"visto": 1798635300
 },
 {
 "acerto": 0,
@@ -4175,7 +4174,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 0,
-"visto": 1798635000
+"visto": 1798635300
 },
 {
 "acerto": 0,
@@ -4204,7 +4203,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 0,
-"visto": 1798635000
+"visto": 1798635300
 },
 {
 "acerto": 0,
@@ -4233,7 +4232,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 0,
-"visto": 1798635000
+"visto": 1798635300
 },
 {
 "acerto": 0,
@@ -4262,7 +4261,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 0,
-"visto": 1798635000
+"visto": 1798635300
 }
 ],
 "avisado": true,
