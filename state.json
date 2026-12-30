@@ -9,7 +9,8 @@
 "tradfi:CYPHUSDT": "maxc",
 "tradfi:DJTUSDT": "maxv",
 "tradfi:FTNTUSDT": "maxc",
-"tradfi:NECUSDT": "maxc"
+"tradfi:NECUSDT": "maxc",
+"tradfi:RBRKUSDT": "maxc"
 },
 "bases": {
 "cripto:BBUSDT|1d": "b",
@@ -4119,7 +4120,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798641300
+"visto": 1798641600
 },
 {
 "acerto": 0,
@@ -4148,7 +4149,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 0,
-"visto": 1798641300
+"visto": 1798641600
 },
 {
 "acerto": 0,
@@ -4177,7 +4178,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 0,
-"visto": 1798641300
+"visto": 1798641600
 },
 {
 "acerto": 0,
@@ -4206,7 +4207,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 0,
-"visto": 1798641300
+"visto": 1798641600
 },
 {
 "acerto": 0,
@@ -4235,7 +4236,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 0,
-"visto": 1798641300
+"visto": 1798641600
 },
 {
 "acerto": 0,
@@ -4264,7 +4265,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 0,
-"visto": 1798641300
+"visto": 1798641600
 },
 {
 "acerto": 0,
@@ -4293,7 +4294,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798641300
+"visto": 1798641600
 },
 {
 "acerto": 0,
@@ -4322,7 +4323,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798641300
+"visto": 1798641600
 },
 {
 "acerto": 0,
@@ -4351,7 +4352,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798641300
+"visto": 1798641600
 },
 {
 "acerto": 0,
@@ -4380,7 +4381,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798641300
+"visto": 1798641600
 },
 {
 "acerto": 0,
@@ -4409,7 +4410,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798641300
+"visto": 1798641600
 }
 ],
 "avisado": true,
@@ -4489,6 +4490,18 @@
 }
 },
 "historico": [
+{
+"e": "maxc",
+"m": "TradFi",
+"n": "RBRK",
+"r": [
+80.2,
+87.5,
+76.3,
+72.9
+],
+"t": "2026-12-30T11:39-03:00"
+},
 {
 "e": "maxv",
 "m": "TradFi",
@@ -8247,19 +8260,6 @@
 ],
 "t": "2026-12-28T08:25-03:00",
 "x": "1h -6,2% em 11h, volume 3,7x · 5m RSI 75,0 (1ª sobrecompra) · base 9,39"
-},
-{
-"e": "tb",
-"m": "TradFi",
-"n": "GIGADEV",
-"r": [
-34.4,
-26.7,
-30.7,
-50.4
-],
-"t": "2026-12-28T08:25-03:00",
-"x": "1h -7,9% em 11h, volume 8,2x · 5m RSI 72,6 (1ª sobrecompra) · base 29,21"
 }
 ],
 "iniciado": true,
