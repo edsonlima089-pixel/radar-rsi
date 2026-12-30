@@ -38,6 +38,17 @@ REGRAS = [
      "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h", "conf": "BTC abaixo da média de 50 dias · abaixo da EMA 200 do 4h · MACD negativo",
      "teste": "No teste (18 meses, BTC em baixa): Take 1 58% · Take 2 35% · Take 3 20%", "rs": (1.0, 2.0, 3.0)},
 ]
+# Experimentais (pedido do Edson; no teste geral a exaustão empatou com o acaso — estas são as 2 melhores versões):
+REGRAS += [
+    {"id": "exaustao_venda", "tf": "1h", "fam": "exaustao", "fig": "Exaustão · venda depois do pavio (1h)", "lado": "b",
+     "btc_up": None, "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
+     "conf": "Pavio grande no topo depois de subida forte · vela seguinte não passou o pavio e fechou vermelha, perto da mínima",
+     "teste": "No teste (18 meses): correção de 38,2% em 67% das vezes (sorteio 60%) · ganho médio pequeno"},
+    {"id": "exaustao_compra", "tf": "4h", "fam": "exaustao", "fig": "Exaustão · compra depois do pavio (4h)", "lado": "a",
+     "btc_up": None, "titulo": "EXAUSTÃO NO FUNDO (QUEDA DE 15%+) · 4h · EXPERIMENTAL",
+     "conf": "Queda de 15%+ com pavio grande embaixo · vela seguinte não perdeu o pavio e fechou acima do corpo",
+     "teste": "No teste (18 meses): 1,5R 43% · 2R 30% · 3R 16% (sorteio 26% / 21% / 10%)", "rs": (1.5, 2.0, 3.0)},
+]
 F.HZ = -2          # no ao vivo, a última vela fechada também conta (as séries ganham 2 velas de enchimento no fim)
 MAX_ALERTAS = 8
 
@@ -96,6 +107,37 @@ def fib_ultima(h, l, c, a, s, ult):
     return None
 
 
+def exaustao_ultima(o, h, l, c, a, s, ult):
+    """Mesma regra de exaustao.exaustao: vela do clímax = penúltima fechada (i), confirmação = última (j).
+    Devolve (stop, alvo de 38,2%, posição do fechamento de j na vela, tamanho do movimento em %, corpo do clímax)."""
+    k = 12
+    i, j = ult - 1, ult
+    if i - 1 - k < 0:
+        return None
+    at = a[i]
+    if not np.isfinite(at) or h[i] <= l[i] or h[j] <= l[j]:
+        return None
+    ext = h if s == -1 else l
+    mov = -s * (c[i - 1] - c[i - 1 - k])
+    if mov < 2.5 * at:
+        return None
+    janela = ext[i - k:i + 1]
+    if (s == -1 and h[i] < janela.max()) or (s == 1 and l[i] > janela.min()):
+        return None
+    pav = (h[i] - max(o[i], c[i])) if s == -1 else (min(o[i], c[i]) - l[i])
+    if pav < 0.5 * (h[i] - l[i]) or pav < 0.8 * at:
+        return None
+    if (s == -1 and h[j] >= h[i]) or (s == 1 and l[j] <= l[i]):
+        return None
+    ini = (l if s == -1 else h)[i - k:i + 1]
+    inicio = ini.min() if s == -1 else ini.max()
+    base = c[i - 1 - k]
+    pump = -s * (ext[i] - base) / base if base > 0 else 0
+    corpo = min(o[i], c[i]) if s == -1 else max(o[i], c[i])
+    forca = (c[j] - l[j]) / (h[j] - l[j])
+    return (float(ext[i] - s * 0.1 * at), float(ext[i] + s * 0.382 * abs(ext[i] - inicio)), forca, pump, corpo)
+
+
 def resumo(st):
     cf = st.get("cunha", {})
     f, ab = cf.get("fechadas", []), cf.get("abertas", [])
@@ -136,6 +178,14 @@ def rodar(st, wx, send, md):
                 "Com o BTC acima da média de 50 dias continua valendo a compra na cunha de alta (1h). "
                 "Os alertas de 4h saem quando a vela fecha: 21h, 01h, 05h, 09h, 13h e 17h.", True):
             cf["avisado3"] = True
+    if not cf.get("avisado4"):
+        if send("Alertas de EXAUSTÃO ligados em modo EXPERIMENTAL (valem com o BTC em alta ou em baixa):\n"
+                "• Venda no 1h: pavio grande no topo depois de subida forte; a vela seguinte não passa o pavio e fecha vermelha "
+                "perto da mínima. Alvo principal: correção de 38,2% (acertou 67% no teste, mas o sorteio acertou 60%).\n"
+                "• Compra no 4h: queda de 15%+ com pavio grande embaixo; a vela seguinte fecha acima do corpo. "
+                "Takes 1,5R / 2R / 3R (43% / 30% / 16% no teste).\n"
+                "Atenção: no teste geral a exaustão empatou com o acaso. Use valor mínimo e acompanhe o placar no resumo das 9h.", True):
+            cf["avisado4"] = True
     eventos = []
     AC.acompanhar(wx, cf, send, agora, eventos)
     vez = []
@@ -153,7 +203,7 @@ def rodar(st, wx, send, md):
         md.append(f"\n### Cunhas\n\n{len(cf.get('abertas', []))} sinais em andamento · nenhuma vela nova de 1h/4h agora.")
         return
     up, e50 = btc_acima_media(wx, agora)
-    regras = [r for r in REGRAS if r["tf"] in vez and r["btc_up"] == up]
+    regras = [r for r in REGRAS if r["tf"] in vez and (r["btc_up"] is None or r["btc_up"] == up)]
     if not regras:
         AC._eventos(eventos, send)
         md.append(f"\n### Cunhas\n\nVela nova em {', '.join(vez)}, mas o filtro do BTC ({'acima' if up else 'abaixo'} da média de 50 dias) "
@@ -185,7 +235,16 @@ def rodar(st, wx, send, md):
         entrada = preco[sym]
         if s * (entrada - c[ult]) > 0.5 * atr[ult]:          # já andou demais desde o fechamento
             return None
-        if r["fam"] == "cunha":
+        if r["fam"] == "exaustao":
+            ach = exaustao_ultima(o, h, l, c, atr, s, ult)
+            if ach is None:
+                return None
+            stp, alvo_alt, forca, pump, corpo = ach
+            if s == -1 and not (c[ult] < o[ult] and forca < 0.33):           # vermelha e fechou perto da mínima
+                return None
+            if s == 1 and not (pump >= 0.15 and c[ult] > corpo):              # queda de 15%+ e fechou acima do corpo
+                return None
+        elif r["fam"] == "cunha":
             forca = (c[ult] - l[ult]) / (h[ult] - l[ult])
             if forca <= 0.67:                                 # vela de força
                 return None
@@ -222,7 +281,14 @@ def rodar(st, wx, send, md):
         dist = s * (entrada - stp)
         if not (0.2 * atr[ult] <= dist <= 6 * atr[ult]):
             return None
-        if r["fam"] == "cunha":
+        if r["fam"] == "exaustao" and s == -1:
+            cand = [(float(entrada + s * 1.5 * dist), "1,5R"), (float(entrada + s * 2 * dist), "2R")]
+            if s * (alvo_alt - entrada) > 0.5 * dist:
+                cand.append((alvo_alt, "correção de 38,2%"))
+            else:
+                cand.append((float(entrada + s * dist), "1R"))
+            cand.sort(key=lambda z: s * z[0])
+        elif r["fam"] == "cunha":
             cand = [(float(entrada + s * 2 * dist), "2R"), (float(entrada + s * 3 * dist), "3R")]
             if s * (alvo_alt - entrada) > 0.5 * dist:
                 cand.append((alvo_alt, "altura da cunha"))
