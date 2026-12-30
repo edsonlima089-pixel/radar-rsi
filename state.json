@@ -3,6 +3,7 @@
 "cripto:BANANAUSDT": "maxc",
 "cripto:HOMEUSDT": "maxc",
 "cripto:MAGMAUSDT": "maxc",
+"cripto:TXUSDT": "maxv",
 "tradfi:ANDURILUSDT": "c",
 "tradfi:CYPHUSDT": "maxc",
 "tradfi:NECUSDT": "maxc"
@@ -4126,6 +4127,18 @@
 },
 "historico": [
 {
+"e": "maxv",
+"m": "Cripto",
+"n": "TX",
+"r": [
+19.9,
+20.3,
+18.9,
+10.8
+],
+"t": "2026-12-30T02:37-03:00"
+},
+{
 "e": "maxc",
 "m": "Cripto",
 "n": "CETUS",
@@ -7886,18 +7899,6 @@
 52.2
 ],
 "t": "2026-12-25T15:24-03:00"
-},
-{
-"e": "maxc",
-"m": "Cripto",
-"n": "GWEI",
-"r": [
-81.3,
-87.9,
-79.7,
-70.3
-],
-"t": "2026-12-25T14:42-03:00"
 }
 ],
 "iniciado": true,
