@@ -3,7 +3,6 @@
 "cripto:BANANAUSDT": "maxc",
 "cripto:BANUSDT": "c",
 "cripto:HOMEUSDT": "c",
-"cripto:JSTUSDT": "c",
 "cripto:MAGMAUSDT": "maxc",
 "cripto:TXUSDT": "maxv",
 "tradfi:CSCOUSDT": "c",
@@ -4121,7 +4120,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798641900
+"visto": 1798642200
 },
 {
 "acerto": 0,
@@ -4150,7 +4149,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 0,
-"visto": 1798641900
+"visto": 1798642200
 },
 {
 "acerto": 0,
@@ -4179,7 +4178,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 0,
-"visto": 1798641900
+"visto": 1798642200
 },
 {
 "acerto": 0,
@@ -4208,7 +4207,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 0,
-"visto": 1798641900
+"visto": 1798642200
 },
 {
 "acerto": 0,
@@ -4237,7 +4236,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 0,
-"visto": 1798641900
+"visto": 1798642200
 },
 {
 "acerto": 0,
@@ -4266,7 +4265,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 0,
-"visto": 1798641900
+"visto": 1798642200
 },
 {
 "acerto": 0,
@@ -4295,7 +4294,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798641900
+"visto": 1798642200
 },
 {
 "acerto": 0,
@@ -4324,7 +4323,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798641900
+"visto": 1798642200
 },
 {
 "acerto": 0,
@@ -4353,7 +4352,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798641900
+"visto": 1798642200
 },
 {
 "acerto": 0,
@@ -4382,7 +4381,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798641900
+"visto": 1798642200
 },
 {
 "acerto": 0,
@@ -4411,7 +4410,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798641900
+"visto": 1798642200
 }
 ],
 "avisado": true,
