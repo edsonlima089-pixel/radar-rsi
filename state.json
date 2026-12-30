@@ -1,6 +1,7 @@
 {
 "alertas": {
 "cripto:BANANAUSDT": "maxc",
+"cripto:BANUSDT": "c",
 "cripto:HOMEUSDT": "maxc",
 "cripto:JSTUSDT": "maxc",
 "cripto:MAGMAUSDT": "maxc",
@@ -4129,6 +4130,18 @@
 },
 "historico": [
 {
+"e": "c",
+"m": "Cripto",
+"n": "BAN",
+"r": [
+80.1,
+85.9,
+65.8,
+58.7
+],
+"t": "2026-12-30T05:54-03:00"
+},
+{
 "e": "maxc",
 "m": "TradFi",
 "n": "FTNT",
@@ -7889,18 +7902,6 @@
 51.6
 ],
 "t": "2026-12-26T06:08-03:00"
-},
-{
-"e": "c",
-"m": "Cripto",
-"n": "HOME",
-"r": [
-80.4,
-62.6,
-49.8,
-54.1
-],
-"t": "2026-12-26T04:58-03:00"
 }
 ],
 "iniciado": true,
