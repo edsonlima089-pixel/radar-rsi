@@ -1,7 +1,7 @@
 {
 "alertas": {
 "cripto:BANANAUSDT": "maxc",
-"cripto:BANUSDT": "c",
+"cripto:BANUSDT": "maxc",
 "cripto:HOMEUSDT": "c",
 "cripto:MAGMAUSDT": "maxc",
 "cripto:TXUSDT": "maxv",
@@ -4121,7 +4121,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798644900
+"visto": 1798645200
 },
 {
 "acerto": 0,
@@ -4150,7 +4150,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 0,
-"visto": 1798644900
+"visto": 1798645200
 },
 {
 "acerto": 0,
@@ -4179,7 +4179,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 0,
-"visto": 1798644900
+"visto": 1798645200
 },
 {
 "acerto": 0,
@@ -4208,7 +4208,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 0,
-"visto": 1798644900
+"visto": 1798645200
 },
 {
 "acerto": 0,
@@ -4237,7 +4237,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 0,
-"visto": 1798644900
+"visto": 1798645200
 },
 {
 "acerto": 0,
@@ -4266,7 +4266,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 0,
-"visto": 1798644900
+"visto": 1798645200
 },
 {
 "acerto": 0,
@@ -4295,7 +4295,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798644900
+"visto": 1798645200
 },
 {
 "acerto": 0,
@@ -4324,7 +4324,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798644900
+"visto": 1798645200
 },
 {
 "acerto": 0,
@@ -4353,7 +4353,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798644900
+"visto": 1798645200
 },
 {
 "acerto": 0,
@@ -4382,7 +4382,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798644900
+"visto": 1798645200
 },
 {
 "acerto": 0,
@@ -4411,7 +4411,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798644900
+"visto": 1798645200
 },
 {
 "acerto": 0,
@@ -4440,7 +4440,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798644900
+"visto": 1798645200
 }
 ],
 "avisado": true,
@@ -4520,6 +4520,18 @@
 }
 },
 "historico": [
+{
+"e": "maxc",
+"m": "Cripto",
+"n": "BAN",
+"r": [
+83.2,
+91.7,
+71.3,
+70.3
+],
+"t": "2026-12-30T12:40-03:00"
+},
 {
 "e": "maxc",
 "m": "TradFi",
@@ -8272,19 +8284,6 @@
 ],
 "t": "2026-12-28T08:25-03:00",
 "x": "1h -4,0% em 13h, volume 2,0x · 5m RSI 70,3 (1ª sobrecompra) · base 13,35"
-},
-{
-"e": "tb",
-"m": "TradFi",
-"n": "PENG",
-"r": [
-48.1,
-37.8,
-43.3,
-54.9
-],
-"t": "2026-12-28T08:25-03:00",
-"x": "1h -3,9% em 11h, volume 2,1x · 5m RSI 70,2 (1ª sobrecompra) · base 39,81"
 }
 ],
 "iniciado": true,
