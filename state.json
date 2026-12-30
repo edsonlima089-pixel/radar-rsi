@@ -5,6 +5,7 @@
 "cripto:HOMEUSDT": "c",
 "cripto:MAGMAUSDT": "maxc",
 "cripto:TXUSDT": "maxv",
+"tradfi:CSCOUSDT": "c",
 "tradfi:CYPHUSDT": "maxc",
 "tradfi:DJTUSDT": "maxv",
 "tradfi:FTNTUSDT": "maxc",
@@ -4119,7 +4120,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798642800
+"visto": 1798643100
 },
 {
 "acerto": 0,
@@ -4148,7 +4149,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 0,
-"visto": 1798642800
+"visto": 1798643100
 },
 {
 "acerto": 0,
@@ -4177,7 +4178,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 0,
-"visto": 1798642800
+"visto": 1798643100
 },
 {
 "acerto": 0,
@@ -4206,7 +4207,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 0,
-"visto": 1798642800
+"visto": 1798643100
 },
 {
 "acerto": 0,
@@ -4235,7 +4236,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 0,
-"visto": 1798642800
+"visto": 1798643100
 },
 {
 "acerto": 0,
@@ -4264,7 +4265,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 0,
-"visto": 1798642800
+"visto": 1798643100
 },
 {
 "acerto": 0,
@@ -4293,7 +4294,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798642800
+"visto": 1798643100
 },
 {
 "acerto": 0,
@@ -4322,7 +4323,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798642800
+"visto": 1798643100
 },
 {
 "acerto": 0,
@@ -4351,7 +4352,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798642800
+"visto": 1798643100
 },
 {
 "acerto": 0,
@@ -4380,7 +4381,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798642800
+"visto": 1798643100
 },
 {
 "acerto": 0,
@@ -4409,7 +4410,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798642800
+"visto": 1798643100
 },
 {
 "acerto": 0,
@@ -4438,7 +4439,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798642800
+"visto": 1798643100
 }
 ],
 "avisado": true,
@@ -4518,6 +4519,18 @@
 }
 },
 "historico": [
+{
+"e": "c",
+"m": "TradFi",
+"n": "CSCO",
+"r": [
+80.0,
+80.4,
+76.2,
+61.9
+],
+"t": "2026-12-30T12:04-03:00"
+},
 {
 "e": "c",
 "m": "TradFi",
@@ -8274,19 +8287,6 @@
 ],
 "t": "2026-12-28T08:25-03:00",
 "x": "1h -3,0% em 11h, volume 2,4x · 5m RSI 72,0 (1ª sobrecompra) · base 816,19"
-},
-{
-"e": "tb",
-"m": "TradFi",
-"n": "ZHONGJI",
-"r": [
-34.0,
-33.9,
-44.9,
-54.8
-],
-"t": "2026-12-28T08:25-03:00",
-"x": "1h -6,4% em 6h, volume 3,1x · 5m RSI 73,2 (1ª sobrecompra) · base 56,80"
 }
 ],
 "iniciado": true,
