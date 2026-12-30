@@ -4,7 +4,7 @@
 "cripto:HOMEUSDT": "maxc",
 "cripto:MAGMAUSDT": "maxc",
 "tradfi:ANDURILUSDT": "c",
-"tradfi:CYPHUSDT": "c",
+"tradfi:CYPHUSDT": "maxc",
 "tradfi:NECUSDT": "maxc"
 },
 "bases": {
@@ -4127,6 +4127,18 @@
 "historico": [
 {
 "e": "maxc",
+"m": "TradFi",
+"n": "CYPH",
+"r": [
+83.5,
+73.5,
+78.6,
+72.5
+],
+"t": "2026-12-30T02:17-03:00"
+},
+{
+"e": "maxc",
 "m": "Cripto",
 "n": "BANANA",
 "r": [
@@ -7886,18 +7898,6 @@
 77.7
 ],
 "t": "2026-12-25T13:18-03:00"
-},
-{
-"e": "c",
-"m": "TradFi",
-"n": "ANDURIL",
-"r": [
-80.5,
-75.6,
-55.5,
-49.1
-],
-"t": "2026-12-25T12:50-03:00"
 }
 ],
 "iniciado": true,
