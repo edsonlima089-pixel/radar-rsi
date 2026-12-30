@@ -2,6 +2,8 @@
 "alertas": {
 "cripto:BANANAUSDT": "maxc",
 "cripto:BANUSDT": "c",
+"cripto:COWUSDT": "maxc",
+"cripto:HOMEUSDT": "c",
 "cripto:MAGMAUSDT": "maxc",
 "cripto:TXUSDT": "maxv",
 "tradfi:CYPHUSDT": "maxc",
@@ -4116,7 +4118,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798635300
+"visto": 1798635600
 },
 {
 "acerto": 0,
@@ -4145,7 +4147,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 0,
-"visto": 1798635300
+"visto": 1798635600
 },
 {
 "acerto": 0,
@@ -4174,7 +4176,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 0,
-"visto": 1798635300
+"visto": 1798635600
 },
 {
 "acerto": 0,
@@ -4203,7 +4205,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 0,
-"visto": 1798635300
+"visto": 1798635600
 },
 {
 "acerto": 0,
@@ -4232,7 +4234,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 0,
-"visto": 1798635300
+"visto": 1798635600
 },
 {
 "acerto": 0,
@@ -4261,7 +4263,94 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 0,
-"visto": 1798635300
+"visto": 1798635600
+},
+{
+"acerto": 0,
+"casas": 7,
+"combo": "Exaustão · venda depois do pavio (1h)",
+"conf": "Pavio grande no topo depois de subida forte · vela seguinte não passou o pavio e fechou vermelha, perto da mínima",
+"entrada": 0.004267,
+"lado": "b",
+"n": 1,
+"nome": "PEOPLE",
+"nomes_takes": [
+"1R",
+"1,5R",
+"2R"
+],
+"stop": 0.004344994493904311,
+"stop0": 0.004344994493904311,
+"sym": "PEOPLEUSDT",
+"t": 1798635647,
+"takes": [
+0.004189005506095689,
+0.004150008259143533,
+0.004111011012191378
+],
+"teste": "No teste (18 meses): correção de 38,2% em 67% das vezes (sorteio 60%) · ganho médio pequeno",
+"tf": "1h",
+"titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
+"tp": 0,
+"visto": 1798635600
+},
+{
+"acerto": 0,
+"casas": 6,
+"combo": "Exaustão · venda depois do pavio (1h)",
+"conf": "Pavio grande no topo depois de subida forte · vela seguinte não passou o pavio e fechou vermelha, perto da mínima",
+"entrada": 0.06963,
+"lado": "b",
+"n": 1,
+"nome": "BERA",
+"nomes_takes": [
+"correção de 38,2%",
+"1,5R",
+"2R"
+],
+"stop": 0.07095201016166515,
+"stop0": 0.07095201016166515,
+"sym": "BERAUSDT",
+"t": 1798635647,
+"takes": [
+0.06893472,
+0.06764698475750228,
+0.0669859796766697
+],
+"teste": "No teste (18 meses): correção de 38,2% em 67% das vezes (sorteio 60%) · ganho médio pequeno",
+"tf": "1h",
+"titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
+"tp": 0,
+"visto": 1798635600
+},
+{
+"acerto": 0,
+"casas": 5,
+"combo": "Exaustão · venda depois do pavio (1h)",
+"conf": "Pavio grande no topo depois de subida forte · vela seguinte não passou o pavio e fechou vermelha, perto da mínima",
+"entrada": 0.13488,
+"lado": "b",
+"n": 1,
+"nome": "RED",
+"nomes_takes": [
+"1R",
+"1,5R",
+"2R"
+],
+"stop": 0.16724377357759393,
+"stop0": 0.16724377357759393,
+"sym": "REDUSDT",
+"t": 1798635647,
+"takes": [
+0.10251622642240607,
+0.0863343396336091,
+0.07015245284481214
+],
+"teste": "No teste (18 meses): correção de 38,2% em 67% das vezes (sorteio 60%) · ganho médio pequeno",
+"tf": "1h",
+"titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
+"tp": 0,
+"visto": 1798635600
 }
 ],
 "avisado": true,
@@ -4272,7 +4361,7 @@
 "avisado6": true,
 "fechadas": [],
 "ult": {
-"1h": 1798628400,
+"1h": 1798632000,
 "4h": 1798617600
 }
 },
@@ -4307,6 +4396,30 @@
 }
 },
 "historico": [
+{
+"e": "c",
+"m": "Cripto",
+"n": "HOME",
+"r": [
+81.0,
+61.3,
+43.5,
+37.8
+],
+"t": "2026-12-30T09:58-03:00"
+},
+{
+"e": "maxc",
+"m": "Cripto",
+"n": "COW",
+"r": [
+80.8,
+87.6,
+96.5,
+75.7
+],
+"t": "2026-12-30T09:58-03:00"
+},
 {
 "e": "v",
 "m": "TradFi",
@@ -8056,30 +8169,6 @@
 58.0
 ],
 "t": "2026-12-28T01:24-03:00"
-},
-{
-"e": "c",
-"m": "Cripto",
-"n": "MAGMA",
-"r": [
-80.1,
-87.0,
-68.9,
-49.4
-],
-"t": "2026-12-27T23:32-03:00"
-},
-{
-"e": "c",
-"m": "Cripto",
-"n": "MAGMA",
-"r": [
-81.3,
-89.2,
-72.7,
-50.6
-],
-"t": "2026-12-27T22:08-03:00"
 }
 ],
 "iniciado": true,
