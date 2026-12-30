@@ -17,6 +17,7 @@ import alerta_confluencia as AC
 import cruzamento as C
 import cunha_conf as K
 import figuras as F
+import pullback as PB
 
 # Versão 3:
 # - Mercado em ALTA (BTC acima da EMA 50 do diário): compra no rompimento para cima da cunha de alta no 1h + vela de força.
@@ -37,6 +38,17 @@ REGRAS = [
      "lado": "b", "btc_up": False,
      "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h", "conf": "BTC abaixo da média de 50 dias · abaixo da EMA 200 do 4h · MACD negativo",
      "teste": "No teste (18 meses, BTC em baixa): Take 1 58% · Take 2 35% · Take 3 20%", "rs": (1.0, 2.0, 3.0)},
+]
+# Mais 2 vendas para o BTC em baixa (teste de 18 meses com BTC abaixo da EMA 50 do diário):
+REGRAS += [
+    {"id": "cunha_baixo", "tf": "4h", "fam": "cunha_baixo", "fig": "Cunha de alta (subindo) · rompe para baixo", "lado": "b",
+     "btc_up": False, "titulo": "CUNHA DE ALTA ROMPENDO PARA BAIXO · 4h",
+     "conf": "BTC abaixo da média de 50 dias · moeda abaixo da média de 50 dias · MACD negativo",
+     "teste": "No teste (18 meses, BTC em baixa): Take 1 acertou 65% (58–73% por semestre)", "rs": (1.0, 1.5, 2.0)},
+    {"id": "bandeira_baixa", "tf": "4h", "fam": "bandeira", "fig": "Bandeira de baixa · toque no 38,2% e fecha a favor", "lado": "b",
+     "btc_up": False, "titulo": "BANDEIRA DE BAIXA · REPIQUE NO 38,2% · 4h",
+     "conf": "BTC abaixo da média de 50 dias · moeda abaixo da média de 50 dias · MACD negativo",
+     "teste": "No teste (18 meses, BTC em baixa): Take 1 57% (56–57% por período) · Take 3 29%", "rs": (1.0, 2.0, 3.0)},
 ]
 # Experimentais (pedido do Edson; no teste geral a exaustão empatou com o acaso — estas são as 2 melhores versões):
 REGRAS += [
@@ -103,6 +115,46 @@ def fib_ultima(h, l, c, a, s, ult):
             if (l[j] <= n618) if s == 1 else (h[j] >= n618):
                 if j == ult and s * (c[j] - n618) > 0:
                     return float(A_ - s * 0.1 * a[j])
+                break
+    return None
+
+
+def bandeira_ultima(h, l, c, a, s, ult):
+    """Mesma regra de exaustao.bandeira, entrada 'toque no 38,2% e fecha a favor', stop além do 50%, só na última vela.
+    Venda (s=-1): queda de 4+ ATR em até 20 velas (pivôs); repique sem passar o fundo nem 50%; a vela encosta no 38,2%
+    e fecha abaixo dele (primeiro toque) -> venda; stop 0,1 ATR além do 50%."""
+    pa = F.pivos(l, 3, False) if s == 1 else F.pivos(h, 3, True)
+    pb = F.pivos(h, 3, True) if s == 1 else F.pivos(l, 3, False)
+    A = l if s == 1 else h
+    B = h if s == 1 else l
+    for tb in pb[::-1]:
+        if tb + 3 > ult:
+            continue
+        if ult - tb > 25:
+            break
+        ant = pa[pa < tb]
+        if not len(ant):
+            continue
+        ta = ant[-1]
+        at = a[tb]
+        pole = s * (B[tb] - A[ta])
+        if not np.isfinite(at) or pole < 4 * at or tb - ta > 20:
+            continue
+        lv = {r: B[tb] - s * r * pole for r in (0.236, 0.382, 0.5, 0.618)}
+        fundo = B[tb]
+        for j in range(tb + 1, ult + 1):
+            if s * (B[j] - B[tb]) > 0:
+                break
+            pior = l[j] if s == 1 else h[j]
+            if j >= tb + 3:
+                ret_antes = s * (B[tb] - fundo) / pole
+                if ret_antes < 0.5 and s * (pior - lv[0.382]) <= 0 and s * (pior - lv[0.5]) > 0 \
+                        and s * (c[j] - lv[0.382]) > 0:
+                    if j == ult:
+                        return float(lv[0.5] - s * 0.1 * a[j])
+                    break                      # já houve o primeiro toque antes
+            fundo = min(fundo, l[j]) if s == 1 else max(fundo, h[j])
+            if s * (fundo - lv[0.5]) < 0:
                 break
     return None
 
@@ -178,6 +230,13 @@ def rodar(st, wx, send, md):
                 "Com o BTC acima da média de 50 dias continua valendo a compra na cunha de alta (1h). "
                 "Os alertas de 4h saem quando a vela fecha: 21h, 01h, 05h, 09h, 13h e 17h.", True):
             cf["avisado3"] = True
+    if not cf.get("avisado5"):
+        if send("Mais 2 alertas de VENDA para o BTC em baixa (4h), do teste de 18 meses:\n"
+                "• Cunha de alta rompendo para baixo, com a moeda abaixo da média de 50 dias e MACD negativo — Take 1 acertou 65%.\n"
+                "• Bandeira de baixa: depois de uma queda forte, repique até 38,2% de Fibonacci e a vela fecha abaixo — "
+                "Take 1 57% (bem estável), Take 3 29%.\n"
+                "Agora são 4 vendas no 4h com o BTC em baixa. Se o mercado todo cair junto, chegam até 8 alertas por vez.", True):
+            cf["avisado5"] = True
     if not cf.get("avisado4"):
         if send("Alertas de EXAUSTÃO ligados em modo EXPERIMENTAL (valem com o BTC em alta ou em baixa):\n"
                 "• Venda no 1h: pavio grande no topo depois de subida forte; a vela seguinte não passa o pavio e fecha vermelha "
@@ -235,7 +294,23 @@ def rodar(st, wx, send, md):
         entrada = preco[sym]
         if s * (entrada - c[ult]) > 0.5 * atr[ult]:          # já andou demais desde o fechamento
             return None
-        if r["fam"] == "exaustao":
+        if r["fam"] in ("cunha_baixo", "bandeira"):
+            e50d, _ = PB.diario(t, o, c)
+            macd = C.ema(c, 12) - C.ema(c, 26)
+            mh = macd - C.ema(macd, 9)
+            if not (np.isfinite(e50d[ult]) and s * (c[ult] - e50d[ult]) > 0 and s * mh[ult] > 0):
+                return None
+            stp = None
+            if r["fam"] == "cunha_baixo":
+                for (lado, i, ent, sf, lin, alt, dur, nm) in K.cunhas(h, l, c, atr):
+                    if i == ult and lado == r["lado"] and nm == r["fig"]:
+                        stp = float(lin - s * 0.5 * atr[ult])
+            else:
+                stp = bandeira_ultima(h, l, c, atr, s, ult)
+            if stp is None:
+                return None
+            alvo_alt = None
+        elif r["fam"] == "exaustao":
             ach = exaustao_ultima(o, h, l, c, atr, s, ult)
             if ach is None:
                 return None
