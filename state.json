@@ -7,7 +7,7 @@
 "cripto:MAGMAUSDT": "maxc",
 "cripto:TXUSDT": "maxv",
 "tradfi:CYPHUSDT": "maxc",
-"tradfi:DJTUSDT": "v",
+"tradfi:DJTUSDT": "maxv",
 "tradfi:FTNTUSDT": "maxc",
 "tradfi:NECUSDT": "maxc"
 },
@@ -4119,7 +4119,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798641000
+"visto": 1798641300
 },
 {
 "acerto": 0,
@@ -4148,7 +4148,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 0,
-"visto": 1798641000
+"visto": 1798641300
 },
 {
 "acerto": 0,
@@ -4177,7 +4177,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 0,
-"visto": 1798641000
+"visto": 1798641300
 },
 {
 "acerto": 0,
@@ -4206,7 +4206,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 0,
-"visto": 1798641000
+"visto": 1798641300
 },
 {
 "acerto": 0,
@@ -4235,7 +4235,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 0,
-"visto": 1798641000
+"visto": 1798641300
 },
 {
 "acerto": 0,
@@ -4264,7 +4264,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 0,
-"visto": 1798641000
+"visto": 1798641300
 },
 {
 "acerto": 0,
@@ -4293,7 +4293,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798641000
+"visto": 1798641300
 },
 {
 "acerto": 0,
@@ -4322,7 +4322,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798641000
+"visto": 1798641300
 },
 {
 "acerto": 0,
@@ -4351,7 +4351,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798641000
+"visto": 1798641300
 },
 {
 "acerto": 0,
@@ -4380,7 +4380,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798641000
+"visto": 1798641300
 },
 {
 "acerto": 0,
@@ -4409,7 +4409,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798641000
+"visto": 1798641300
 }
 ],
 "avisado": true,
@@ -4489,6 +4489,18 @@
 }
 },
 "historico": [
+{
+"e": "maxv",
+"m": "TradFi",
+"n": "DJT",
+"r": [
+19.1,
+20.2,
+29.5,
+18.9
+],
+"t": "2026-12-30T11:35-03:00"
+},
 {
 "e": "v",
 "m": "TradFi",
@@ -8248,19 +8260,6 @@
 ],
 "t": "2026-12-28T08:25-03:00",
 "x": "1h -7,9% em 11h, volume 8,2x · 5m RSI 72,6 (1ª sobrecompra) · base 29,21"
-},
-{
-"e": "tb",
-"m": "Cripto",
-"n": "BLUR",
-"r": [
-30.7,
-35.4,
-40.1,
-60.7
-],
-"t": "2026-12-28T08:25-03:00",
-"x": "1h -7,4% em 13h, volume 16,9x · 5m RSI 71,9 (1ª sobrecompra) · base 0,00283"
 }
 ],
 "iniciado": true,
