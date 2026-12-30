@@ -8,6 +8,7 @@
 "cripto:TXUSDT": "maxv",
 "tradfi:ANDURILUSDT": "c",
 "tradfi:CYPHUSDT": "maxc",
+"tradfi:DJTUSDT": "v",
 "tradfi:FTNTUSDT": "maxc",
 "tradfi:NECUSDT": "maxc"
 },
@@ -4119,7 +4120,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798632600
+"visto": 1798632900
 },
 {
 "acerto": 0,
@@ -4148,7 +4149,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 0,
-"visto": 1798632600
+"visto": 1798632900
 },
 {
 "acerto": 0,
@@ -4177,7 +4178,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 0,
-"visto": 1798632600
+"visto": 1798632900
 },
 {
 "acerto": 0,
@@ -4206,7 +4207,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 0,
-"visto": 1798632600
+"visto": 1798632900
 },
 {
 "acerto": 0,
@@ -4235,7 +4236,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 0,
-"visto": 1798632600
+"visto": 1798632900
 },
 {
 "acerto": 0,
@@ -4264,7 +4265,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 0,
-"visto": 1798632600
+"visto": 1798632900
 }
 ],
 "avisado": true,
@@ -4272,6 +4273,7 @@
 "avisado3": true,
 "avisado4": true,
 "avisado5": true,
+"avisado6": true,
 "fechadas": [],
 "ult": {
 "1h": 1798628400,
@@ -4309,6 +4311,18 @@
 }
 },
 "historico": [
+{
+"e": "v",
+"m": "TradFi",
+"n": "DJT",
+"r": [
+20.0,
+25.4,
+43.7,
+46.1
+],
+"t": "2026-12-30T09:13-03:00"
+},
 {
 "e": "c",
 "m": "Cripto",
@@ -8070,18 +8084,6 @@
 70.9
 ],
 "t": "2026-12-27T15:20-03:00"
-},
-{
-"e": "c",
-"m": "TradFi",
-"n": "ANDURIL",
-"r": [
-80.3,
-67.8,
-55.4,
-52.1
-],
-"t": "2026-12-27T13:56-03:00"
 }
 ],
 "iniciado": true,
