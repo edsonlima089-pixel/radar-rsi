@@ -1,6 +1,6 @@
 """Alertas de ROMPIMENTO DE CUNHA (criptos perpétuas da WEEX) — os únicos alertas de entrada ligados.
 
-Regras (as que passaram no teste de 12 meses, 4 trimestres, melhor que o acaso):
+Regras originais (v1) — a v2 está em REGRAS abaixo:
   1) Cunha de ALTA (linhas subindo e convergindo) no gráfico de 1h: preço FECHA acima da linha de cima
      -> COMPRA, só com o BTC acima da média de 50 dias (EMA 50 do diário).
      Stop: abaixo do último fundo da cunha. No teste: acerto 26–42% no alvo 2R, +0,13 a +0,40R por operação.
@@ -15,13 +15,15 @@ import numpy as np
 
 import alerta_confluencia as AC
 import cruzamento as C
+import cunha_conf as K
 import figuras as F
 
+# Versão 2 (teste com 110 moedas): a venda na cunha de baixa do 4h perdeu em 2 de 4 trimestres -> desligada.
+# A compra na cunha de alta do 1h ganhou confluência: vela de força (fecha no terço de cima) no rompimento.
 REGRAS = [
-    {"tf": "1h", "fig": "Cunha de alta (subindo) · rompimento", "lado": "a", "btc_up": True,
-     "titulo": "ROMPIMENTO DE CUNHA DE ALTA · 1h", "teste": "No teste (12 meses): acerto 26–42% no alvo 2R"},
-    {"tf": "4h", "fig": "Cunha de baixa (descendo) · rompimento", "lado": "b", "btc_up": False,
-     "titulo": "ROMPIMENTO DE CUNHA DE BAIXA · 4h", "teste": "No teste (12 meses): acerto 17–35% no alvo 2R"},
+    {"tf": "1h", "fig": "Cunha de alta (subindo) · rompe para cima", "lado": "a", "btc_up": True,
+     "titulo": "ROMPIMENTO DE CUNHA DE ALTA · 1h",
+     "teste": "No teste (12 meses, 110 moedas): altura da cunha 56% · 2R 30% · 3R 19% de acerto"},
 ]
 MAX_ALERTAS = 8
 
@@ -39,12 +41,13 @@ def texto(x):
     d = x["casas"]
     lado = "LONG💸" if x["lado"] == "a" else "SHORT🔻"
     takes = " ".join(AC.fmt(p, d) for p in x["takes"])
+    nomes = " · ".join(x.get("nomes_takes", []))
     stop_pct = abs(x["entrada"] - x["stop"]) / x["entrada"] * 100
     alav = int(max(1, min(20, 0.8 / (stop_pct / 100))))
     return (f"{'🔺' if x['lado'] == 'a' else '🔻'} {x['titulo']}\n{x['nome']}/USDT {lado}\n\n"
-            f"Entry: {AC.fmt(x['entrada'], d)}\n\nTake: {takes}\n\nStop: {AC.fmt(x['stop'], d)}\n\n"
+            f"Entry: {AC.fmt(x['entrada'], d)}\n\nTake: {takes}\n" + (f"({nomes})\n" if nomes else "") + f"\nStop: {AC.fmt(x['stop'], d)}\n\n"
             f"Stop a {stop_pct:.1f}% da entrada · com alavancagem acima de {alav}x a liquidação vem antes do stop\n"
-            f"BTC {'acima' if x['lado'] == 'a' else 'abaixo'} da média de 50 dias · {x['teste']}\n"
+            f"BTC {'acima' if x['lado'] == 'a' else 'abaixo'} da média de 50 dias · vela de força no rompimento\n{x['teste']}\n"
             f"https://www.weex.com/pt/futures/{x['nome']}-USDT")
 
 
@@ -63,6 +66,14 @@ def rodar(st, wx, send, md):
                 "Takes em 1R, 1,5R e 2R; stop no último fundo/topo da cunha. Acerto esperado baixo (≈25–40%) "
                 "e ganho de 2R quando acerta — haverá sequências de stops. Teste sem dinheiro primeiro.", True):
             cf["avisado"] = True
+    if not cf.get("avisado2"):
+        if send("Alertas de cunha ajustados depois do teste com 110 moedas (12 meses):\n"
+                "• Fica só a COMPRA no rompimento para cima da cunha de alta no 1h, com BTC acima da média de 50 dias "
+                "e vela de força (fecha no terço de cima).\n"
+                "• A VENDA na cunha de baixa do 4h foi desligada: perdeu em 2 dos 4 trimestres.\n"
+                "• Takes: altura da cunha (acerto 56% no teste), 2R (30%) e 3R (19%).\n"
+                "Com o BTC abaixo da média de 50 dias, não sai alerta — é de propósito.", True):
+            cf["avisado2"] = True
     eventos = []
     AC.acompanhar(wx, cf, send, agora, eventos)
     vez = []
@@ -96,7 +107,7 @@ def rodar(st, wx, send, md):
     preco = {t["symbol"]: float(t["lastPrice"]) for t in tick}
     syms = [s for s in syms if preco.get(s, 0) > 0]
     abertos = {x["sym"] for x in cf.get("abertas", [])}
-    F.HZ = -2          # no ao vivo, a última vela fechada também conta
+    K.HZ = -2          # no ao vivo, a última vela fechada também conta
 
     def analisa(arg):
         sym, r = arg
@@ -105,9 +116,14 @@ def rodar(st, wx, send, md):
             return None
         t, o, h, l, c, v = a_.T
         atr = C.atr(h, l, c)
-        ops = F.figuras(o, h, l, c, atr, F.rsi(c))
         ult = len(c) - 1
-        for (lado, i, ent, stp, tg, nm, stn, rz) in ops:
+        if h[ult] <= l[ult]:
+            return None
+        forca = (c[ult] - l[ult]) / (h[ult] - l[ult])
+        if (forca <= 0.67) if r["lado"] == "a" else (forca >= 0.33):     # vela de força
+            return None
+        ops = K.cunhas(h, l, c, atr)
+        for (lado, i, ent, stp, lin, alt, dur, nm) in ops:
             if i == ult and lado == r["lado"] and nm == r["fig"]:
                 s = 1 if lado == "a" else -1
                 entrada = preco[sym]
@@ -116,10 +132,17 @@ def rodar(st, wx, send, md):
                 dist = s * (entrada - stp)
                 if not (0.2 * atr[ult] <= dist <= 6 * atr[ult]):
                     return None
-                takes = [float(entrada + s * k * dist) for k in (1.0, 1.5, 2.0)]
+                alvo_alt = float(c[ult] + s * alt)
+                cand = [(float(entrada + s * 2 * dist), "2R"), (float(entrada + s * 3 * dist), "3R")]
+                if s * (alvo_alt - entrada) > 0.5 * dist:
+                    cand.append((alvo_alt, "altura da cunha"))
+                else:
+                    cand.append((float(entrada + s * dist), "1R"))
+                cand.sort(key=lambda z: s * z[0])
+                takes = [z[0] for z in cand]
                 return {"sym": sym, "nome": nome.get(sym, sym[:-4]), "tf": r["tf"], "lado": lado, "t": agora,
                         "entrada": entrada, "takes": takes, "stop": float(stp), "stop0": float(stp), "tp": 0,
-                        "casas": AC.casas(entrada), "titulo": r["titulo"], "teste": r["teste"],
+                        "casas": AC.casas(entrada), "titulo": r["titulo"], "teste": r["teste"], "nomes_takes": [z[1] for z in cand],
                         "visto": agora - agora % 300, "n": 1, "acerto": 0, "combo": r["fig"]}
         return None
 
