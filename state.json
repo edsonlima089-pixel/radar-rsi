@@ -6,6 +6,7 @@
 "cripto:MAGMAUSDT": "maxc",
 "cripto:REDUSDT": "maxc",
 "cripto:TXUSDT": "maxv",
+"tradfi:ANDURILUSDT": "c",
 "tradfi:CYPHUSDT": "maxc",
 "tradfi:DJTUSDT": "v",
 "tradfi:FTNTUSDT": "maxc",
@@ -4091,13 +4092,189 @@
 }
 },
 "cunha": {
+"abertas": [
+{
+"acerto": 0,
+"casas": 6,
+"combo": "Exaustão · venda depois do pavio (1h)",
+"conf": "Pavio grande no topo depois de subida forte · vela seguinte não passou o pavio e fechou vermelha, perto da mínima",
+"entrada": 0.02506,
+"lado": "b",
+"n": 1,
+"nome": "AXL",
+"nomes_takes": [
+"1R",
+"1,5R",
+"2R"
+],
+"stop": 0.02560356510048719,
+"stop0": 0.02560356510048719,
+"sym": "AXLUSDT",
+"t": 1798632232,
+"takes": [
+0.024516434899512808,
+0.024244652349269213,
+0.023972869799025617
+],
+"teste": "No teste (18 meses): correção de 38,2% em 67% das vezes (sorteio 60%) · ganho médio pequeno",
+"tf": "1h",
+"titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
+"tp": 0,
+"visto": 1798632000
+},
+{
+"acerto": 0,
+"casas": 5,
+"combo": "Fibonacci 61,8% · vela fecha a favor",
+"conf": "BTC abaixo da média de 50 dias · abaixo da EMA 200 do 4h · MACD negativo",
+"entrada": 0.859,
+"lado": "b",
+"n": 1,
+"nome": "GAS",
+"nomes_takes": [
+"1R",
+"2R",
+"3R"
+],
+"stop": 0.8815410279020186,
+"stop0": 0.8815410279020186,
+"sym": "GASUSDT",
+"t": 1798632232,
+"takes": [
+0.8364589720979814,
+0.8139179441959628,
+0.7913769162939441
+],
+"teste": "No teste (18 meses, BTC em baixa): Take 1 58% · Take 2 35% · Take 3 20%",
+"tf": "4h",
+"titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
+"tp": 0,
+"visto": 1798632000
+},
+{
+"acerto": 0,
+"casas": 6,
+"combo": "Fibonacci 61,8% · vela fecha a favor",
+"conf": "BTC abaixo da média de 50 dias · abaixo da EMA 200 do 4h · MACD negativo",
+"entrada": 0.04416,
+"lado": "b",
+"n": 1,
+"nome": "SKY",
+"nomes_takes": [
+"1R",
+"2R",
+"3R"
+],
+"stop": 0.04561838339265645,
+"stop0": 0.04561838339265645,
+"sym": "SKYUSDT",
+"t": 1798632232,
+"takes": [
+0.04270161660734355,
+0.0412432332146871,
+0.03978484982203065
+],
+"teste": "No teste (18 meses, BTC em baixa): Take 1 58% · Take 2 35% · Take 3 20%",
+"tf": "4h",
+"titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
+"tp": 0,
+"visto": 1798632000
+},
+{
+"acerto": 0,
+"casas": 8,
+"combo": "Fibonacci 61,8% · vela fecha a favor",
+"conf": "BTC abaixo da média de 50 dias · abaixo da EMA 200 do 4h · MACD negativo",
+"entrada": 0.00095,
+"lado": "b",
+"n": 1,
+"nome": "NOM",
+"nomes_takes": [
+"1R",
+"2R",
+"3R"
+],
+"stop": 0.0009871822115381963,
+"stop0": 0.0009871822115381963,
+"sym": "NOMUSDT",
+"t": 1798632232,
+"takes": [
+0.0009128177884618037,
+0.0008756355769236073,
+0.000838453365385411
+],
+"teste": "No teste (18 meses, BTC em baixa): Take 1 58% · Take 2 35% · Take 3 20%",
+"tf": "4h",
+"titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
+"tp": 0,
+"visto": 1798632000
+},
+{
+"acerto": 0,
+"casas": 6,
+"combo": "Fibonacci 61,8% · vela fecha a favor",
+"conf": "BTC abaixo da média de 50 dias · abaixo da EMA 200 do 4h · MACD negativo",
+"entrada": 0.06656,
+"lado": "b",
+"n": 1,
+"nome": "SYRUP",
+"nomes_takes": [
+"1R",
+"2R",
+"3R"
+],
+"stop": 0.06987887707447393,
+"stop0": 0.06987887707447393,
+"sym": "SYRUPUSDT",
+"t": 1798632232,
+"takes": [
+0.06324112292552606,
+0.05992224585105212,
+0.05660336877657818
+],
+"teste": "No teste (18 meses, BTC em baixa): Take 1 58% · Take 2 35% · Take 3 20%",
+"tf": "4h",
+"titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
+"tp": 0,
+"visto": 1798632000
+},
+{
+"acerto": 0,
+"casas": 5,
+"combo": "Fibonacci 61,8% · vela fecha a favor",
+"conf": "BTC abaixo da média de 50 dias · abaixo da EMA 200 do 4h · MACD negativo",
+"entrada": 0.133,
+"lado": "b",
+"n": 1,
+"nome": "BAND",
+"nomes_takes": [
+"1R",
+"2R",
+"3R"
+],
+"stop": 0.14333351564298066,
+"stop0": 0.14333351564298066,
+"sym": "BANDUSDT",
+"t": 1798632232,
+"takes": [
+0.12266648435701935,
+0.1123329687140387,
+0.10199945307105804
+],
+"teste": "No teste (18 meses, BTC em baixa): Take 1 58% · Take 2 35% · Take 3 20%",
+"tf": "4h",
+"titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
+"tp": 0,
+"visto": 1798632000
+}
+],
 "avisado": true,
 "avisado2": true,
 "avisado3": true,
 "avisado4": true,
 "ult": {
-"1h": 1798624800,
-"4h": 1798603200
+"1h": 1798628400,
+"4h": 1798617600
 }
 },
 "entradas": {
@@ -4131,6 +4308,18 @@
 }
 },
 "historico": [
+{
+"e": "c",
+"m": "TradFi",
+"n": "ANDURIL",
+"r": [
+82.1,
+59.5,
+51.9,
+53.5
+],
+"t": "2026-12-30T09:01-03:00"
+},
 {
 "e": "c",
 "m": "Cripto",
@@ -7892,22 +8081,10 @@
 54.0
 ],
 "t": "2026-12-27T12:46-03:00"
-},
-{
-"e": "c",
-"m": "TradFi",
-"n": "ANDURIL",
-"r": [
-80.1,
-69.1,
-55.5,
-52.1
-],
-"t": "2026-12-27T11:50-03:00"
 }
 ],
 "iniciado": true,
-"resumo": "2026-12-29",
+"resumo": "2026-12-30",
 "semana": "2026-53",
 "tendencia": {
 "cripto:1000RATSUSDT": "b1798430400",
