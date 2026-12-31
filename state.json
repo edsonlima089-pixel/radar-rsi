@@ -2,6 +2,7 @@
 "alertas": {
 "cripto:BANUSDT": "maxc",
 "cripto:MAGMAUSDT": "maxc",
+"cripto:TXUSDT": "v",
 "tradfi:ANDURILUSDT": "c",
 "tradfi:CSCOUSDT": "c",
 "tradfi:CYPHUSDT": "maxc",
@@ -4122,7 +4123,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 0,
-"visto": 1798679400
+"visto": 1798679700
 },
 {
 "acerto": 0,
@@ -4151,7 +4152,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 0,
-"visto": 1798679400
+"visto": 1798679700
 },
 {
 "acerto": 0,
@@ -4180,7 +4181,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798679400
+"visto": 1798679700
 },
 {
 "acerto": 0,
@@ -4209,7 +4210,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798679400
+"visto": 1798679700
 },
 {
 "acerto": 0,
@@ -4238,7 +4239,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798679400
+"visto": 1798679700
 },
 {
 "acerto": 0,
@@ -4267,7 +4268,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798679400
+"visto": 1798679700
 },
 {
 "acerto": 0,
@@ -4296,7 +4297,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 1,
-"visto": 1798679400
+"visto": 1798679700
 },
 {
 "acerto": 0,
@@ -4325,7 +4326,7 @@
 "tf": "4h",
 "titulo": "CUNHA DE ALTA ROMPENDO PARA BAIXO · 4h",
 "tp": 0,
-"visto": 1798679400
+"visto": 1798679700
 },
 {
 "acerto": 0,
@@ -4354,7 +4355,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798679400
+"visto": 1798679700
 },
 {
 "acerto": 0,
@@ -4383,7 +4384,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798679400
+"visto": 1798679700
 }
 ],
 "avisado": true,
@@ -5024,6 +5025,18 @@
 }
 },
 "historico": [
+{
+"e": "v",
+"m": "Cripto",
+"n": "TX",
+"r": [
+18.6,
+21.0,
+26.1,
+48.4
+],
+"t": "2026-12-30T22:16-03:00"
+},
 {
 "e": "c",
 "m": "TradFi",
@@ -8757,19 +8770,6 @@
 ],
 "t": "2026-12-28T10:01-03:00",
 "x": "Base do 4h · RSI 15m 71,1 · -0,9% da média 12"
-},
-{
-"e": "bb",
-"m": "Cripto",
-"n": "CFX",
-"r": [
-45.6,
-47.7,
-54.5,
-70.1
-],
-"t": "2026-12-28T09:57-03:00",
-"x": "Base do 4h · RSI 15m 70,1 · -0,3% da média 12"
 }
 ],
 "iniciado": true,
