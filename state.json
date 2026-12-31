@@ -1,5 +1,6 @@
 {
 "alertas": {
+"cripto:BANANAUSDT": "c",
 "cripto:MAGMAUSDT": "maxc",
 "cripto:TXUSDT": "maxv",
 "tradfi:ANDURILUSDT": "c",
@@ -13,6 +14,7 @@
 "tradfi:RBRKUSDT": "maxc",
 "tradfi:TLTUSDT": "v",
 "tradfi:XBIUSDT": "v",
+"tradfi:XCUUSDT": "maxc",
 "tradfi:XLEUSDT": "c",
 "tradfi:XLIUSDT": "maxc"
 },
@@ -5209,6 +5211,30 @@
 },
 "historico": [
 {
+"e": "c",
+"m": "Cripto",
+"n": "BANANA",
+"r": [
+83.3,
+57.3,
+47.8,
+52.9
+],
+"t": "2026-12-31T01:22-03:00"
+},
+{
+"e": "maxc",
+"m": "TradFi",
+"n": "XCU",
+"r": [
+80.6,
+91.1,
+94.7,
+96.3
+],
+"t": "2026-12-31T01:22-03:00"
+},
+{
 "e": "maxc",
 "m": "TradFi",
 "n": "XCU",
@@ -8917,31 +8943,6 @@
 ],
 "t": "2026-12-28T11:46-03:00",
 "x": "1h -10,1% em 13h, volume 8,7x · 5m RSI 72,0 (1ª sobrecompra) · base 0,1025"
-},
-{
-"e": "c",
-"m": "TradFi",
-"n": "GPRO",
-"r": [
-81.1,
-80.5,
-75.5,
-63.8
-],
-"t": "2026-12-28T11:38-03:00"
-},
-{
-"e": "eb",
-"m": "Cripto",
-"n": "ARC",
-"r": [
-65.4,
-75.0,
-69.7,
-57.4
-],
-"t": "2026-12-28T11:22-03:00",
-"x": "Base do semanal · RSI 4h 75,0 + RSI 5m 70,1"
 }
 ],
 "iniciado": true,
