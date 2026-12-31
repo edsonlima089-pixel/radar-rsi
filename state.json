@@ -4,6 +4,8 @@
 "cripto:MAGMAUSDT": "maxc",
 "cripto:TXUSDT": "maxv",
 "tradfi:ANDURILUSDT": "c",
+"tradfi:BBXUSDT": "c",
+"tradfi:CSCOUSDT": "c",
 "tradfi:CYPHUSDT": "maxc",
 "tradfi:DJTUSDT": "maxv",
 "tradfi:FTNTUSDT": "maxc",
@@ -4122,7 +4124,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 0,
-"visto": 1798678800
+"visto": 1798679100
 },
 {
 "acerto": 0,
@@ -4151,7 +4153,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 0,
-"visto": 1798678800
+"visto": 1798679100
 },
 {
 "acerto": 0,
@@ -4180,7 +4182,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798678800
+"visto": 1798679100
 },
 {
 "acerto": 0,
@@ -4209,94 +4211,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798678800
-},
-{
-"acerto": 0,
-"casas": 6,
-"combo": "Exaustão · venda depois do pavio (1h)",
-"conf": "Pavio grande no topo depois de subida forte · vela seguinte não passou o pavio e fechou vermelha, perto da mínima",
-"entrada": 0.02131,
-"lado": "b",
-"n": 1,
-"nome": "CHIP",
-"nomes_takes": [
-"1R",
-"1,5R",
-"2R"
-],
-"stop": 0.02131,
-"stop0": 0.022074615549044635,
-"sym": "CHIPUSDT",
-"t": 1798642954,
-"takes": [
-0.020545384450955363,
-0.020163076676433044,
-0.019780768901910727
-],
-"teste": "No teste (18 meses): correção de 38,2% em 67% das vezes (sorteio 60%) · ganho médio pequeno",
-"tf": "1h",
-"titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
-"tp": 1,
-"visto": 1798678800
-},
-{
-"acerto": 0,
-"casas": 5,
-"combo": "Bandeira de baixa · toque no 38,2% e fecha a favor",
-"conf": "BTC abaixo da média de 50 dias · moeda abaixo da média de 50 dias · MACD negativo",
-"entrada": 0.5961,
-"lado": "b",
-"n": 1,
-"nome": "VANA",
-"nomes_takes": [
-"1R",
-"2R",
-"3R"
-],
-"stop": 0.5961,
-"stop0": 0.6087394968960218,
-"sym": "VANAUSDT",
-"t": 1798646585,
-"takes": [
-0.5834605031039781,
-0.5708210062079563,
-0.5581815093119344
-],
-"teste": "No teste (18 meses, BTC em baixa): Take 1 57% (56–57% por período) · Take 3 29%",
-"tf": "4h",
-"titulo": "BANDEIRA DE BAIXA · REPIQUE NO 38,2% · 4h",
-"tp": 1,
-"visto": 1798678800
-},
-{
-"acerto": 0,
-"casas": 3,
-"combo": "Fibonacci 61,8% · vela fecha a favor",
-"conf": "BTC abaixo da média de 50 dias · abaixo da EMA 200 do 4h · MACD negativo",
-"entrada": 94.97,
-"lado": "b",
-"n": 1,
-"nome": "AAVE",
-"nomes_takes": [
-"1R",
-"2R",
-"3R"
-],
-"stop": 99.53488234530684,
-"stop0": 99.53488234530684,
-"sym": "AAVEUSDT",
-"t": 1798646585,
-"takes": [
-90.40511765469316,
-85.84023530938632,
-81.27535296407947
-],
-"teste": "No teste (18 meses, BTC em baixa): Take 1 58% · Take 2 35% · Take 3 20%",
-"tf": "4h",
-"titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
-"tp": 0,
-"visto": 1798678800
+"visto": 1798679100
 },
 {
 "acerto": 0,
@@ -4325,7 +4240,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798678800
+"visto": 1798679100
 },
 {
 "acerto": 0,
@@ -4354,7 +4269,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798678800
+"visto": 1798679100
 },
 {
 "acerto": 0,
@@ -4383,36 +4298,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 1,
-"visto": 1798678800
-},
-{
-"acerto": 0,
-"casas": 5,
-"combo": "Bandeira de baixa · toque no 38,2% e fecha a favor",
-"conf": "BTC abaixo da média de 50 dias · moeda abaixo da média de 50 dias · MACD negativo",
-"entrada": 0.6897,
-"lado": "b",
-"n": 1,
-"nome": "GRAM",
-"nomes_takes": [
-"1R",
-"2R",
-"3R"
-],
-"stop": 0.6992374246110515,
-"stop0": 0.6992374246110515,
-"sym": "GRAMUSDT",
-"t": 1798660948,
-"takes": [
-0.6801625753889484,
-0.6706251507778969,
-0.6610877261668453
-],
-"teste": "No teste (18 meses, BTC em baixa): Take 1 57% (56–57% por período) · Take 3 29%",
-"tf": "4h",
-"titulo": "BANDEIRA DE BAIXA · REPIQUE NO 38,2% · 4h",
-"tp": 0,
-"visto": 1798678800
+"visto": 1798679100
 },
 {
 "acerto": 0,
@@ -4441,7 +4327,7 @@
 "tf": "4h",
 "titulo": "CUNHA DE ALTA ROMPENDO PARA BAIXO · 4h",
 "tp": 0,
-"visto": 1798678800
+"visto": 1798679100
 },
 {
 "acerto": 0,
@@ -4470,7 +4356,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798678800
+"visto": 1798679100
 },
 {
 "acerto": 0,
@@ -4499,7 +4385,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798678800
+"visto": 1798679100
 }
 ],
 "avisado": true,
@@ -4509,6 +4395,138 @@
 "avisado5": true,
 "avisado6": true,
 "fechadas": [
+{
+"acerto": 0,
+"casas": 5,
+"combo": "Bandeira de baixa · toque no 38,2% e fecha a favor",
+"conf": "BTC abaixo da média de 50 dias · moeda abaixo da média de 50 dias · MACD negativo",
+"entrada": 0.6897,
+"fim": "Stop",
+"lado": "b",
+"n": 1,
+"nome": "GRAM",
+"nomes_takes": [
+"1R",
+"2R",
+"3R"
+],
+"r": -1.09,
+"saida": 0.6992374246110515,
+"stop": 0.6992374246110515,
+"stop0": 0.6992374246110515,
+"sym": "GRAMUSDT",
+"t": 1798660948,
+"takes": [
+0.6801625753889484,
+0.6706251507778969,
+0.6610877261668453
+],
+"teste": "No teste (18 meses, BTC em baixa): Take 1 57% (56–57% por período) · Take 3 29%",
+"tf": "4h",
+"tf_fim": 1798679206,
+"titulo": "BANDEIRA DE BAIXA · REPIQUE NO 38,2% · 4h",
+"tp": 0,
+"visto": 1798679100
+},
+{
+"acerto": 0,
+"casas": 3,
+"combo": "Fibonacci 61,8% · vela fecha a favor",
+"conf": "BTC abaixo da média de 50 dias · abaixo da EMA 200 do 4h · MACD negativo",
+"entrada": 94.97,
+"fim": "Stop",
+"lado": "b",
+"n": 1,
+"nome": "AAVE",
+"nomes_takes": [
+"1R",
+"2R",
+"3R"
+],
+"r": -1.02,
+"saida": 99.53488234530684,
+"stop": 99.53488234530684,
+"stop0": 99.53488234530684,
+"sym": "AAVEUSDT",
+"t": 1798646585,
+"takes": [
+90.40511765469316,
+85.84023530938632,
+81.27535296407947
+],
+"teste": "No teste (18 meses, BTC em baixa): Take 1 58% · Take 2 35% · Take 3 20%",
+"tf": "4h",
+"tf_fim": 1798679206,
+"titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
+"tp": 0,
+"visto": 1798679100
+},
+{
+"acerto": 0,
+"casas": 5,
+"combo": "Bandeira de baixa · toque no 38,2% e fecha a favor",
+"conf": "BTC abaixo da média de 50 dias · moeda abaixo da média de 50 dias · MACD negativo",
+"entrada": 0.5961,
+"fim": "Stop na entrada depois do Take 1",
+"lado": "b",
+"n": 1,
+"nome": "VANA",
+"nomes_takes": [
+"1R",
+"2R",
+"3R"
+],
+"r": 0.28,
+"saida": 0.5961,
+"stop": 0.5961,
+"stop0": 0.6087394968960218,
+"sym": "VANAUSDT",
+"t": 1798646585,
+"takes": [
+0.5834605031039781,
+0.5708210062079563,
+0.5581815093119344
+],
+"teste": "No teste (18 meses, BTC em baixa): Take 1 57% (56–57% por período) · Take 3 29%",
+"tf": "4h",
+"tf_fim": 1798679206,
+"titulo": "BANDEIRA DE BAIXA · REPIQUE NO 38,2% · 4h",
+"tp": 1,
+"visto": 1798679100
+},
+{
+"acerto": 0,
+"casas": 6,
+"combo": "Exaustão · venda depois do pavio (1h)",
+"conf": "Pavio grande no topo depois de subida forte · vela seguinte não passou o pavio e fechou vermelha, perto da mínima",
+"entrada": 0.02131,
+"fim": "Stop na entrada depois do Take 1",
+"lado": "b",
+"n": 1,
+"nome": "CHIP",
+"nomes_takes": [
+"1R",
+"1,5R",
+"2R"
+],
+"r": 0.3,
+"saida": 0.02131,
+"stop": 0.02131,
+"stop0": 0.022074615549044635,
+"sym": "CHIPUSDT",
+"t": 1798642954,
+"takes": [
+0.020545384450955363,
+0.020163076676433044,
+0.019780768901910727
+],
+"teste": "No teste (18 meses): correção de 38,2% em 67% das vezes (sorteio 60%) · ganho médio pequeno",
+"tf": "1h",
+"tf_fim": 1798679206,
+"titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
+"tp": 1,
+"visto": 1798679100
+},
 {
 "acerto": 0,
 "casas": 6,
@@ -5008,6 +5026,30 @@
 }
 },
 "historico": [
+{
+"e": "c",
+"m": "TradFi",
+"n": "CSCO",
+"r": [
+80.1,
+70.1,
+64.3,
+59.9
+],
+"t": "2026-12-30T22:04-03:00"
+},
+{
+"e": "c",
+"m": "TradFi",
+"n": "BBX",
+"r": [
+80.1,
+77.5,
+73.8,
+60.1
+],
+"t": "2026-12-30T22:04-03:00"
+},
 {
 "e": "c",
 "m": "TradFi",
@@ -8730,32 +8772,6 @@
 ],
 "t": "2026-12-28T09:57-03:00",
 "x": "Base do 4h · RSI 15m 70,1 · -0,3% da média 12"
-},
-{
-"e": "bb",
-"m": "Cripto",
-"n": "ARC",
-"r": [
-62.6,
-70.4,
-61.6,
-47.5
-],
-"t": "2026-12-28T09:53-03:00",
-"x": "Base do semanal · RSI 4h 70,4 · -6,0% da média 12"
-},
-{
-"e": "bb",
-"m": "Cripto",
-"n": "AIOT",
-"r": [
-46.3,
-70.3,
-60.1,
-46.5
-],
-"t": "2026-12-28T09:53-03:00",
-"x": "Base do semanal · RSI 4h 70,3 · -28,5% da média 12"
 }
 ],
 "iniciado": true,
