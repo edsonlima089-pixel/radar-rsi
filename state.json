@@ -4,8 +4,6 @@
 "cripto:MAGMAUSDT": "maxc",
 "cripto:TXUSDT": "maxv",
 "tradfi:ANDURILUSDT": "c",
-"tradfi:COPPERUSDT": "maxc",
-"tradfi:CSCOUSDT": "c",
 "tradfi:CYPHUSDT": "maxc",
 "tradfi:DJTUSDT": "maxv",
 "tradfi:FTNTUSDT": "maxc",
@@ -13,7 +11,6 @@
 "tradfi:RBRKUSDT": "maxc",
 "tradfi:TLTUSDT": "v",
 "tradfi:XBIUSDT": "v",
-"tradfi:XCUUSDT": "maxc",
 "tradfi:XLEUSDT": "c",
 "tradfi:XLIUSDT": "maxc"
 },
