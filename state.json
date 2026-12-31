@@ -1,9 +1,11 @@
 {
 "alertas": {
 "cripto:BANANAUSDT": "c",
+"cripto:COWUSDT": "c",
 "cripto:TXUSDT": "maxv",
 "tradfi:ANDURILUSDT": "c",
 "tradfi:BBXUSDT": "c",
+"tradfi:CYPHUSDT": "c",
 "tradfi:NECUSDT": "maxc",
 "tradfi:TLTUSDT": "maxv",
 "tradfi:XBIUSDT": "maxv",
@@ -6011,6 +6013,30 @@
 {
 "e": "c",
 "m": "TradFi",
+"n": "CYPH",
+"r": [
+80.6,
+67.1,
+44.7,
+34.8
+],
+"t": "2026-12-31T13:27-03:00"
+},
+{
+"e": "c",
+"m": "Cripto",
+"n": "COW",
+"r": [
+80.1,
+83.6,
+68.2,
+58.7
+],
+"t": "2026-12-31T13:27-03:00"
+},
+{
+"e": "c",
+"m": "TradFi",
 "n": "RBRK",
 "r": [
 80.4,
@@ -9695,31 +9721,6 @@
 44.4
 ],
 "t": "2026-12-28T16:38-03:00"
-},
-{
-"e": "ta",
-"m": "Cripto",
-"n": "MEME",
-"r": [
-52.8,
-52.3,
-50.0,
-38.8
-],
-"t": "2026-12-28T16:30-03:00",
-"x": "1h +13,8% em 8h, volume 2,8x · 5m RSI 29,5 (1ª sobrevenda) · base 0,0003582"
-},
-{
-"e": "v",
-"m": "Cripto",
-"n": "CVC",
-"r": [
-20.0,
-29.4,
-31.9,
-44.4
-],
-"t": "2026-12-28T16:30-03:00"
 }
 ],
 "iniciado": true,
