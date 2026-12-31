@@ -3,6 +3,7 @@
 "cripto:MAGMAUSDT": "maxc",
 "cripto:TXUSDT": "v",
 "tradfi:ANDURILUSDT": "c",
+"tradfi:CSCOUSDT": "c",
 "tradfi:CYPHUSDT": "maxc",
 "tradfi:DJTUSDT": "maxv",
 "tradfi:FTNTUSDT": "maxc",
@@ -4121,7 +4122,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 0,
-"visto": 1798682100
+"visto": 1798682400
 },
 {
 "acerto": 0,
@@ -4150,7 +4151,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 0,
-"visto": 1798682100
+"visto": 1798682400
 },
 {
 "acerto": 0,
@@ -4179,7 +4180,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798682100
+"visto": 1798682400
 },
 {
 "acerto": 0,
@@ -4208,7 +4209,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798682100
+"visto": 1798682400
 },
 {
 "acerto": 0,
@@ -4237,7 +4238,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798682100
+"visto": 1798682400
 },
 {
 "acerto": 0,
@@ -4266,7 +4267,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 1,
-"visto": 1798682100
+"visto": 1798682400
 },
 {
 "acerto": 0,
@@ -4295,7 +4296,7 @@
 "tf": "4h",
 "titulo": "CUNHA DE ALTA ROMPENDO PARA BAIXO · 4h",
 "tp": 0,
-"visto": 1798682100
+"visto": 1798682400
 },
 {
 "acerto": 0,
@@ -4324,7 +4325,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798682100
+"visto": 1798682400
 },
 {
 "acerto": 0,
@@ -4353,7 +4354,36 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798682100
+"visto": 1798682400
+},
+{
+"acerto": 0,
+"casas": 1,
+"combo": "Exaustão · venda depois do pavio (1h)",
+"conf": "Pavio grande no topo depois de subida forte · vela seguinte não passou o pavio e fechou vermelha, perto da mínima",
+"entrada": 5329.1,
+"lado": "b",
+"n": 1,
+"nome": "BTCDOM",
+"nomes_takes": [
+"1R",
+"1,5R",
+"2R"
+],
+"stop": 5391.326570219331,
+"stop0": 5391.326570219331,
+"sym": "BTCDOMUSDT",
+"t": 1798682592,
+"takes": [
+5266.8734297806695,
+5235.760144671004,
+5204.646859561339
+],
+"teste": "No teste (18 meses): correção de 38,2% em 67% das vezes (sorteio 60%) · ganho médio pequeno",
+"tf": "1h",
+"titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
+"tp": 0,
+"visto": 1798682400
 }
 ],
 "avisado": true,
@@ -4992,7 +5022,7 @@
 }
 ],
 "ult": {
-"1h": 1798675200,
+"1h": 1798678800,
 "4h": 1798660800
 }
 },
@@ -5027,6 +5057,18 @@
 }
 },
 "historico": [
+{
+"e": "c",
+"m": "TradFi",
+"n": "CSCO",
+"r": [
+80.0,
+69.8,
+63.2,
+56.3
+],
+"t": "2026-12-30T23:00-03:00"
+},
 {
 "e": "c",
 "m": "TradFi",
@@ -8758,18 +8800,6 @@
 ],
 "t": "2026-12-28T10:17-03:00",
 "x": "Base do 4h · RSI 15m 71,2 · -0,9% da média 12"
-},
-{
-"e": "c",
-"m": "TradFi",
-"n": "GPRO",
-"r": [
-80.2,
-78.8,
-73.6,
-61.9
-],
-"t": "2026-12-28T10:13-03:00"
 }
 ],
 "iniciado": true,
