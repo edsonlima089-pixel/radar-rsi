@@ -2,7 +2,6 @@
 "alertas": {
 "cripto:BANUSDT": "maxc",
 "cripto:MAGMAUSDT": "maxc",
-"cripto:TXUSDT": "maxv",
 "tradfi:ANDURILUSDT": "c",
 "tradfi:CSCOUSDT": "c",
 "tradfi:CYPHUSDT": "maxc",
