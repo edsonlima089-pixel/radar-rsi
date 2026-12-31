@@ -1,6 +1,5 @@
 {
 "alertas": {
-"cripto:BANANAUSDT": "c",
 "cripto:MAGMAUSDT": "maxc",
 "cripto:TXUSDT": "maxv",
 "tradfi:BBXUSDT": "maxc",
