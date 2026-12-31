@@ -4,6 +4,7 @@
 "cripto:TXUSDT": "maxv",
 "tradfi:ANDURILUSDT": "c",
 "tradfi:BBXUSDT": "c",
+"tradfi:CSCOUSDT": "c",
 "tradfi:CYPHUSDT": "maxc",
 "tradfi:DJTUSDT": "maxv",
 "tradfi:FTNTUSDT": "maxc",
@@ -5060,6 +5061,18 @@
 {
 "e": "c",
 "m": "TradFi",
+"n": "CSCO",
+"r": [
+80.0,
+69.8,
+63.5,
+56.2
+],
+"t": "2026-12-30T23:36-03:00"
+},
+{
+"e": "c",
+"m": "TradFi",
 "n": "BBX",
 "r": [
 80.1,
@@ -8784,19 +8797,6 @@
 ],
 "t": "2026-12-28T10:25-03:00",
 "x": "Base do 4h · RSI 15m 71,2 · -4,8% da média 12"
-},
-{
-"e": "bb",
-"m": "Cripto",
-"n": "ALCH",
-"r": [
-40.1,
-46.5,
-48.9,
-70.7
-],
-"t": "2026-12-28T10:21-03:00",
-"x": "Base do 4h · RSI 15m 70,7 · -1,9% da média 12"
 }
 ],
 "iniciado": true,
