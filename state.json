@@ -6,7 +6,6 @@
 "tradfi:BBXUSDT": "c",
 "tradfi:DJTUSDT": "v",
 "tradfi:NECUSDT": "maxc",
-"tradfi:RBRKUSDT": "c",
 "tradfi:TLTUSDT": "maxv",
 "tradfi:XBIUSDT": "maxv",
 "tradfi:XLEUSDT": "maxc",
@@ -4120,7 +4119,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 0,
-"visto": 1798733100
+"visto": 1798733400
 },
 {
 "acerto": 0,
@@ -4149,7 +4148,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 0,
-"visto": 1798733100
+"visto": 1798733400
 },
 {
 "acerto": 0,
@@ -4178,7 +4177,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 1,
-"visto": 1798733100
+"visto": 1798733400
 },
 {
 "acerto": 0,
@@ -4207,7 +4206,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 1,
-"visto": 1798733100
+"visto": 1798733400
 },
 {
 "acerto": 0,
@@ -4236,7 +4235,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798733100
+"visto": 1798733400
 },
 {
 "acerto": 0,
@@ -4265,7 +4264,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798733100
+"visto": 1798733400
 },
 {
 "acerto": 0,
@@ -4294,7 +4293,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798733100
+"visto": 1798733400
 },
 {
 "acerto": 0,
@@ -4323,7 +4322,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798733100
+"visto": 1798733400
 },
 {
 "acerto": 0,
@@ -4352,7 +4351,7 @@
 "tf": "4h",
 "titulo": "CUNHA DE ALTA ROMPENDO PARA BAIXO · 4h",
 "tp": 0,
-"visto": 1798733100
+"visto": 1798733400
 },
 {
 "acerto": 0,
@@ -4381,7 +4380,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798733100
+"visto": 1798733400
 },
 {
 "acerto": 0,
@@ -4410,36 +4409,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798733100
-},
-{
-"acerto": 0,
-"casas": 6,
-"combo": "Exaustão · venda depois do pavio (1h)",
-"conf": "Pavio grande no topo depois de subida forte · vela seguinte não passou o pavio e fechou vermelha, perto da mínima",
-"entrada": 0.03055,
-"lado": "b",
-"n": 1,
-"nome": "PHA",
-"nomes_takes": [
-"correção de 38,2%",
-"1,5R",
-"2R"
-],
-"stop": 0.03055,
-"stop0": 0.03131134814230877,
-"sym": "PHAUSDT",
-"t": 1798700547,
-"takes": [
-0.029911540000000004,
-0.029407977786536844,
-0.02902730371538246
-],
-"teste": "No teste (18 meses): correção de 38,2% em 67% das vezes (sorteio 60%) · ganho médio pequeno",
-"tf": "1h",
-"titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
-"tp": 2,
-"visto": 1798733100
+"visto": 1798733400
 },
 {
 "acerto": 0,
@@ -4468,7 +4438,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798733100
+"visto": 1798733400
 },
 {
 "acerto": 0,
@@ -4497,7 +4467,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 2,
-"visto": 1798733100
+"visto": 1798733400
 },
 {
 "acerto": 0,
@@ -4526,7 +4496,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 2,
-"visto": 1798733100
+"visto": 1798733400
 },
 {
 "acerto": 0,
@@ -4542,7 +4512,7 @@
 "1,5R",
 "2R"
 ],
-"stop": 0.033411771267781346,
+"stop": 0.03225,
 "stop0": 0.033411771267781346,
 "sym": "LAUSDT",
 "t": 1798707820,
@@ -4554,8 +4524,8 @@
 "teste": "No teste (18 meses): correção de 38,2% em 67% das vezes (sorteio 60%) · ganho médio pequeno",
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
-"tp": 0,
-"visto": 1798733100
+"tp": 1,
+"visto": 1798733400
 },
 {
 "acerto": 0,
@@ -4584,7 +4554,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798733100
+"visto": 1798733400
 },
 {
 "acerto": 0,
@@ -4613,7 +4583,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798733100
+"visto": 1798733400
 },
 {
 "acerto": 0,
@@ -4642,7 +4612,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798733100
+"visto": 1798733400
 },
 {
 "acerto": 0,
@@ -4671,7 +4641,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 1,
-"visto": 1798733100
+"visto": 1798733400
 },
 {
 "acerto": 0,
@@ -4700,7 +4670,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798733100
+"visto": 1798733400
 },
 {
 "acerto": 0,
@@ -4729,7 +4699,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 1,
-"visto": 1798733100
+"visto": 1798733400
 },
 {
 "acerto": 0,
@@ -4758,7 +4728,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 1,
-"visto": 1798733100
+"visto": 1798733400
 },
 {
 "acerto": 0,
@@ -4787,7 +4757,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 2,
-"visto": 1798733100
+"visto": 1798733400
 },
 {
 "acerto": 0,
@@ -4816,7 +4786,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798733100
+"visto": 1798733400
 },
 {
 "acerto": 0,
@@ -4845,7 +4815,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 1,
-"visto": 1798733100
+"visto": 1798733400
 },
 {
 "acerto": 0,
@@ -4874,7 +4844,7 @@
 "tf": "4h",
 "titulo": "CUNHA DE ALTA ROMPENDO PARA BAIXO · 4h",
 "tp": 0,
-"visto": 1798733100
+"visto": 1798733400
 },
 {
 "acerto": 0,
@@ -4903,7 +4873,7 @@
 "tf": "4h",
 "titulo": "CUNHA DE ALTA ROMPENDO PARA BAIXO · 4h",
 "tp": 0,
-"visto": 1798733100
+"visto": 1798733400
 },
 {
 "acerto": 0,
@@ -4932,7 +4902,7 @@
 "tf": "4h",
 "titulo": "CUNHA DE ALTA ROMPENDO PARA BAIXO · 4h",
 "tp": 0,
-"visto": 1798733100
+"visto": 1798733400
 }
 ],
 "avisado": true,
@@ -4942,6 +4912,39 @@
 "avisado5": true,
 "avisado6": true,
 "fechadas": [
+{
+"acerto": 0,
+"casas": 6,
+"combo": "Exaustão · venda depois do pavio (1h)",
+"conf": "Pavio grande no topo depois de subida forte · vela seguinte não passou o pavio e fechou vermelha, perto da mínima",
+"entrada": 0.03055,
+"fim": "Take 3",
+"lado": "b",
+"n": 1,
+"nome": "PHA",
+"nomes_takes": [
+"correção de 38,2%",
+"1,5R",
+"2R"
+],
+"r": 1.4,
+"saida": 0.02902730371538246,
+"stop": 0.03055,
+"stop0": 0.03131134814230877,
+"sym": "PHAUSDT",
+"t": 1798700547,
+"takes": [
+0.029911540000000004,
+0.029407977786536844,
+0.02902730371538246
+],
+"teste": "No teste (18 meses): correção de 38,2% em 67% das vezes (sorteio 60%) · ganho médio pequeno",
+"tf": "1h",
+"tf_fim": 1798733600,
+"titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
+"tp": 3,
+"visto": 1798733400
+},
 {
 "acerto": 0,
 "casas": 6,
