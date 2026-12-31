@@ -4124,94 +4124,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 0,
-"visto": 1798676700
-},
-{
-"acerto": 0,
-"casas": 6,
-"combo": "Fibonacci 61,8% · vela fecha a favor",
-"conf": "BTC abaixo da média de 50 dias · abaixo da EMA 200 do 4h · MACD negativo",
-"entrada": 0.04416,
-"lado": "b",
-"n": 1,
-"nome": "SKY",
-"nomes_takes": [
-"1R",
-"2R",
-"3R"
-],
-"stop": 0.04416,
-"stop0": 0.04561838339265645,
-"sym": "SKYUSDT",
-"t": 1798632232,
-"takes": [
-0.04270161660734355,
-0.0412432332146871,
-0.03978484982203065
-],
-"teste": "No teste (18 meses, BTC em baixa): Take 1 58% · Take 2 35% · Take 3 20%",
-"tf": "4h",
-"titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
-"tp": 1,
-"visto": 1798676700
-},
-{
-"acerto": 0,
-"casas": 8,
-"combo": "Fibonacci 61,8% · vela fecha a favor",
-"conf": "BTC abaixo da média de 50 dias · abaixo da EMA 200 do 4h · MACD negativo",
-"entrada": 0.00095,
-"lado": "b",
-"n": 1,
-"nome": "NOM",
-"nomes_takes": [
-"1R",
-"2R",
-"3R"
-],
-"stop": 0.0009871822115381963,
-"stop0": 0.0009871822115381963,
-"sym": "NOMUSDT",
-"t": 1798632232,
-"takes": [
-0.0009128177884618037,
-0.0008756355769236073,
-0.000838453365385411
-],
-"teste": "No teste (18 meses, BTC em baixa): Take 1 58% · Take 2 35% · Take 3 20%",
-"tf": "4h",
-"titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
-"tp": 0,
-"visto": 1798676700
-},
-{
-"acerto": 0,
-"casas": 6,
-"combo": "Fibonacci 61,8% · vela fecha a favor",
-"conf": "BTC abaixo da média de 50 dias · abaixo da EMA 200 do 4h · MACD negativo",
-"entrada": 0.06656,
-"lado": "b",
-"n": 1,
-"nome": "SYRUP",
-"nomes_takes": [
-"1R",
-"2R",
-"3R"
-],
-"stop": 0.06987887707447393,
-"stop0": 0.06987887707447393,
-"sym": "SYRUPUSDT",
-"t": 1798632232,
-"takes": [
-0.06324112292552606,
-0.05992224585105212,
-0.05660336877657818
-],
-"teste": "No teste (18 meses, BTC em baixa): Take 1 58% · Take 2 35% · Take 3 20%",
-"tf": "4h",
-"titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
-"tp": 0,
-"visto": 1798676700
+"visto": 1798677000
 },
 {
 "acerto": 0,
@@ -4240,7 +4153,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 0,
-"visto": 1798676700
+"visto": 1798677000
 },
 {
 "acerto": 0,
@@ -4269,7 +4182,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798676700
+"visto": 1798677000
 },
 {
 "acerto": 0,
@@ -4298,7 +4211,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798676700
+"visto": 1798677000
 },
 {
 "acerto": 0,
@@ -4327,7 +4240,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 1,
-"visto": 1798676700
+"visto": 1798677000
 },
 {
 "acerto": 0,
@@ -4356,7 +4269,7 @@
 "tf": "4h",
 "titulo": "BANDEIRA DE BAIXA · REPIQUE NO 38,2% · 4h",
 "tp": 1,
-"visto": 1798676700
+"visto": 1798677000
 },
 {
 "acerto": 0,
@@ -4385,7 +4298,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 0,
-"visto": 1798676700
+"visto": 1798677000
 },
 {
 "acerto": 0,
@@ -4414,7 +4327,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798676700
+"visto": 1798677000
 },
 {
 "acerto": 0,
@@ -4443,36 +4356,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798676700
-},
-{
-"acerto": 0,
-"casas": 6,
-"combo": "Exaustão · venda depois do pavio (1h)",
-"conf": "Pavio grande no topo depois de subida forte · vela seguinte não passou o pavio e fechou vermelha, perto da mínima",
-"entrada": 0.01262,
-"lado": "b",
-"n": 1,
-"nome": "AEON",
-"nomes_takes": [
-"1R",
-"1,5R",
-"2R"
-],
-"stop": 0.013012185544143124,
-"stop0": 0.013012185544143124,
-"sym": "AEONUSDT",
-"t": 1798657312,
-"takes": [
-0.012227814455856875,
-0.012031721683785312,
-0.01183562891171375
-],
-"teste": "No teste (18 meses): correção de 38,2% em 67% das vezes (sorteio 60%) · ganho médio pequeno",
-"tf": "1h",
-"titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
-"tp": 0,
-"visto": 1798676700
+"visto": 1798677000
 },
 {
 "acerto": 0,
@@ -4501,7 +4385,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 1,
-"visto": 1798676700
+"visto": 1798677000
 },
 {
 "acerto": 0,
@@ -4530,7 +4414,7 @@
 "tf": "4h",
 "titulo": "BANDEIRA DE BAIXA · REPIQUE NO 38,2% · 4h",
 "tp": 0,
-"visto": 1798676700
+"visto": 1798677000
 },
 {
 "acerto": 0,
@@ -4559,7 +4443,7 @@
 "tf": "4h",
 "titulo": "CUNHA DE ALTA ROMPENDO PARA BAIXO · 4h",
 "tp": 0,
-"visto": 1798676700
+"visto": 1798677000
 },
 {
 "acerto": 0,
@@ -4588,7 +4472,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798676700
+"visto": 1798677000
 },
 {
 "acerto": 0,
@@ -4617,7 +4501,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798676700
+"visto": 1798677000
 }
 ],
 "avisado": true,
@@ -4627,6 +4511,138 @@
 "avisado5": true,
 "avisado6": true,
 "fechadas": [
+{
+"acerto": 0,
+"casas": 6,
+"combo": "Exaustão · venda depois do pavio (1h)",
+"conf": "Pavio grande no topo depois de subida forte · vela seguinte não passou o pavio e fechou vermelha, perto da mínima",
+"entrada": 0.01262,
+"fim": "Stop",
+"lado": "b",
+"n": 1,
+"nome": "AEON",
+"nomes_takes": [
+"1R",
+"1,5R",
+"2R"
+],
+"r": -1.04,
+"saida": 0.013012185544143124,
+"stop": 0.013012185544143124,
+"stop0": 0.013012185544143124,
+"sym": "AEONUSDT",
+"t": 1798657312,
+"takes": [
+0.012227814455856875,
+0.012031721683785312,
+0.01183562891171375
+],
+"teste": "No teste (18 meses): correção de 38,2% em 67% das vezes (sorteio 60%) · ganho médio pequeno",
+"tf": "1h",
+"tf_fim": 1798677047,
+"titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
+"tp": 0,
+"visto": 1798677000
+},
+{
+"acerto": 0,
+"casas": 6,
+"combo": "Fibonacci 61,8% · vela fecha a favor",
+"conf": "BTC abaixo da média de 50 dias · abaixo da EMA 200 do 4h · MACD negativo",
+"entrada": 0.06656,
+"fim": "Stop",
+"lado": "b",
+"n": 1,
+"nome": "SYRUP",
+"nomes_takes": [
+"1R",
+"2R",
+"3R"
+],
+"r": -1.02,
+"saida": 0.06987887707447393,
+"stop": 0.06987887707447393,
+"stop0": 0.06987887707447393,
+"sym": "SYRUPUSDT",
+"t": 1798632232,
+"takes": [
+0.06324112292552606,
+0.05992224585105212,
+0.05660336877657818
+],
+"teste": "No teste (18 meses, BTC em baixa): Take 1 58% · Take 2 35% · Take 3 20%",
+"tf": "4h",
+"tf_fim": 1798677047,
+"titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
+"tp": 0,
+"visto": 1798677000
+},
+{
+"acerto": 0,
+"casas": 8,
+"combo": "Fibonacci 61,8% · vela fecha a favor",
+"conf": "BTC abaixo da média de 50 dias · abaixo da EMA 200 do 4h · MACD negativo",
+"entrada": 0.00095,
+"fim": "Stop",
+"lado": "b",
+"n": 1,
+"nome": "NOM",
+"nomes_takes": [
+"1R",
+"2R",
+"3R"
+],
+"r": -1.03,
+"saida": 0.0009871822115381963,
+"stop": 0.0009871822115381963,
+"stop0": 0.0009871822115381963,
+"sym": "NOMUSDT",
+"t": 1798632232,
+"takes": [
+0.0009128177884618037,
+0.0008756355769236073,
+0.000838453365385411
+],
+"teste": "No teste (18 meses, BTC em baixa): Take 1 58% · Take 2 35% · Take 3 20%",
+"tf": "4h",
+"tf_fim": 1798677047,
+"titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
+"tp": 0,
+"visto": 1798677000
+},
+{
+"acerto": 0,
+"casas": 6,
+"combo": "Fibonacci 61,8% · vela fecha a favor",
+"conf": "BTC abaixo da média de 50 dias · abaixo da EMA 200 do 4h · MACD negativo",
+"entrada": 0.04416,
+"fim": "Stop na entrada depois do Take 1",
+"lado": "b",
+"n": 1,
+"nome": "SKY",
+"nomes_takes": [
+"1R",
+"2R",
+"3R"
+],
+"r": 0.3,
+"saida": 0.04416,
+"stop": 0.04416,
+"stop0": 0.04561838339265645,
+"sym": "SKYUSDT",
+"t": 1798632232,
+"takes": [
+0.04270161660734355,
+0.0412432332146871,
+0.03978484982203065
+],
+"teste": "No teste (18 meses, BTC em baixa): Take 1 58% · Take 2 35% · Take 3 20%",
+"tf": "4h",
+"tf_fim": 1798677047,
+"titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
+"tp": 1,
+"visto": 1798677000
+},
 {
 "acerto": 0,
 "casas": 5,
