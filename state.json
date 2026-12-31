@@ -3,7 +3,7 @@
 "cripto:MAGMAUSDT": "maxc",
 "cripto:TXUSDT": "maxv",
 "tradfi:ANDURILUSDT": "c",
-"tradfi:BBXUSDT": "c",
+"tradfi:BBXUSDT": "maxc",
 "tradfi:CSCOUSDT": "c",
 "tradfi:CYPHUSDT": "maxc",
 "tradfi:DJTUSDT": "maxv",
@@ -4123,7 +4123,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 0,
-"visto": 1798687200
+"visto": 1798687500
 },
 {
 "acerto": 0,
@@ -4152,7 +4152,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 0,
-"visto": 1798687200
+"visto": 1798687500
 },
 {
 "acerto": 0,
@@ -4181,7 +4181,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798687200
+"visto": 1798687500
 },
 {
 "acerto": 0,
@@ -4210,7 +4210,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798687200
+"visto": 1798687500
 },
 {
 "acerto": 0,
@@ -4239,7 +4239,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798687200
+"visto": 1798687500
 },
 {
 "acerto": 0,
@@ -4268,7 +4268,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 1,
-"visto": 1798687200
+"visto": 1798687500
 },
 {
 "acerto": 0,
@@ -4297,7 +4297,7 @@
 "tf": "4h",
 "titulo": "CUNHA DE ALTA ROMPENDO PARA BAIXO · 4h",
 "tp": 0,
-"visto": 1798687200
+"visto": 1798687500
 },
 {
 "acerto": 0,
@@ -4326,7 +4326,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798687200
+"visto": 1798687500
 },
 {
 "acerto": 0,
@@ -4355,7 +4355,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798687200
+"visto": 1798687500
 },
 {
 "acerto": 0,
@@ -4384,7 +4384,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798687200
+"visto": 1798687500
 },
 {
 "acerto": 0,
@@ -4413,7 +4413,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798687200
+"visto": 1798687500
 },
 {
 "acerto": 0,
@@ -4442,7 +4442,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798687200
+"visto": 1798687500
 },
 {
 "acerto": 0,
@@ -4471,7 +4471,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798687200
+"visto": 1798687500
 },
 {
 "acerto": 0,
@@ -4500,7 +4500,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798687200
+"visto": 1798687500
 }
 ],
 "avisado": true,
@@ -5174,6 +5174,18 @@
 }
 },
 "historico": [
+{
+"e": "maxc",
+"m": "TradFi",
+"n": "BBX",
+"r": [
+80.7,
+78.7,
+76.3,
+71.1
+],
+"t": "2026-12-31T00:24-03:00"
+},
 {
 "e": "c",
 "m": "TradFi",
@@ -8900,19 +8912,6 @@
 ],
 "t": "2026-12-28T10:29-03:00",
 "x": "Base do semanal · RSI 4h 75,7 + RSI 5m 78,1"
-},
-{
-"e": "bb",
-"m": "Cripto",
-"n": "USELESS",
-"r": [
-55.3,
-42.7,
-47.0,
-71.2
-],
-"t": "2026-12-28T10:25-03:00",
-"x": "Base do 4h · RSI 15m 71,2 · -4,8% da média 12"
 }
 ],
 "iniciado": true,
