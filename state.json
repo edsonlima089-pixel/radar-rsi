@@ -2,7 +2,6 @@
 "alertas": {
 "cripto:MAGMAUSDT": "maxc",
 "cripto:TXUSDT": "maxv",
-"tradfi:BBXUSDT": "maxc",
 "tradfi:CYPHUSDT": "maxc",
 "tradfi:DJTUSDT": "v",
 "tradfi:FTNTUSDT": "maxc",
@@ -9530,7 +9529,7 @@
 }
 ],
 "iniciado": true,
-"resumo": "2026-12-30",
+"resumo": "2026-12-31",
 "semana": "2026-53",
 "tendencia": {
 "cripto:1000RATSUSDT": "b1798430400",
