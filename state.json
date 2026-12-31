@@ -4117,7 +4117,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 1,
-"visto": 1798747800
+"visto": 1798748100
 },
 {
 "acerto": 0,
@@ -4146,7 +4146,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 0,
-"visto": 1798747800
+"visto": 1798748100
 },
 {
 "acerto": 0,
@@ -4175,7 +4175,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 1,
-"visto": 1798747800
+"visto": 1798748100
 },
 {
 "acerto": 0,
@@ -4204,7 +4204,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 2,
-"visto": 1798747800
+"visto": 1798748100
 },
 {
 "acerto": 0,
@@ -4233,7 +4233,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798747800
+"visto": 1798748100
 },
 {
 "acerto": 0,
@@ -4262,7 +4262,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798747800
+"visto": 1798748100
 },
 {
 "acerto": 0,
@@ -4291,7 +4291,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798747800
+"visto": 1798748100
 },
 {
 "acerto": 0,
@@ -4320,36 +4320,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798747800
-},
-{
-"acerto": 0,
-"casas": 5,
-"combo": "Cunha de alta (subindo) · rompe para baixo",
-"conf": "BTC abaixo da média de 50 dias · moeda abaixo da média de 50 dias · MACD negativo",
-"entrada": 0.7152,
-"lado": "b",
-"n": 1,
-"nome": "DGAI",
-"nomes_takes": [
-"1R",
-"1.5R",
-"2R"
-],
-"stop": 0.7247707516114822,
-"stop0": 0.7247707516114822,
-"sym": "DGAIUSDT",
-"t": 1798689803,
-"takes": [
-0.7056292483885177,
-0.7008438725827766,
-0.6960584967770355
-],
-"teste": "No teste (18 meses, BTC em baixa): Take 1 acertou 65% (58–73% por semestre)",
-"tf": "4h",
-"titulo": "CUNHA DE ALTA ROMPENDO PARA BAIXO · 4h",
-"tp": 0,
-"visto": 1798747800
+"visto": 1798748100
 },
 {
 "acerto": 0,
@@ -4378,7 +4349,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798747800
+"visto": 1798748100
 },
 {
 "acerto": 0,
@@ -4407,7 +4378,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 1,
-"visto": 1798747800
+"visto": 1798748100
 },
 {
 "acerto": 0,
@@ -4436,7 +4407,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798747800
+"visto": 1798748100
 },
 {
 "acerto": 0,
@@ -4465,7 +4436,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 2,
-"visto": 1798747800
+"visto": 1798748100
 },
 {
 "acerto": 0,
@@ -4494,7 +4465,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 2,
-"visto": 1798747800
+"visto": 1798748100
 },
 {
 "acerto": 0,
@@ -4523,7 +4494,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 1,
-"visto": 1798747800
+"visto": 1798748100
 },
 {
 "acerto": 0,
@@ -4552,7 +4523,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798747800
+"visto": 1798748100
 },
 {
 "acerto": 0,
@@ -4581,7 +4552,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798747800
+"visto": 1798748100
 },
 {
 "acerto": 0,
@@ -4610,7 +4581,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798747800
+"visto": 1798748100
 },
 {
 "acerto": 0,
@@ -4639,7 +4610,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 1,
-"visto": 1798747800
+"visto": 1798748100
 },
 {
 "acerto": 0,
@@ -4668,7 +4639,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 1,
-"visto": 1798747800
+"visto": 1798748100
 },
 {
 "acerto": 0,
@@ -4697,7 +4668,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 1,
-"visto": 1798747800
+"visto": 1798748100
 },
 {
 "acerto": 0,
@@ -4726,7 +4697,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 2,
-"visto": 1798747800
+"visto": 1798748100
 },
 {
 "acerto": 0,
@@ -4755,7 +4726,7 @@
 "tf": "4h",
 "titulo": "CUNHA DE ALTA ROMPENDO PARA BAIXO · 4h",
 "tp": 0,
-"visto": 1798747800
+"visto": 1798748100
 },
 {
 "acerto": 0,
@@ -4784,7 +4755,7 @@
 "tf": "4h",
 "titulo": "CUNHA DE ALTA ROMPENDO PARA BAIXO · 4h",
 "tp": 0,
-"visto": 1798747800
+"visto": 1798748100
 },
 {
 "acerto": 0,
@@ -4813,7 +4784,7 @@
 "tf": "4h",
 "titulo": "CUNHA DE ALTA ROMPENDO PARA BAIXO · 4h",
 "tp": 0,
-"visto": 1798747800
+"visto": 1798748100
 },
 {
 "acerto": 0,
@@ -4842,7 +4813,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798747800
+"visto": 1798748100
 },
 {
 "acerto": 0,
@@ -4871,7 +4842,7 @@
 "tf": "4h",
 "titulo": "EXAUSTÃO NO FUNDO (QUEDA DE 15%+) · 4h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798747800
+"visto": 1798748100
 }
 ],
 "avisado": true,
@@ -4881,6 +4852,39 @@
 "avisado5": true,
 "avisado6": true,
 "fechadas": [
+{
+"acerto": 0,
+"casas": 5,
+"combo": "Cunha de alta (subindo) · rompe para baixo",
+"conf": "BTC abaixo da média de 50 dias · moeda abaixo da média de 50 dias · MACD negativo",
+"entrada": 0.7152,
+"fim": "Stop",
+"lado": "b",
+"n": 1,
+"nome": "DGAI",
+"nomes_takes": [
+"1R",
+"1.5R",
+"2R"
+],
+"r": -1.09,
+"saida": 0.7247707516114822,
+"stop": 0.7247707516114822,
+"stop0": 0.7247707516114822,
+"sym": "DGAIUSDT",
+"t": 1798689803,
+"takes": [
+0.7056292483885177,
+0.7008438725827766,
+0.6960584967770355
+],
+"teste": "No teste (18 meses, BTC em baixa): Take 1 acertou 65% (58–73% por semestre)",
+"tf": "4h",
+"tf_fim": 1798748295,
+"titulo": "CUNHA DE ALTA ROMPENDO PARA BAIXO · 4h",
+"tp": 0,
+"visto": 1798748100
+},
 {
 "acerto": 0,
 "casas": 6,
