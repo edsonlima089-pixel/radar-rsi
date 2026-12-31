@@ -4,6 +4,7 @@
 "cripto:TXUSDT": "maxv",
 "tradfi:ANDURILUSDT": "c",
 "tradfi:BBXUSDT": "maxc",
+"tradfi:COPPERUSDT": "maxc",
 "tradfi:CSCOUSDT": "c",
 "tradfi:CYPHUSDT": "maxc",
 "tradfi:DJTUSDT": "maxv",
@@ -12,6 +13,7 @@
 "tradfi:RBRKUSDT": "maxc",
 "tradfi:TLTUSDT": "v",
 "tradfi:XBIUSDT": "v",
+"tradfi:XCUUSDT": "maxc",
 "tradfi:XLEUSDT": "c",
 "tradfi:XLIUSDT": "maxc"
 },
@@ -4123,7 +4125,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 0,
-"visto": 1798689300
+"visto": 1798689600
 },
 {
 "acerto": 0,
@@ -4152,7 +4154,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 0,
-"visto": 1798689300
+"visto": 1798689600
 },
 {
 "acerto": 0,
@@ -4181,7 +4183,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798689300
+"visto": 1798689600
 },
 {
 "acerto": 0,
@@ -4210,7 +4212,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798689300
+"visto": 1798689600
 },
 {
 "acerto": 0,
@@ -4239,7 +4241,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798689300
+"visto": 1798689600
 },
 {
 "acerto": 0,
@@ -4268,7 +4270,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 1,
-"visto": 1798689300
+"visto": 1798689600
 },
 {
 "acerto": 0,
@@ -4297,7 +4299,7 @@
 "tf": "4h",
 "titulo": "CUNHA DE ALTA ROMPENDO PARA BAIXO · 4h",
 "tp": 0,
-"visto": 1798689300
+"visto": 1798689600
 },
 {
 "acerto": 0,
@@ -4326,7 +4328,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798689300
+"visto": 1798689600
 },
 {
 "acerto": 0,
@@ -4355,7 +4357,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798689300
+"visto": 1798689600
 },
 {
 "acerto": 0,
@@ -4384,7 +4386,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798689300
+"visto": 1798689600
 },
 {
 "acerto": 0,
@@ -4413,7 +4415,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798689300
+"visto": 1798689600
 },
 {
 "acerto": 0,
@@ -4442,7 +4444,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798689300
+"visto": 1798689600
 },
 {
 "acerto": 0,
@@ -4471,7 +4473,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798689300
+"visto": 1798689600
 },
 {
 "acerto": 0,
@@ -4500,7 +4502,36 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798689300
+"visto": 1798689600
+},
+{
+"acerto": 0,
+"casas": 5,
+"combo": "Cunha de alta (subindo) · rompe para baixo",
+"conf": "BTC abaixo da média de 50 dias · moeda abaixo da média de 50 dias · MACD negativo",
+"entrada": 0.7152,
+"lado": "b",
+"n": 1,
+"nome": "DGAI",
+"nomes_takes": [
+"1R",
+"1.5R",
+"2R"
+],
+"stop": 0.7247707516114822,
+"stop0": 0.7247707516114822,
+"sym": "DGAIUSDT",
+"t": 1798689803,
+"takes": [
+0.7056292483885177,
+0.7008438725827766,
+0.6960584967770355
+],
+"teste": "No teste (18 meses, BTC em baixa): Take 1 acertou 65% (58–73% por semestre)",
+"tf": "4h",
+"titulo": "CUNHA DE ALTA ROMPENDO PARA BAIXO · 4h",
+"tp": 0,
+"visto": 1798689600
 }
 ],
 "avisado": true,
@@ -5139,8 +5170,8 @@
 }
 ],
 "ult": {
-"1h": 1798682400,
-"4h": 1798660800
+"1h": 1798686000,
+"4h": 1798675200
 }
 },
 "entradas": {
@@ -5174,6 +5205,30 @@
 }
 },
 "historico": [
+{
+"e": "maxc",
+"m": "TradFi",
+"n": "XCU",
+"r": [
+80.2,
+90.8,
+94.6,
+96.2
+],
+"t": "2026-12-31T01:00-03:00"
+},
+{
+"e": "maxc",
+"m": "TradFi",
+"n": "COPPER",
+"r": [
+80.1,
+90.6,
+94.5,
+95.3
+],
+"t": "2026-12-31T01:00-03:00"
+},
 {
 "e": "maxc",
 "m": "TradFi",
@@ -8884,32 +8939,6 @@
 ],
 "t": "2026-12-28T11:22-03:00",
 "x": "Base do semanal · RSI 4h 75,0 + RSI 5m 70,1"
-},
-{
-"e": "eb",
-"m": "Cripto",
-"n": "OKB",
-"r": [
-56.9,
-70.4,
-75.6,
-74.2
-],
-"t": "2026-12-28T11:10-03:00",
-"x": "Base do semanal · RSI 4h 70,4 + RSI 5m 70,7"
-},
-{
-"e": "bb",
-"m": "Cripto",
-"n": "OKB",
-"r": [
-56.9,
-70.4,
-75.6,
-74.2
-],
-"t": "2026-12-28T11:10-03:00",
-"x": "Base do semanal · RSI 4h 70,4 · -6,0% da média 12"
 }
 ],
 "iniciado": true,
