@@ -7,7 +7,6 @@
 "tradfi:ANDURILUSDT": "c",
 "tradfi:CYPHUSDT": "maxc",
 "tradfi:DJTUSDT": "v",
-"tradfi:FTNTUSDT": "maxc",
 "tradfi:NECUSDT": "maxc",
 "tradfi:RBRKUSDT": "maxc",
 "tradfi:TLTUSDT": "maxv",
@@ -4123,7 +4122,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 0,
-"visto": 1798727400
+"visto": 1798727700
 },
 {
 "acerto": 0,
@@ -4152,7 +4151,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 0,
-"visto": 1798727400
+"visto": 1798727700
 },
 {
 "acerto": 0,
@@ -4181,7 +4180,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 1,
-"visto": 1798727400
+"visto": 1798727700
 },
 {
 "acerto": 0,
@@ -4210,7 +4209,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 1,
-"visto": 1798727400
+"visto": 1798727700
 },
 {
 "acerto": 0,
@@ -4239,7 +4238,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798727400
+"visto": 1798727700
 },
 {
 "acerto": 0,
@@ -4268,7 +4267,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798727400
+"visto": 1798727700
 },
 {
 "acerto": 0,
@@ -4297,7 +4296,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798727400
+"visto": 1798727700
 },
 {
 "acerto": 0,
@@ -4326,7 +4325,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798727400
+"visto": 1798727700
 },
 {
 "acerto": 0,
@@ -4355,7 +4354,7 @@
 "tf": "4h",
 "titulo": "CUNHA DE ALTA ROMPENDO PARA BAIXO · 4h",
 "tp": 0,
-"visto": 1798727400
+"visto": 1798727700
 },
 {
 "acerto": 0,
@@ -4384,7 +4383,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798727400
+"visto": 1798727700
 },
 {
 "acerto": 0,
@@ -4413,7 +4412,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798727400
+"visto": 1798727700
 },
 {
 "acerto": 0,
@@ -4442,7 +4441,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 1,
-"visto": 1798727400
+"visto": 1798727700
 },
 {
 "acerto": 0,
@@ -4471,7 +4470,7 @@
 "tf": "4h",
 "titulo": "VENDA NO TOPO DO TRIÂNGULO SIMÉTRICO · 4h",
 "tp": 0,
-"visto": 1798727400
+"visto": 1798727700
 },
 {
 "acerto": 0,
@@ -4500,7 +4499,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798727400
+"visto": 1798727700
 },
 {
 "acerto": 0,
@@ -4529,7 +4528,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798727400
+"visto": 1798727700
 },
 {
 "acerto": 0,
@@ -4558,7 +4557,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798727400
+"visto": 1798727700
 },
 {
 "acerto": 0,
@@ -4587,7 +4586,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798727400
+"visto": 1798727700
 },
 {
 "acerto": 0,
@@ -4616,7 +4615,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798727400
+"visto": 1798727700
 },
 {
 "acerto": 0,
@@ -4645,7 +4644,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798727400
+"visto": 1798727700
 },
 {
 "acerto": 0,
@@ -4674,7 +4673,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798727400
+"visto": 1798727700
 },
 {
 "acerto": 0,
@@ -4703,7 +4702,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798727400
+"visto": 1798727700
 },
 {
 "acerto": 0,
@@ -4732,7 +4731,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798727400
+"visto": 1798727700
 },
 {
 "acerto": 0,
@@ -4761,7 +4760,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798727400
+"visto": 1798727700
 },
 {
 "acerto": 0,
@@ -4790,7 +4789,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798727400
+"visto": 1798727700
 },
 {
 "acerto": 0,
@@ -4819,7 +4818,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798727400
+"visto": 1798727700
 },
 {
 "acerto": 0,
@@ -4848,7 +4847,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798727400
+"visto": 1798727700
 },
 {
 "acerto": 0,
@@ -4877,7 +4876,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798727400
+"visto": 1798727700
 },
 {
 "acerto": 0,
@@ -4906,7 +4905,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798727400
+"visto": 1798727700
 },
 {
 "acerto": 0,
@@ -4935,7 +4934,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798727400
+"visto": 1798727700
 },
 {
 "acerto": 0,
@@ -4964,7 +4963,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798727400
+"visto": 1798727700
 }
 ],
 "avisado": true,
