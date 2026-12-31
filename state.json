@@ -4122,7 +4122,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 0,
-"visto": 1798703700
+"visto": 1798704000
 },
 {
 "acerto": 0,
@@ -4151,7 +4151,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 0,
-"visto": 1798703700
+"visto": 1798704000
 },
 {
 "acerto": 0,
@@ -4180,7 +4180,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798703700
+"visto": 1798704000
 },
 {
 "acerto": 0,
@@ -4209,7 +4209,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798703700
+"visto": 1798704000
 },
 {
 "acerto": 0,
@@ -4238,7 +4238,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 1,
-"visto": 1798703700
+"visto": 1798704000
 },
 {
 "acerto": 0,
@@ -4267,7 +4267,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798703700
+"visto": 1798704000
 },
 {
 "acerto": 0,
@@ -4296,7 +4296,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798703700
+"visto": 1798704000
 },
 {
 "acerto": 0,
@@ -4325,7 +4325,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 2,
-"visto": 1798703700
+"visto": 1798704000
 },
 {
 "acerto": 0,
@@ -4354,7 +4354,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798703700
+"visto": 1798704000
 },
 {
 "acerto": 0,
@@ -4383,7 +4383,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798703700
+"visto": 1798704000
 },
 {
 "acerto": 0,
@@ -4412,7 +4412,7 @@
 "tf": "4h",
 "titulo": "CUNHA DE ALTA ROMPENDO PARA BAIXO · 4h",
 "tp": 0,
-"visto": 1798703700
+"visto": 1798704000
 },
 {
 "acerto": 0,
@@ -4441,7 +4441,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798703700
+"visto": 1798704000
 },
 {
 "acerto": 0,
@@ -4470,7 +4470,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 1,
-"visto": 1798703700
+"visto": 1798704000
 },
 {
 "acerto": 0,
@@ -4499,7 +4499,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798703700
+"visto": 1798704000
 },
 {
 "acerto": 0,
@@ -4528,7 +4528,94 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798703700
+"visto": 1798704000
+},
+{
+"acerto": 0,
+"casas": 7,
+"combo": "Triângulo simétrico · toque na linha",
+"conf": "BTC abaixo da média de 50 dias · ADX acima de 25",
+"entrada": 0.003679,
+"lado": "b",
+"n": 1,
+"nome": "ASTR",
+"nomes_takes": [
+"1R",
+"1.5R",
+"2R"
+],
+"stop": 0.0037372605955612276,
+"stop0": 0.0037372605955612276,
+"sym": "ASTRUSDT",
+"t": 1798704154,
+"takes": [
+0.0036207394044387724,
+0.003591609106658159,
+0.003562478808877545
+],
+"teste": "No teste (18 meses, BTC em baixa): Take 1 acertou 64% (61–68% por semestre)",
+"tf": "4h",
+"titulo": "VENDA NO TOPO DO TRIÂNGULO SIMÉTRICO · 4h",
+"tp": 0,
+"visto": 1798704000
+},
+{
+"acerto": 0,
+"casas": 6,
+"combo": "Exaustão · venda depois do pavio (1h)",
+"conf": "Pavio grande no topo depois de subida forte · vela seguinte não passou o pavio e fechou vermelha, perto da mínima",
+"entrada": 0.09525,
+"lado": "b",
+"n": 1,
+"nome": "GTC",
+"nomes_takes": [
+"1R",
+"1,5R",
+"2R"
+],
+"stop": 0.09684836557834062,
+"stop0": 0.09684836557834062,
+"sym": "GTCUSDT",
+"t": 1798704154,
+"takes": [
+0.09365163442165939,
+0.09285245163248908,
+0.09205326884331877
+],
+"teste": "No teste (18 meses): correção de 38,2% em 67% das vezes (sorteio 60%) · ganho médio pequeno",
+"tf": "1h",
+"titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
+"tp": 0,
+"visto": 1798704000
+},
+{
+"acerto": 0,
+"casas": 6,
+"combo": "Exaustão · venda depois do pavio (1h)",
+"conf": "Pavio grande no topo depois de subida forte · vela seguinte não passou o pavio e fechou vermelha, perto da mínima",
+"entrada": 0.02308,
+"lado": "b",
+"n": 1,
+"nome": "ENJ",
+"nomes_takes": [
+"1R",
+"1,5R",
+"2R"
+],
+"stop": 0.027497501737430718,
+"stop0": 0.027497501737430718,
+"sym": "ENJUSDT",
+"t": 1798704154,
+"takes": [
+0.018662498262569282,
+0.016453747393853923,
+0.014244996525138564
+],
+"teste": "No teste (18 meses): correção de 38,2% em 67% das vezes (sorteio 60%) · ganho médio pequeno",
+"tf": "1h",
+"titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
+"tp": 0,
+"visto": 1798704000
 }
 ],
 "avisado": true,
@@ -5299,8 +5386,8 @@
 }
 ],
 "ult": {
-"1h": 1798696800,
-"4h": 1798675200
+"1h": 1798700400,
+"4h": 1798689600
 }
 },
 "entradas": {
