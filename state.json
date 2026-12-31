@@ -3,7 +3,6 @@
 "cripto:BANANAUSDT": "c",
 "cripto:TXUSDT": "maxv",
 "tradfi:ANDURILUSDT": "c",
-"tradfi:DJTUSDT": "v",
 "tradfi:NECUSDT": "maxc",
 "tradfi:RBRKUSDT": "c",
 "tradfi:TLTUSDT": "maxv",
@@ -4119,7 +4118,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 1,
-"visto": 1798740300
+"visto": 1798740600
 },
 {
 "acerto": 0,
@@ -4148,7 +4147,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 0,
-"visto": 1798740300
+"visto": 1798740600
 },
 {
 "acerto": 0,
@@ -4177,7 +4176,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 1,
-"visto": 1798740300
+"visto": 1798740600
 },
 {
 "acerto": 0,
@@ -4206,7 +4205,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 2,
-"visto": 1798740300
+"visto": 1798740600
 },
 {
 "acerto": 0,
@@ -4235,7 +4234,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798740300
+"visto": 1798740600
 },
 {
 "acerto": 0,
@@ -4264,7 +4263,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798740300
+"visto": 1798740600
 },
 {
 "acerto": 0,
@@ -4293,7 +4292,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798740300
+"visto": 1798740600
 },
 {
 "acerto": 0,
@@ -4322,7 +4321,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798740300
+"visto": 1798740600
 },
 {
 "acerto": 0,
@@ -4351,7 +4350,7 @@
 "tf": "4h",
 "titulo": "CUNHA DE ALTA ROMPENDO PARA BAIXO · 4h",
 "tp": 0,
-"visto": 1798740300
+"visto": 1798740600
 },
 {
 "acerto": 0,
@@ -4380,7 +4379,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798740300
+"visto": 1798740600
 },
 {
 "acerto": 0,
@@ -4409,7 +4408,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 1,
-"visto": 1798740300
+"visto": 1798740600
 },
 {
 "acerto": 0,
@@ -4438,7 +4437,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798740300
+"visto": 1798740600
 },
 {
 "acerto": 0,
@@ -4467,7 +4466,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 2,
-"visto": 1798740300
+"visto": 1798740600
 },
 {
 "acerto": 0,
@@ -4496,7 +4495,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 2,
-"visto": 1798740300
+"visto": 1798740600
 },
 {
 "acerto": 0,
@@ -4525,7 +4524,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 1,
-"visto": 1798740300
+"visto": 1798740600
 },
 {
 "acerto": 0,
@@ -4554,7 +4553,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798740300
+"visto": 1798740600
 },
 {
 "acerto": 0,
@@ -4583,7 +4582,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798740300
+"visto": 1798740600
 },
 {
 "acerto": 0,
@@ -4612,7 +4611,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798740300
+"visto": 1798740600
 },
 {
 "acerto": 0,
@@ -4641,7 +4640,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 1,
-"visto": 1798740300
+"visto": 1798740600
 },
 {
 "acerto": 0,
@@ -4670,7 +4669,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 1,
-"visto": 1798740300
+"visto": 1798740600
 },
 {
 "acerto": 0,
@@ -4699,7 +4698,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 1,
-"visto": 1798740300
+"visto": 1798740600
 },
 {
 "acerto": 0,
@@ -4728,7 +4727,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 2,
-"visto": 1798740300
+"visto": 1798740600
 },
 {
 "acerto": 0,
@@ -4757,7 +4756,7 @@
 "tf": "4h",
 "titulo": "CUNHA DE ALTA ROMPENDO PARA BAIXO · 4h",
 "tp": 0,
-"visto": 1798740300
+"visto": 1798740600
 },
 {
 "acerto": 0,
@@ -4786,7 +4785,7 @@
 "tf": "4h",
 "titulo": "CUNHA DE ALTA ROMPENDO PARA BAIXO · 4h",
 "tp": 0,
-"visto": 1798740300
+"visto": 1798740600
 },
 {
 "acerto": 0,
@@ -4815,7 +4814,7 @@
 "tf": "4h",
 "titulo": "CUNHA DE ALTA ROMPENDO PARA BAIXO · 4h",
 "tp": 0,
-"visto": 1798740300
+"visto": 1798740600
 }
 ],
 "avisado": true,
