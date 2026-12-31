@@ -4124,7 +4124,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 0,
-"visto": 1798697100
+"visto": 1798697400
 },
 {
 "acerto": 0,
@@ -4153,7 +4153,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 0,
-"visto": 1798697100
+"visto": 1798697400
 },
 {
 "acerto": 0,
@@ -4182,7 +4182,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798697100
+"visto": 1798697400
 },
 {
 "acerto": 0,
@@ -4211,7 +4211,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798697100
+"visto": 1798697400
 },
 {
 "acerto": 0,
@@ -4240,7 +4240,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 1,
-"visto": 1798697100
+"visto": 1798697400
 },
 {
 "acerto": 0,
@@ -4269,36 +4269,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798697100
-},
-{
-"acerto": 0,
-"casas": 6,
-"combo": "Exaustão · venda depois do pavio (1h)",
-"conf": "Pavio grande no topo depois de subida forte · vela seguinte não passou o pavio e fechou vermelha, perto da mínima",
-"entrada": 0.02098,
-"lado": "b",
-"n": 1,
-"nome": "ENJ",
-"nomes_takes": [
-"1R",
-"1,5R",
-"2R"
-],
-"stop": 0.02598995975573974,
-"stop0": 0.02598995975573974,
-"sym": "ENJUSDT",
-"t": 1798671680,
-"takes": [
-0.015970040244260256,
-0.013465060366390384,
-0.010960080488520513
-],
-"teste": "No teste (18 meses): correção de 38,2% em 67% das vezes (sorteio 60%) · ganho médio pequeno",
-"tf": "1h",
-"titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
-"tp": 0,
-"visto": 1798697100
+"visto": 1798697400
 },
 {
 "acerto": 0,
@@ -4327,7 +4298,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798697100
+"visto": 1798697400
 },
 {
 "acerto": 0,
@@ -4356,7 +4327,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798697100
+"visto": 1798697400
 },
 {
 "acerto": 0,
@@ -4385,7 +4356,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798697100
+"visto": 1798697400
 },
 {
 "acerto": 0,
@@ -4414,7 +4385,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798697100
+"visto": 1798697400
 },
 {
 "acerto": 0,
@@ -4443,7 +4414,7 @@
 "tf": "4h",
 "titulo": "CUNHA DE ALTA ROMPENDO PARA BAIXO · 4h",
 "tp": 0,
-"visto": 1798697100
+"visto": 1798697400
 },
 {
 "acerto": 0,
@@ -4472,7 +4443,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798697100
+"visto": 1798697400
 },
 {
 "acerto": 0,
@@ -4501,7 +4472,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798697100
+"visto": 1798697400
 }
 ],
 "avisado": true,
@@ -4511,6 +4482,39 @@
 "avisado5": true,
 "avisado6": true,
 "fechadas": [
+{
+"acerto": 0,
+"casas": 6,
+"combo": "Exaustão · venda depois do pavio (1h)",
+"conf": "Pavio grande no topo depois de subida forte · vela seguinte não passou o pavio e fechou vermelha, perto da mínima",
+"entrada": 0.02098,
+"fim": "Stop",
+"lado": "b",
+"n": 1,
+"nome": "ENJ",
+"nomes_takes": [
+"1R",
+"1,5R",
+"2R"
+],
+"r": -1.01,
+"saida": 0.02598995975573974,
+"stop": 0.02598995975573974,
+"stop0": 0.02598995975573974,
+"sym": "ENJUSDT",
+"t": 1798671680,
+"takes": [
+0.015970040244260256,
+0.013465060366390384,
+0.010960080488520513
+],
+"teste": "No teste (18 meses): correção de 38,2% em 67% das vezes (sorteio 60%) · ganho médio pequeno",
+"tf": "1h",
+"tf_fim": 1798697661,
+"titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
+"tp": 0,
+"visto": 1798697400
+},
 {
 "acerto": 0,
 "casas": 6,
