@@ -1,13 +1,12 @@
 {
 "alertas": {
-"cripto:COWUSDT": "c",
+"cripto:BANANAUSDT": "c",
 "cripto:TXUSDT": "maxv",
 "tradfi:ANDURILUSDT": "c",
 "tradfi:BBXUSDT": "c",
 "tradfi:CYPHUSDT": "c",
 "tradfi:DJTUSDT": "v",
 "tradfi:NECUSDT": "maxc",
-"tradfi:RBRKUSDT": "maxc",
 "tradfi:TLTUSDT": "maxv",
 "tradfi:XBIUSDT": "maxv",
 "tradfi:XLEUSDT": "maxc",
@@ -4121,7 +4120,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 0,
-"visto": 1798732800
+"visto": 1798733100
 },
 {
 "acerto": 0,
@@ -4150,7 +4149,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 0,
-"visto": 1798732800
+"visto": 1798733100
 },
 {
 "acerto": 0,
@@ -4179,7 +4178,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 1,
-"visto": 1798732800
+"visto": 1798733100
 },
 {
 "acerto": 0,
@@ -4208,7 +4207,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 1,
-"visto": 1798732800
+"visto": 1798733100
 },
 {
 "acerto": 0,
@@ -4237,7 +4236,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798732800
+"visto": 1798733100
 },
 {
 "acerto": 0,
@@ -4266,7 +4265,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798732800
+"visto": 1798733100
 },
 {
 "acerto": 0,
@@ -4295,7 +4294,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798732800
+"visto": 1798733100
 },
 {
 "acerto": 0,
@@ -4324,7 +4323,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798732800
+"visto": 1798733100
 },
 {
 "acerto": 0,
@@ -4353,7 +4352,7 @@
 "tf": "4h",
 "titulo": "CUNHA DE ALTA ROMPENDO PARA BAIXO · 4h",
 "tp": 0,
-"visto": 1798732800
+"visto": 1798733100
 },
 {
 "acerto": 0,
@@ -4382,7 +4381,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798732800
+"visto": 1798733100
 },
 {
 "acerto": 0,
@@ -4411,7 +4410,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798732800
+"visto": 1798733100
 },
 {
 "acerto": 0,
@@ -4440,36 +4439,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 2,
-"visto": 1798732800
-},
-{
-"acerto": 0,
-"casas": 6,
-"combo": "Exaustão · venda depois do pavio (1h)",
-"conf": "Pavio grande no topo depois de subida forte · vela seguinte não passou o pavio e fechou vermelha, perto da mínima",
-"entrada": 0.09525,
-"lado": "b",
-"n": 1,
-"nome": "GTC",
-"nomes_takes": [
-"1R",
-"1,5R",
-"2R"
-],
-"stop": 0.09525,
-"stop0": 0.09684836557834062,
-"sym": "GTCUSDT",
-"t": 1798704154,
-"takes": [
-0.09365163442165939,
-0.09285245163248908,
-0.09205326884331877
-],
-"teste": "No teste (18 meses): correção de 38,2% em 67% das vezes (sorteio 60%) · ganho médio pequeno",
-"tf": "1h",
-"titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
-"tp": 2,
-"visto": 1798732800
+"visto": 1798733100
 },
 {
 "acerto": 0,
@@ -4498,7 +4468,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798732800
+"visto": 1798733100
 },
 {
 "acerto": 0,
@@ -4526,8 +4496,8 @@
 "teste": "No teste (18 meses): correção de 38,2% em 67% das vezes (sorteio 60%) · ganho médio pequeno",
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
-"tp": 1,
-"visto": 1798732800
+"tp": 2,
+"visto": 1798733100
 },
 {
 "acerto": 0,
@@ -4556,7 +4526,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 2,
-"visto": 1798732800
+"visto": 1798733100
 },
 {
 "acerto": 0,
@@ -4585,7 +4555,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798732800
+"visto": 1798733100
 },
 {
 "acerto": 0,
@@ -4614,7 +4584,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798732800
+"visto": 1798733100
 },
 {
 "acerto": 0,
@@ -4643,7 +4613,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798732800
+"visto": 1798733100
 },
 {
 "acerto": 0,
@@ -4672,7 +4642,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798732800
+"visto": 1798733100
 },
 {
 "acerto": 0,
@@ -4688,7 +4658,7 @@
 "1,5R",
 "2R"
 ],
-"stop": 0.08916843417024246,
+"stop": 0.08707,
 "stop0": 0.08916843417024246,
 "sym": "KNCUSDT",
 "t": 1798711204,
@@ -4700,8 +4670,8 @@
 "teste": "No teste (18 meses): correção de 38,2% em 67% das vezes (sorteio 60%) · ganho médio pequeno",
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
-"tp": 0,
-"visto": 1798732800
+"tp": 1,
+"visto": 1798733100
 },
 {
 "acerto": 0,
@@ -4730,7 +4700,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798732800
+"visto": 1798733100
 },
 {
 "acerto": 0,
@@ -4759,7 +4729,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 1,
-"visto": 1798732800
+"visto": 1798733100
 },
 {
 "acerto": 0,
@@ -4788,7 +4758,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 1,
-"visto": 1798732800
+"visto": 1798733100
 },
 {
 "acerto": 0,
@@ -4816,8 +4786,8 @@
 "teste": "No teste (18 meses): correção de 38,2% em 67% das vezes (sorteio 60%) · ganho médio pequeno",
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
-"tp": 1,
-"visto": 1798732800
+"tp": 2,
+"visto": 1798733100
 },
 {
 "acerto": 0,
@@ -4846,7 +4816,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798732800
+"visto": 1798733100
 },
 {
 "acerto": 0,
@@ -4875,7 +4845,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 1,
-"visto": 1798732800
+"visto": 1798733100
 },
 {
 "acerto": 0,
@@ -4904,7 +4874,7 @@
 "tf": "4h",
 "titulo": "CUNHA DE ALTA ROMPENDO PARA BAIXO · 4h",
 "tp": 0,
-"visto": 1798732800
+"visto": 1798733100
 },
 {
 "acerto": 0,
@@ -4933,7 +4903,7 @@
 "tf": "4h",
 "titulo": "CUNHA DE ALTA ROMPENDO PARA BAIXO · 4h",
 "tp": 0,
-"visto": 1798732800
+"visto": 1798733100
 },
 {
 "acerto": 0,
@@ -4962,7 +4932,7 @@
 "tf": "4h",
 "titulo": "CUNHA DE ALTA ROMPENDO PARA BAIXO · 4h",
 "tp": 0,
-"visto": 1798732800
+"visto": 1798733100
 }
 ],
 "avisado": true,
@@ -4972,6 +4942,39 @@
 "avisado5": true,
 "avisado6": true,
 "fechadas": [
+{
+"acerto": 0,
+"casas": 6,
+"combo": "Exaustão · venda depois do pavio (1h)",
+"conf": "Pavio grande no topo depois de subida forte · vela seguinte não passou o pavio e fechou vermelha, perto da mínima",
+"entrada": 0.09525,
+"fim": "Take 3",
+"lado": "b",
+"n": 1,
+"nome": "GTC",
+"nomes_takes": [
+"1R",
+"1,5R",
+"2R"
+],
+"r": 1.43,
+"saida": 0.09205326884331877,
+"stop": 0.09525,
+"stop0": 0.09684836557834062,
+"sym": "GTCUSDT",
+"t": 1798704154,
+"takes": [
+0.09365163442165939,
+0.09285245163248908,
+0.09205326884331877
+],
+"teste": "No teste (18 meses): correção de 38,2% em 67% das vezes (sorteio 60%) · ganho médio pequeno",
+"tf": "1h",
+"tf_fim": 1798733116,
+"titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
+"tp": 3,
+"visto": 1798733100
+},
 {
 "acerto": 0,
 "casas": 7,
@@ -5999,6 +6002,18 @@
 }
 },
 "historico": [
+{
+"e": "c",
+"m": "Cripto",
+"n": "BANANA",
+"r": [
+82.1,
+56.8,
+48.9,
+50.7
+],
+"t": "2026-12-31T13:03-03:00"
+},
 {
 "e": "c",
 "m": "Cripto",
@@ -9700,18 +9715,6 @@
 ],
 "t": "2026-12-28T16:14-03:00",
 "x": "Base do semanal · RSI 4h 72,8 · -0,4% da média 12"
-},
-{
-"e": "v",
-"m": "Cripto",
-"n": "CVC",
-"r": [
-19.9,
-29.1,
-31.1,
-42.0
-],
-"t": "2026-12-28T16:14-03:00"
 }
 ],
 "iniciado": true,
