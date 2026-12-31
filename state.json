@@ -4125,7 +4125,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 0,
-"visto": 1798690200
+"visto": 1798690500
 },
 {
 "acerto": 0,
@@ -4154,7 +4154,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 0,
-"visto": 1798690200
+"visto": 1798690500
 },
 {
 "acerto": 0,
@@ -4183,7 +4183,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798690200
+"visto": 1798690500
 },
 {
 "acerto": 0,
@@ -4212,7 +4212,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798690200
+"visto": 1798690500
 },
 {
 "acerto": 0,
@@ -4241,7 +4241,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798690200
+"visto": 1798690500
 },
 {
 "acerto": 0,
@@ -4270,36 +4270,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 1,
-"visto": 1798690200
-},
-{
-"acerto": 0,
-"casas": 6,
-"combo": "Cunha de alta (subindo) · rompe para baixo",
-"conf": "BTC abaixo da média de 50 dias · moeda abaixo da média de 50 dias · MACD negativo",
-"entrada": 0.07278,
-"lado": "b",
-"n": 1,
-"nome": "AXIS",
-"nomes_takes": [
-"1R",
-"1.5R",
-"2R"
-],
-"stop": 0.07680861594537129,
-"stop0": 0.07680861594537129,
-"sym": "AXISUSDT",
-"t": 1798660948,
-"takes": [
-0.0687513840546287,
-0.06673707608194306,
-0.06472276810925741
-],
-"teste": "No teste (18 meses, BTC em baixa): Take 1 acertou 65% (58–73% por semestre)",
-"tf": "4h",
-"titulo": "CUNHA DE ALTA ROMPENDO PARA BAIXO · 4h",
-"tp": 0,
-"visto": 1798690200
+"visto": 1798690500
 },
 {
 "acerto": 0,
@@ -4328,7 +4299,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798690200
+"visto": 1798690500
 },
 {
 "acerto": 0,
@@ -4357,7 +4328,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798690200
+"visto": 1798690500
 },
 {
 "acerto": 0,
@@ -4386,7 +4357,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798690200
+"visto": 1798690500
 },
 {
 "acerto": 0,
@@ -4402,7 +4373,7 @@
 "1,5R",
 "2R"
 ],
-"stop": 0.03683439166919447,
+"stop": 0.036422,
 "stop0": 0.03683439166919447,
 "sym": "DODOXUSDT",
 "t": 1798686208,
@@ -4414,8 +4385,8 @@
 "teste": "No teste (18 meses): correção de 38,2% em 67% das vezes (sorteio 60%) · ganho médio pequeno",
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
-"tp": 0,
-"visto": 1798690200
+"tp": 1,
+"visto": 1798690500
 },
 {
 "acerto": 0,
@@ -4444,7 +4415,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798690200
+"visto": 1798690500
 },
 {
 "acerto": 0,
@@ -4473,7 +4444,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798690200
+"visto": 1798690500
 },
 {
 "acerto": 0,
@@ -4502,7 +4473,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798690200
+"visto": 1798690500
 },
 {
 "acerto": 0,
@@ -4531,7 +4502,7 @@
 "tf": "4h",
 "titulo": "CUNHA DE ALTA ROMPENDO PARA BAIXO · 4h",
 "tp": 0,
-"visto": 1798690200
+"visto": 1798690500
 }
 ],
 "avisado": true,
@@ -4541,6 +4512,39 @@
 "avisado5": true,
 "avisado6": true,
 "fechadas": [
+{
+"acerto": 0,
+"casas": 6,
+"combo": "Cunha de alta (subindo) · rompe para baixo",
+"conf": "BTC abaixo da média de 50 dias · moeda abaixo da média de 50 dias · MACD negativo",
+"entrada": 0.07278,
+"fim": "Stop",
+"lado": "b",
+"n": 1,
+"nome": "AXIS",
+"nomes_takes": [
+"1R",
+"1.5R",
+"2R"
+],
+"r": -1.02,
+"saida": 0.07680861594537129,
+"stop": 0.07680861594537129,
+"stop0": 0.07680861594537129,
+"sym": "AXISUSDT",
+"t": 1798660948,
+"takes": [
+0.0687513840546287,
+0.06673707608194306,
+0.06472276810925741
+],
+"teste": "No teste (18 meses, BTC em baixa): Take 1 acertou 65% (58–73% por semestre)",
+"tf": "4h",
+"tf_fim": 1798690579,
+"titulo": "CUNHA DE ALTA ROMPENDO PARA BAIXO · 4h",
+"tp": 0,
+"visto": 1798690500
+},
 {
 "acerto": 0,
 "casas": 5,
