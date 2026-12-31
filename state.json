@@ -1,8 +1,9 @@
 {
 "alertas": {
 "cripto:MAGMAUSDT": "maxc",
-"cripto:TXUSDT": "v",
+"cripto:TXUSDT": "maxv",
 "tradfi:ANDURILUSDT": "c",
+"tradfi:BBXUSDT": "c",
 "tradfi:CSCOUSDT": "c",
 "tradfi:CYPHUSDT": "maxc",
 "tradfi:DJTUSDT": "maxv",
@@ -4122,7 +4123,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 0,
-"visto": 1798683300
+"visto": 1798683600
 },
 {
 "acerto": 0,
@@ -4151,7 +4152,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 0,
-"visto": 1798683300
+"visto": 1798683600
 },
 {
 "acerto": 0,
@@ -4180,7 +4181,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798683300
+"visto": 1798683600
 },
 {
 "acerto": 0,
@@ -4209,7 +4210,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798683300
+"visto": 1798683600
 },
 {
 "acerto": 0,
@@ -4238,7 +4239,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798683300
+"visto": 1798683600
 },
 {
 "acerto": 0,
@@ -4267,7 +4268,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 1,
-"visto": 1798683300
+"visto": 1798683600
 },
 {
 "acerto": 0,
@@ -4296,7 +4297,7 @@
 "tf": "4h",
 "titulo": "CUNHA DE ALTA ROMPENDO PARA BAIXO · 4h",
 "tp": 0,
-"visto": 1798683300
+"visto": 1798683600
 },
 {
 "acerto": 0,
@@ -4325,7 +4326,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798683300
+"visto": 1798683600
 },
 {
 "acerto": 0,
@@ -4354,7 +4355,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798683300
+"visto": 1798683600
 },
 {
 "acerto": 0,
@@ -4383,7 +4384,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798683300
+"visto": 1798683600
 }
 ],
 "avisado": true,
@@ -5057,6 +5058,30 @@
 }
 },
 "historico": [
+{
+"e": "c",
+"m": "TradFi",
+"n": "BBX",
+"r": [
+80.1,
+77.5,
+73.8,
+60.1
+],
+"t": "2026-12-30T23:20-03:00"
+},
+{
+"e": "maxv",
+"m": "Cripto",
+"n": "TX",
+"r": [
+18.2,
+19.9,
+20.9,
+26.9
+],
+"t": "2026-12-30T23:20-03:00"
+},
 {
 "e": "c",
 "m": "TradFi",
@@ -8773,32 +8798,6 @@
 ],
 "t": "2026-12-28T10:21-03:00",
 "x": "Base do 4h · RSI 15m 70,7 · -1,9% da média 12"
-},
-{
-"e": "bb",
-"m": "Cripto",
-"n": "KSM",
-"r": [
-39.8,
-44.8,
-54.9,
-71.6
-],
-"t": "2026-12-28T10:21-03:00",
-"x": "Base do 4h · RSI 15m 71,6 · -0,4% da média 12"
-},
-{
-"e": "bb",
-"m": "Cripto",
-"n": "DATAIP",
-"r": [
-39.9,
-40.4,
-47.2,
-72.2
-],
-"t": "2026-12-28T10:21-03:00",
-"x": "Base do 4h · RSI 15m 72,2 · -2,3% da média 12"
 }
 ],
 "iniciado": true,
