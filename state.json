@@ -2,6 +2,7 @@
 "alertas": {
 "cripto:MAGMAUSDT": "maxc",
 "cripto:TXUSDT": "maxv",
+"tradfi:ANDURILUSDT": "c",
 "tradfi:BBXUSDT": "maxc",
 "tradfi:CYPHUSDT": "maxc",
 "tradfi:FTNTUSDT": "maxc",
@@ -5685,6 +5686,18 @@
 },
 "historico": [
 {
+"e": "c",
+"m": "TradFi",
+"n": "ANDURIL",
+"r": [
+80.4,
+56.0,
+47.3,
+33.1
+],
+"t": "2026-12-31T07:01-03:00"
+},
+{
 "e": "maxv",
 "m": "TradFi",
 "n": "TLT",
@@ -9396,19 +9409,6 @@
 ],
 "t": "2026-12-28T14:24-03:00",
 "x": "1h +42,2% em 13h, volume 12,0x · 5m RSI 28,7 (1ª sobrevenda) · base 0,01364"
-},
-{
-"e": "bb",
-"m": "Cripto",
-"n": "BANK",
-"r": [
-68.4,
-75.6,
-69.4,
-47.1
-],
-"t": "2026-12-28T14:20-03:00",
-"x": "Base do semanal · RSI 4h 75,6 · -0,2% da média 12"
 }
 ],
 "iniciado": true,
