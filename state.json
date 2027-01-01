@@ -4118,7 +4118,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 1,
-"visto": 1798762500
+"visto": 1798762800
 },
 {
 "acerto": 0,
@@ -4147,7 +4147,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 0,
-"visto": 1798762500
+"visto": 1798762800
 },
 {
 "acerto": 0,
@@ -4176,7 +4176,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 1,
-"visto": 1798762500
+"visto": 1798762800
 },
 {
 "acerto": 0,
@@ -4205,7 +4205,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 2,
-"visto": 1798762500
+"visto": 1798762800
 },
 {
 "acerto": 0,
@@ -4234,7 +4234,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798762500
+"visto": 1798762800
 },
 {
 "acerto": 0,
@@ -4263,7 +4263,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798762500
+"visto": 1798762800
 },
 {
 "acerto": 0,
@@ -4292,7 +4292,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798762500
+"visto": 1798762800
 },
 {
 "acerto": 0,
@@ -4321,7 +4321,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798762500
+"visto": 1798762800
 },
 {
 "acerto": 0,
@@ -4350,36 +4350,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798762500
-},
-{
-"acerto": 0,
-"casas": 8,
-"combo": "Exaustão · venda depois do pavio (1h)",
-"conf": "Pavio grande no topo depois de subida forte · vela seguinte não passou o pavio e fechou vermelha, perto da mínima",
-"entrada": 0.0002782,
-"lado": "b",
-"n": 1,
-"nome": "HOT",
-"nomes_takes": [
-"1R",
-"1,5R",
-"2R"
-],
-"stop": 0.0002782,
-"stop0": 0.0002849878858626341,
-"sym": "HOTUSDT",
-"t": 1798700547,
-"takes": [
-0.00027141211413736586,
-0.00026801817120604876,
-0.0002646242282747317
-],
-"teste": "No teste (18 meses): correção de 38,2% em 67% das vezes (sorteio 60%) · ganho médio pequeno",
-"tf": "1h",
-"titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
-"tp": 1,
-"visto": 1798762500
+"visto": 1798762800
 },
 {
 "acerto": 0,
@@ -4408,7 +4379,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 1,
-"visto": 1798762500
+"visto": 1798762800
 },
 {
 "acerto": 0,
@@ -4437,7 +4408,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 2,
-"visto": 1798762500
+"visto": 1798762800
 },
 {
 "acerto": 0,
@@ -4466,7 +4437,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 2,
-"visto": 1798762500
+"visto": 1798762800
 },
 {
 "acerto": 0,
@@ -4495,7 +4466,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 1,
-"visto": 1798762500
+"visto": 1798762800
 },
 {
 "acerto": 0,
@@ -4524,7 +4495,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798762500
+"visto": 1798762800
 },
 {
 "acerto": 0,
@@ -4553,7 +4524,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798762500
+"visto": 1798762800
 },
 {
 "acerto": 0,
@@ -4582,7 +4553,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798762500
+"visto": 1798762800
 },
 {
 "acerto": 0,
@@ -4611,7 +4582,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 1,
-"visto": 1798762500
+"visto": 1798762800
 },
 {
 "acerto": 0,
@@ -4640,7 +4611,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 1,
-"visto": 1798762500
+"visto": 1798762800
 },
 {
 "acerto": 0,
@@ -4669,7 +4640,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 1,
-"visto": 1798762500
+"visto": 1798762800
 },
 {
 "acerto": 0,
@@ -4698,7 +4669,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 2,
-"visto": 1798762500
+"visto": 1798762800
 },
 {
 "acerto": 0,
@@ -4727,7 +4698,7 @@
 "tf": "4h",
 "titulo": "CUNHA DE ALTA ROMPENDO PARA BAIXO · 4h",
 "tp": 0,
-"visto": 1798762500
+"visto": 1798762800
 },
 {
 "acerto": 0,
@@ -4756,7 +4727,7 @@
 "tf": "4h",
 "titulo": "CUNHA DE ALTA ROMPENDO PARA BAIXO · 4h",
 "tp": 0,
-"visto": 1798762500
+"visto": 1798762800
 },
 {
 "acerto": 0,
@@ -4785,7 +4756,7 @@
 "tf": "4h",
 "titulo": "CUNHA DE ALTA ROMPENDO PARA BAIXO · 4h",
 "tp": 0,
-"visto": 1798762500
+"visto": 1798762800
 },
 {
 "acerto": 0,
@@ -4814,7 +4785,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798762500
+"visto": 1798762800
 },
 {
 "acerto": 0,
@@ -4843,7 +4814,7 @@
 "tf": "4h",
 "titulo": "EXAUSTÃO NO FUNDO (QUEDA DE 15%+) · 4h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798762500
+"visto": 1798762800
 },
 {
 "acerto": 0,
@@ -4872,7 +4843,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 0,
-"visto": 1798762500
+"visto": 1798762800
 },
 {
 "acerto": 0,
@@ -4901,7 +4872,7 @@
 "tf": "4h",
 "titulo": "EXAUSTÃO NO FUNDO (QUEDA DE 15%+) · 4h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798762500
+"visto": 1798762800
 }
 ],
 "avisado": true,
@@ -4911,6 +4882,39 @@
 "avisado5": true,
 "avisado6": true,
 "fechadas": [
+{
+"acerto": 0,
+"casas": 8,
+"combo": "Exaustão · venda depois do pavio (1h)",
+"conf": "Pavio grande no topo depois de subida forte · vela seguinte não passou o pavio e fechou vermelha, perto da mínima",
+"entrada": 0.0002782,
+"fim": "Stop na entrada depois do Take 1",
+"lado": "b",
+"n": 1,
+"nome": "HOT",
+"nomes_takes": [
+"1R",
+"1,5R",
+"2R"
+],
+"r": 0.28,
+"saida": 0.0002782,
+"stop": 0.0002782,
+"stop0": 0.0002849878858626341,
+"sym": "HOTUSDT",
+"t": 1798700547,
+"takes": [
+0.00027141211413736586,
+0.00026801817120604876,
+0.0002646242282747317
+],
+"teste": "No teste (18 meses): correção de 38,2% em 67% das vezes (sorteio 60%) · ganho médio pequeno",
+"tf": "1h",
+"tf_fim": 1798762942,
+"titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
+"tp": 1,
+"visto": 1798762800
+},
 {
 "acerto": 0,
 "casas": 5,
