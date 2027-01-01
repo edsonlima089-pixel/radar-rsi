@@ -4116,7 +4116,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 1,
-"visto": 1798773300
+"visto": 1798773600
 },
 {
 "acerto": 0,
@@ -4145,7 +4145,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 0,
-"visto": 1798773300
+"visto": 1798773600
 },
 {
 "acerto": 0,
@@ -4174,7 +4174,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 1,
-"visto": 1798773300
+"visto": 1798773600
 },
 {
 "acerto": 0,
@@ -4203,7 +4203,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 2,
-"visto": 1798773300
+"visto": 1798773600
 },
 {
 "acerto": 0,
@@ -4232,7 +4232,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798773300
+"visto": 1798773600
 },
 {
 "acerto": 0,
@@ -4261,7 +4261,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798773300
+"visto": 1798773600
 },
 {
 "acerto": 0,
@@ -4290,7 +4290,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798773300
+"visto": 1798773600
 },
 {
 "acerto": 0,
@@ -4319,7 +4319,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 1,
-"visto": 1798773300
+"visto": 1798773600
 },
 {
 "acerto": 0,
@@ -4348,7 +4348,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798773300
+"visto": 1798773600
 },
 {
 "acerto": 0,
@@ -4377,7 +4377,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 1,
-"visto": 1798773300
+"visto": 1798773600
 },
 {
 "acerto": 0,
@@ -4406,7 +4406,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 2,
-"visto": 1798773300
+"visto": 1798773600
 },
 {
 "acerto": 0,
@@ -4435,7 +4435,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 2,
-"visto": 1798773300
+"visto": 1798773600
 },
 {
 "acerto": 0,
@@ -4464,7 +4464,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 1,
-"visto": 1798773300
+"visto": 1798773600
 },
 {
 "acerto": 0,
@@ -4493,7 +4493,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798773300
+"visto": 1798773600
 },
 {
 "acerto": 0,
@@ -4522,7 +4522,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798773300
+"visto": 1798773600
 },
 {
 "acerto": 0,
@@ -4551,7 +4551,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 1,
-"visto": 1798773300
+"visto": 1798773600
 },
 {
 "acerto": 0,
@@ -4580,7 +4580,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 1,
-"visto": 1798773300
+"visto": 1798773600
 },
 {
 "acerto": 0,
@@ -4609,36 +4609,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 1,
-"visto": 1798773300
-},
-{
-"acerto": 0,
-"casas": 6,
-"combo": "Cunha de alta (subindo) · rompe para baixo",
-"conf": "BTC abaixo da média de 50 dias · moeda abaixo da média de 50 dias · MACD negativo",
-"entrada": 0.01672,
-"lado": "b",
-"n": 1,
-"nome": "MAVIA",
-"nomes_takes": [
-"1R",
-"1.5R",
-"2R"
-],
-"stop": 0.017346607444804613,
-"stop0": 0.017346607444804613,
-"sym": "MAVIAUSDT",
-"t": 1798732844,
-"takes": [
-0.016093392555195384,
-0.015780088832793075,
-0.01546678511039077
-],
-"teste": "No teste (18 meses, BTC em baixa): Take 1 acertou 65% (58–73% por semestre)",
-"tf": "4h",
-"titulo": "CUNHA DE ALTA ROMPENDO PARA BAIXO · 4h",
-"tp": 0,
-"visto": 1798773300
+"visto": 1798773600
 },
 {
 "acerto": 0,
@@ -4667,7 +4638,7 @@
 "tf": "4h",
 "titulo": "CUNHA DE ALTA ROMPENDO PARA BAIXO · 4h",
 "tp": 0,
-"visto": 1798773300
+"visto": 1798773600
 },
 {
 "acerto": 0,
@@ -4696,7 +4667,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798773300
+"visto": 1798773600
 },
 {
 "acerto": 0,
@@ -4725,7 +4696,7 @@
 "tf": "4h",
 "titulo": "EXAUSTÃO NO FUNDO (QUEDA DE 15%+) · 4h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798773300
+"visto": 1798773600
 },
 {
 "acerto": 0,
@@ -4754,7 +4725,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 0,
-"visto": 1798773300
+"visto": 1798773600
 },
 {
 "acerto": 0,
@@ -4783,7 +4754,7 @@
 "tf": "4h",
 "titulo": "EXAUSTÃO NO FUNDO (QUEDA DE 15%+) · 4h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798773300
+"visto": 1798773600
 }
 ],
 "avisado": true,
@@ -4793,6 +4764,39 @@
 "avisado5": true,
 "avisado6": true,
 "fechadas": [
+{
+"acerto": 0,
+"casas": 6,
+"combo": "Cunha de alta (subindo) · rompe para baixo",
+"conf": "BTC abaixo da média de 50 dias · moeda abaixo da média de 50 dias · MACD negativo",
+"entrada": 0.01672,
+"fim": "Stop",
+"lado": "b",
+"n": 1,
+"nome": "MAVIA",
+"nomes_takes": [
+"1R",
+"1.5R",
+"2R"
+],
+"r": -1.03,
+"saida": 0.017346607444804613,
+"stop": 0.017346607444804613,
+"stop0": 0.017346607444804613,
+"sym": "MAVIAUSDT",
+"t": 1798732844,
+"takes": [
+0.016093392555195384,
+0.015780088832793075,
+0.01546678511039077
+],
+"teste": "No teste (18 meses, BTC em baixa): Take 1 acertou 65% (58–73% por semestre)",
+"tf": "4h",
+"tf_fim": 1798773686,
+"titulo": "CUNHA DE ALTA ROMPENDO PARA BAIXO · 4h",
+"tp": 0,
+"visto": 1798773600
+},
 {
 "acerto": 0,
 "casas": 5,
