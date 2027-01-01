@@ -1,8 +1,8 @@
 {
 "alertas": {
 "cripto:BANANAUSDT": "c",
-"cripto:MAGMAUSDT": "c",
 "cripto:TXUSDT": "v",
+"tradfi:ANDURILUSDT": "c",
 "tradfi:NECUSDT": "maxc",
 "tradfi:RBRKUSDT": "c",
 "tradfi:TLTUSDT": "maxv",
@@ -4118,7 +4118,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 1,
-"visto": 1798761300
+"visto": 1798761600
 },
 {
 "acerto": 0,
@@ -4147,7 +4147,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 0,
-"visto": 1798761300
+"visto": 1798761600
 },
 {
 "acerto": 0,
@@ -4176,7 +4176,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 1,
-"visto": 1798761300
+"visto": 1798761600
 },
 {
 "acerto": 0,
@@ -4205,7 +4205,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 2,
-"visto": 1798761300
+"visto": 1798761600
 },
 {
 "acerto": 0,
@@ -4234,7 +4234,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798761300
+"visto": 1798761600
 },
 {
 "acerto": 0,
@@ -4263,7 +4263,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798761300
+"visto": 1798761600
 },
 {
 "acerto": 0,
@@ -4292,7 +4292,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798761300
+"visto": 1798761600
 },
 {
 "acerto": 0,
@@ -4321,7 +4321,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798761300
+"visto": 1798761600
 },
 {
 "acerto": 0,
@@ -4350,7 +4350,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798761300
+"visto": 1798761600
 },
 {
 "acerto": 0,
@@ -4379,7 +4379,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 1,
-"visto": 1798761300
+"visto": 1798761600
 },
 {
 "acerto": 0,
@@ -4408,7 +4408,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798761300
+"visto": 1798761600
 },
 {
 "acerto": 0,
@@ -4437,7 +4437,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 2,
-"visto": 1798761300
+"visto": 1798761600
 },
 {
 "acerto": 0,
@@ -4466,7 +4466,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 2,
-"visto": 1798761300
+"visto": 1798761600
 },
 {
 "acerto": 0,
@@ -4495,7 +4495,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 1,
-"visto": 1798761300
+"visto": 1798761600
 },
 {
 "acerto": 0,
@@ -4524,7 +4524,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798761300
+"visto": 1798761600
 },
 {
 "acerto": 0,
@@ -4553,7 +4553,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798761300
+"visto": 1798761600
 },
 {
 "acerto": 0,
@@ -4582,7 +4582,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798761300
+"visto": 1798761600
 },
 {
 "acerto": 0,
@@ -4611,7 +4611,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 1,
-"visto": 1798761300
+"visto": 1798761600
 },
 {
 "acerto": 0,
@@ -4640,7 +4640,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 1,
-"visto": 1798761300
+"visto": 1798761600
 },
 {
 "acerto": 0,
@@ -4669,7 +4669,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 1,
-"visto": 1798761300
+"visto": 1798761600
 },
 {
 "acerto": 0,
@@ -4698,7 +4698,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 2,
-"visto": 1798761300
+"visto": 1798761600
 },
 {
 "acerto": 0,
@@ -4727,7 +4727,7 @@
 "tf": "4h",
 "titulo": "CUNHA DE ALTA ROMPENDO PARA BAIXO · 4h",
 "tp": 0,
-"visto": 1798761300
+"visto": 1798761600
 },
 {
 "acerto": 0,
@@ -4756,7 +4756,7 @@
 "tf": "4h",
 "titulo": "CUNHA DE ALTA ROMPENDO PARA BAIXO · 4h",
 "tp": 0,
-"visto": 1798761300
+"visto": 1798761600
 },
 {
 "acerto": 0,
@@ -4785,7 +4785,7 @@
 "tf": "4h",
 "titulo": "CUNHA DE ALTA ROMPENDO PARA BAIXO · 4h",
 "tp": 0,
-"visto": 1798761300
+"visto": 1798761600
 },
 {
 "acerto": 0,
@@ -4814,7 +4814,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798761300
+"visto": 1798761600
 },
 {
 "acerto": 0,
@@ -4843,7 +4843,65 @@
 "tf": "4h",
 "titulo": "EXAUSTÃO NO FUNDO (QUEDA DE 15%+) · 4h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798761300
+"visto": 1798761600
+},
+{
+"acerto": 0,
+"casas": 6,
+"combo": "Fibonacci 61,8% · vela fecha a favor",
+"conf": "BTC abaixo da média de 50 dias · abaixo da EMA 200 do 4h · MACD negativo",
+"entrada": 0.03655,
+"lado": "b",
+"n": 1,
+"nome": "FLUX",
+"nomes_takes": [
+"1R",
+"2R",
+"3R"
+],
+"stop": 0.03862644595893926,
+"stop0": 0.03862644595893926,
+"sym": "FLUXUSDT",
+"t": 1798761709,
+"takes": [
+0.03447355404106074,
+0.032397108082121484,
+0.030320662123182227
+],
+"teste": "No teste (18 meses, BTC em baixa): Take 1 58% · Take 2 35% · Take 3 20%",
+"tf": "4h",
+"titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
+"tp": 0,
+"visto": 1798761600
+},
+{
+"acerto": 0,
+"casas": 6,
+"combo": "Exaustão · compra depois do pavio (4h)",
+"conf": "Queda de 15%+ com pavio grande embaixo · vela seguinte não perdeu o pavio e fechou acima do corpo",
+"entrada": 0.04211,
+"lado": "a",
+"n": 1,
+"nome": "AVNT",
+"nomes_takes": [
+"1.5R",
+"2R",
+"3R"
+],
+"stop": 0.03893731926470064,
+"stop0": 0.03893731926470064,
+"sym": "AVNTUSDT",
+"t": 1798761709,
+"takes": [
+0.04686902110294904,
+0.04845536147059872,
+0.05162804220589808
+],
+"teste": "No teste (18 meses): 1,5R 43% · 2R 30% · 3R 16% (sorteio 26% / 21% / 10%)",
+"tf": "4h",
+"titulo": "EXAUSTÃO NO FUNDO (QUEDA DE 15%+) · 4h · EXPERIMENTAL",
+"tp": 0,
+"visto": 1798761600
 }
 ],
 "avisado": true,
@@ -6043,8 +6101,8 @@
 }
 ],
 "ult": {
-"1h": 1798754400,
-"4h": 1798732800
+"1h": 1798758000,
+"4h": 1798747200
 }
 },
 "entradas": {
@@ -6078,6 +6136,18 @@
 }
 },
 "historico": [
+{
+"e": "c",
+"m": "TradFi",
+"n": "ANDURIL",
+"r": [
+81.3,
+55.2,
+50.7,
+54.6
+],
+"t": "2026-12-31T20:59-03:00"
+},
 {
 "e": "c",
 "m": "Cripto",
@@ -9758,19 +9828,6 @@
 ],
 "t": "2026-12-28T20:59-03:00",
 "x": "Base do diário · RSI 1h 70,5 · -0,3% da média 12"
-},
-{
-"e": "eb",
-"m": "Cripto",
-"n": "OKB",
-"r": [
-58.1,
-73.6,
-75.5,
-73.8
-],
-"t": "2026-12-28T20:55-03:00",
-"x": "Base do semanal · RSI 4h 73,6 + RSI 5m 73,7"
 }
 ],
 "iniciado": true,
