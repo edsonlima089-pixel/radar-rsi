@@ -1,6 +1,7 @@
 {
 "alertas": {
 "cripto:BANANAUSDT": "c",
+"cripto:TXUSDT": "v",
 "tradfi:ANDURILUSDT": "c",
 "tradfi:NECUSDT": "maxc",
 "tradfi:RBRKUSDT": "c",
@@ -6153,6 +6154,18 @@
 66.8,
 71.0
 ],
+"t": "2026-12-31T22:11-03:00"
+},
+{
+"e": "v",
+"m": "Cripto",
+"n": "TX",
+"r": [
+19.9,
+42.6,
+66.8,
+71.0
+],
 "t": "2026-12-31T21:56-03:00"
 },
 {
@@ -9820,19 +9833,6 @@
 ],
 "t": "2026-12-28T21:07-03:00",
 "x": "Base do semanal · RSI 4h 73,5 · -7,6% da média 12"
-},
-{
-"e": "ba",
-"m": "Cripto",
-"n": "BAND",
-"r": [
-48.0,
-38.1,
-26.6,
-33.1
-],
-"t": "2026-12-28T21:03-03:00",
-"x": "Base do diário · RSI 1h 26,6 · +0,6% da média 12"
 }
 ],
 "iniciado": true,
