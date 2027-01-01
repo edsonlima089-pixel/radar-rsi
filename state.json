@@ -1,7 +1,6 @@
 {
 "alertas": {
 "cripto:BANANAUSDT": "c",
-"cripto:MAGMAUSDT": "c",
 "tradfi:NECUSDT": "maxc",
 "tradfi:RBRKUSDT": "c",
 "tradfi:TLTUSDT": "maxv",
@@ -4117,7 +4116,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 1,
-"visto": 1798783500
+"visto": 1798783800
 },
 {
 "acerto": 0,
@@ -4146,7 +4145,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 0,
-"visto": 1798783500
+"visto": 1798783800
 },
 {
 "acerto": 0,
@@ -4175,7 +4174,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 1,
-"visto": 1798783500
+"visto": 1798783800
 },
 {
 "acerto": 0,
@@ -4204,7 +4203,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 2,
-"visto": 1798783500
+"visto": 1798783800
 },
 {
 "acerto": 0,
@@ -4233,7 +4232,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798783500
+"visto": 1798783800
 },
 {
 "acerto": 0,
@@ -4262,7 +4261,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798783500
+"visto": 1798783800
 },
 {
 "acerto": 0,
@@ -4291,7 +4290,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798783500
+"visto": 1798783800
 },
 {
 "acerto": 0,
@@ -4320,7 +4319,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 1,
-"visto": 1798783500
+"visto": 1798783800
 },
 {
 "acerto": 0,
@@ -4349,7 +4348,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798783500
+"visto": 1798783800
 },
 {
 "acerto": 0,
@@ -4378,7 +4377,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 1,
-"visto": 1798783500
+"visto": 1798783800
 },
 {
 "acerto": 0,
@@ -4407,7 +4406,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 2,
-"visto": 1798783500
+"visto": 1798783800
 },
 {
 "acerto": 0,
@@ -4436,7 +4435,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 2,
-"visto": 1798783500
+"visto": 1798783800
 },
 {
 "acerto": 0,
@@ -4465,7 +4464,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 1,
-"visto": 1798783500
+"visto": 1798783800
 },
 {
 "acerto": 0,
@@ -4494,7 +4493,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798783500
+"visto": 1798783800
 },
 {
 "acerto": 0,
@@ -4523,7 +4522,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798783500
+"visto": 1798783800
 },
 {
 "acerto": 0,
@@ -4552,7 +4551,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 1,
-"visto": 1798783500
+"visto": 1798783800
 },
 {
 "acerto": 0,
@@ -4581,7 +4580,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 1,
-"visto": 1798783500
+"visto": 1798783800
 },
 {
 "acerto": 0,
@@ -4610,36 +4609,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 1,
-"visto": 1798783500
-},
-{
-"acerto": 0,
-"casas": 7,
-"combo": "Cunha de alta (subindo) · rompe para baixo",
-"conf": "BTC abaixo da média de 50 dias · moeda abaixo da média de 50 dias · MACD negativo",
-"entrada": 0.008472,
-"lado": "b",
-"n": 1,
-"nome": "MON",
-"nomes_takes": [
-"1R",
-"1.5R",
-"2R"
-],
-"stop": 0.00916502069892537,
-"stop0": 0.00916502069892537,
-"sym": "MONUSDT",
-"t": 1798732844,
-"takes": [
-0.007778979301074631,
-0.007432468951611946,
-0.007085958602149261
-],
-"teste": "No teste (18 meses, BTC em baixa): Take 1 acertou 65% (58–73% por semestre)",
-"tf": "4h",
-"titulo": "CUNHA DE ALTA ROMPENDO PARA BAIXO · 4h",
-"tp": 0,
-"visto": 1798783500
+"visto": 1798783800
 },
 {
 "acerto": 0,
@@ -4668,7 +4638,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798783500
+"visto": 1798783800
 },
 {
 "acerto": 0,
@@ -4697,7 +4667,7 @@
 "tf": "4h",
 "titulo": "EXAUSTÃO NO FUNDO (QUEDA DE 15%+) · 4h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798783500
+"visto": 1798783800
 },
 {
 "acerto": 0,
@@ -4726,7 +4696,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 0,
-"visto": 1798783500
+"visto": 1798783800
 },
 {
 "acerto": 0,
@@ -4755,7 +4725,7 @@
 "tf": "4h",
 "titulo": "EXAUSTÃO NO FUNDO (QUEDA DE 15%+) · 4h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798783500
+"visto": 1798783800
 },
 {
 "acerto": 0,
@@ -4784,7 +4754,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798783500
+"visto": 1798783800
 }
 ],
 "avisado": true,
@@ -4794,6 +4764,39 @@
 "avisado5": true,
 "avisado6": true,
 "fechadas": [
+{
+"acerto": 0,
+"casas": 7,
+"combo": "Cunha de alta (subindo) · rompe para baixo",
+"conf": "BTC abaixo da média de 50 dias · moeda abaixo da média de 50 dias · MACD negativo",
+"entrada": 0.008472,
+"fim": "Stop",
+"lado": "b",
+"n": 1,
+"nome": "MON",
+"nomes_takes": [
+"1R",
+"1.5R",
+"2R"
+],
+"r": -1.01,
+"saida": 0.00916502069892537,
+"stop": 0.00916502069892537,
+"stop0": 0.00916502069892537,
+"sym": "MONUSDT",
+"t": 1798732844,
+"takes": [
+0.007778979301074631,
+0.007432468951611946,
+0.007085958602149261
+],
+"teste": "No teste (18 meses, BTC em baixa): Take 1 acertou 65% (58–73% por semestre)",
+"tf": "4h",
+"tf_fim": 1798783983,
+"titulo": "CUNHA DE ALTA ROMPENDO PARA BAIXO · 4h",
+"tp": 0,
+"visto": 1798783800
+},
 {
 "acerto": 0,
 "casas": 6,
