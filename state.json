@@ -1,6 +1,7 @@
 {
 "alertas": {
 "cripto:BANANAUSDT": "c",
+"cripto:COWUSDT": "c",
 "cripto:MAGMAUSDT": "c",
 "tradfi:NECUSDT": "maxc",
 "tradfi:RBRKUSDT": "c",
@@ -6705,6 +6706,18 @@
 "m": "Cripto",
 "n": "COW",
 "r": [
+80.1,
+73.4,
+58.8,
+58.0
+],
+"t": "2027-01-01T10:47-03:00"
+},
+{
+"e": "c",
+"m": "Cripto",
+"n": "COW",
+"r": [
 80.2,
 73.6,
 59.2,
@@ -10366,19 +10379,6 @@
 ],
 "t": "2026-12-28T23:21-03:00",
 "x": "Base do semanal · RSI 4h 73,5 + RSI 5m 86,0"
-},
-{
-"e": "eb",
-"m": "Cripto",
-"n": "AKE",
-"r": [
-33.3,
-57.7,
-72.9,
-82.9
-],
-"t": "2026-12-28T23:21-03:00",
-"x": "Base do diário · RSI 1h 72,9 + RSI 5m 83,1"
 }
 ],
 "iniciado": true,
