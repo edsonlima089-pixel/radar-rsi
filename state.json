@@ -1,6 +1,7 @@
 {
 "alertas": {
 "cripto:BANANAUSDT": "c",
+"cripto:MAGMAUSDT": "c",
 "tradfi:NECUSDT": "maxc",
 "tradfi:RBRKUSDT": "c",
 "tradfi:TLTUSDT": "maxv",
@@ -6638,6 +6639,18 @@
 "m": "Cripto",
 "n": "MAGMA",
 "r": [
+80.4,
+51.6,
+48.2,
+53.1
+],
+"t": "2027-01-01T09:16-03:00"
+},
+{
+"e": "c",
+"m": "Cripto",
+"n": "MAGMA",
+"r": [
 80.1,
 51.2,
 47.4,
@@ -10301,19 +10314,6 @@
 ],
 "t": "2026-12-28T23:21-03:00",
 "x": "Base do diário · RSI 1h 72,9 · -3,1% da média 12"
-},
-{
-"e": "bb",
-"m": "Cripto",
-"n": "ZRX",
-"r": [
-52.8,
-73.5,
-89.4,
-87.1
-],
-"t": "2026-12-28T23:21-03:00",
-"x": "Base do semanal · RSI 4h 73,5 · -14,7% da média 12"
 }
 ],
 "iniciado": true,
