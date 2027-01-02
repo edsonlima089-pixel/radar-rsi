@@ -4117,7 +4117,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 2,
-"visto": 1798849500
+"visto": 1798849800
 },
 {
 "acerto": 0,
@@ -4146,7 +4146,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 1,
-"visto": 1798849500
+"visto": 1798849800
 },
 {
 "acerto": 0,
@@ -4175,7 +4175,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 1,
-"visto": 1798849500
+"visto": 1798849800
 },
 {
 "acerto": 0,
@@ -4204,7 +4204,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 1,
-"visto": 1798849500
+"visto": 1798849800
 },
 {
 "acerto": 0,
@@ -4233,7 +4233,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 1,
-"visto": 1798849500
+"visto": 1798849800
 },
 {
 "acerto": 0,
@@ -4262,7 +4262,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 1,
-"visto": 1798849500
+"visto": 1798849800
 },
 {
 "acerto": 0,
@@ -4291,36 +4291,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798849500
-},
-{
-"acerto": 0,
-"casas": 6,
-"combo": "Exaustão · venda depois do pavio (1h)",
-"conf": "Pavio grande no topo depois de subida forte · vela seguinte não passou o pavio e fechou vermelha, perto da mínima",
-"entrada": 0.08707,
-"lado": "b",
-"n": 1,
-"nome": "KNC",
-"nomes_takes": [
-"1R",
-"1,5R",
-"2R"
-],
-"stop": 0.08707,
-"stop0": 0.08916843417024246,
-"sym": "KNCUSDT",
-"t": 1798711204,
-"takes": [
-0.08497156582975753,
-0.08392234874463629,
-0.08287313165951506
-],
-"teste": "No teste (18 meses): correção de 38,2% em 67% das vezes (sorteio 60%) · ganho médio pequeno",
-"tf": "1h",
-"titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
-"tp": 2,
-"visto": 1798849500
+"visto": 1798849800
 },
 {
 "acerto": 0,
@@ -4349,7 +4320,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798849500
+"visto": 1798849800
 },
 {
 "acerto": 0,
@@ -4378,7 +4349,7 @@
 "tf": "4h",
 "titulo": "EXAUSTÃO NO FUNDO (QUEDA DE 15%+) · 4h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798849500
+"visto": 1798849800
 },
 {
 "acerto": 0,
@@ -4407,7 +4378,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 0,
-"visto": 1798849500
+"visto": 1798849800
 },
 {
 "acerto": 0,
@@ -4436,7 +4407,7 @@
 "tf": "4h",
 "titulo": "EXAUSTÃO NO FUNDO (QUEDA DE 15%+) · 4h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798849500
+"visto": 1798849800
 },
 {
 "acerto": 0,
@@ -4464,8 +4435,8 @@
 "teste": "No teste (18 meses): correção de 38,2% em 67% das vezes (sorteio 60%) · ganho médio pequeno",
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
-"tp": 1,
-"visto": 1798849500
+"tp": 2,
+"visto": 1798849800
 },
 {
 "acerto": 0,
@@ -4494,7 +4465,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 2,
-"visto": 1798849500
+"visto": 1798849800
 },
 {
 "acerto": 0,
@@ -4523,7 +4494,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 1,
-"visto": 1798849500
+"visto": 1798849800
 },
 {
 "acerto": 0,
@@ -4553,7 +4524,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 1,
-"visto": 1798849500
+"visto": 1798849800
 },
 {
 "acerto": 0,
@@ -4570,7 +4541,7 @@
 "1,5R",
 "2R"
 ],
-"stop": 0.0044286526374978695,
+"stop": 0.004188,
 "stop0": 0.0044286526374978695,
 "sym": "BIGTIMEUSDT",
 "t": 1798790438,
@@ -4582,8 +4553,8 @@
 "teste": "No teste (18 meses): correção de 38,2% em 67% das vezes (sorteio 60%) · ganho médio pequeno",
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
-"tp": 0,
-"visto": 1798849500
+"tp": 1,
+"visto": 1798849800
 },
 {
 "acerto": 0,
@@ -4613,7 +4584,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 1,
-"visto": 1798849500
+"visto": 1798849800
 },
 {
 "acerto": 0,
@@ -4642,7 +4613,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 2,
-"visto": 1798849500
+"visto": 1798849800
 },
 {
 "acerto": 0,
@@ -4671,7 +4642,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798849500
+"visto": 1798849800
 },
 {
 "acerto": 0,
@@ -4700,7 +4671,7 @@
 "tf": "4h",
 "titulo": "BANDEIRA DE BAIXA · REPIQUE NO 38,2% · 4h",
 "tp": 1,
-"visto": 1798849500
+"visto": 1798849800
 },
 {
 "acerto": 0,
@@ -4729,7 +4700,7 @@
 "tf": "4h",
 "titulo": "BANDEIRA DE BAIXA · REPIQUE NO 38,2% · 4h",
 "tp": 1,
-"visto": 1798849500
+"visto": 1798849800
 },
 {
 "acerto": 0,
@@ -4758,7 +4729,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798849500
+"visto": 1798849800
 },
 {
 "acerto": 0,
@@ -4787,7 +4758,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798849500
+"visto": 1798849800
 },
 {
 "acerto": 0,
@@ -4816,36 +4787,7 @@
 "tf": "4h",
 "titulo": "BANDEIRA DE BAIXA · REPIQUE NO 38,2% · 4h",
 "tp": 2,
-"visto": 1798849500
-},
-{
-"acerto": 0,
-"casas": 6,
-"combo": "Bandeira de baixa · toque no 38,2% e fecha a favor",
-"conf": "BTC abaixo da média de 50 dias · moeda abaixo da média de 50 dias · MACD negativo",
-"entrada": 0.06721,
-"lado": "b",
-"n": 1,
-"nome": "0G",
-"nomes_takes": [
-"1R",
-"2R",
-"3R"
-],
-"stop": 0.06721,
-"stop0": 0.06931504639604097,
-"sym": "0GUSDT",
-"t": 1798819243,
-"takes": [
-0.06510495360395904,
-0.06299990720791808,
-0.060894860811877116
-],
-"teste": "No teste (18 meses, BTC em baixa): Take 1 57% (56–57% por período) · Take 3 29%",
-"tf": "4h",
-"titulo": "BANDEIRA DE BAIXA · REPIQUE NO 38,2% · 4h",
-"tp": 2,
-"visto": 1798849500
+"visto": 1798849800
 },
 {
 "acerto": 0,
@@ -4874,7 +4816,7 @@
 "tf": "4h",
 "titulo": "BANDEIRA DE BAIXA · REPIQUE NO 38,2% · 4h",
 "tp": 1,
-"visto": 1798849500
+"visto": 1798849800
 },
 {
 "acerto": 0,
@@ -4903,7 +4845,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 1,
-"visto": 1798849500
+"visto": 1798849800
 },
 {
 "acerto": 0,
@@ -4919,7 +4861,7 @@
 "2R",
 "3R"
 ],
-"stop": 0.044090873588453115,
+"stop": 0.04177,
 "stop0": 0.044090873588453115,
 "sym": "CYSUSDT",
 "t": 1798819243,
@@ -4931,8 +4873,8 @@
 "teste": "No teste (18 meses, BTC em baixa): Take 1 58% · Take 2 35% · Take 3 20%",
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
-"tp": 0,
-"visto": 1798849500
+"tp": 1,
+"visto": 1798849800
 },
 {
 "acerto": 0,
@@ -4962,7 +4904,7 @@
 "tf": "4h",
 "titulo": "BANDEIRA DE BAIXA · REPIQUE NO 38,2% · 4h",
 "tp": 0,
-"visto": 1798849500
+"visto": 1798849800
 },
 {
 "acerto": 0,
@@ -4991,7 +4933,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798849500
+"visto": 1798849800
 },
 {
 "acerto": 0,
@@ -5020,7 +4962,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 1,
-"visto": 1798849500
+"visto": 1798849800
 },
 {
 "acerto": 0,
@@ -5050,7 +4992,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 2,
-"visto": 1798849500
+"visto": 1798849800
 },
 {
 "acerto": 0,
@@ -5080,7 +5022,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 1,
-"visto": 1798849500
+"visto": 1798849800
 },
 {
 "acerto": 0,
@@ -5110,7 +5052,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 1,
-"visto": 1798849500
+"visto": 1798849800
 },
 {
 "acerto": 0,
@@ -5139,7 +5081,7 @@
 "tf": "4h",
 "titulo": "BANDEIRA DE BAIXA · REPIQUE NO 38,2% · 4h",
 "tp": 2,
-"visto": 1798849500
+"visto": 1798849800
 },
 {
 "acerto": 0,
@@ -5168,7 +5110,7 @@
 "tf": "4h",
 "titulo": "BANDEIRA DE BAIXA · REPIQUE NO 38,2% · 4h",
 "tp": 0,
-"visto": 1798849500
+"visto": 1798849800
 },
 {
 "acerto": 0,
@@ -5197,7 +5139,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 1,
-"visto": 1798849500
+"visto": 1798849800
 },
 {
 "acerto": 0,
@@ -5226,7 +5168,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798849500
+"visto": 1798849800
 },
 {
 "acerto": 0,
@@ -5255,7 +5197,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798849500
+"visto": 1798849800
 },
 {
 "acerto": 0,
@@ -5271,7 +5213,7 @@
 "1.5R",
 "2R"
 ],
-"stop": 0.010513578320815158,
+"stop": 0.01028,
 "stop0": 0.010513578320815158,
 "sym": "AIXBTUSDT",
 "t": 1798848044,
@@ -5283,8 +5225,8 @@
 "teste": "No teste (18 meses, BTC em baixa): Take 1 acertou 65% (58–73% por semestre)",
 "tf": "4h",
 "titulo": "CUNHA DE ALTA ROMPENDO PARA BAIXO · 4h",
-"tp": 0,
-"visto": 1798849500
+"tp": 1,
+"visto": 1798849800
 },
 {
 "acerto": 0,
@@ -5313,7 +5255,7 @@
 "tf": "4h",
 "titulo": "CUNHA DE ALTA ROMPENDO PARA BAIXO · 4h",
 "tp": 0,
-"visto": 1798849500
+"visto": 1798849800
 },
 {
 "acerto": 0,
@@ -5342,7 +5284,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798849500
+"visto": 1798849800
 },
 {
 "acerto": 0,
@@ -5371,7 +5313,7 @@
 "tf": "4h",
 "titulo": "CUNHA DE ALTA ROMPENDO PARA BAIXO · 4h",
 "tp": 0,
-"visto": 1798849500
+"visto": 1798849800
 },
 {
 "acerto": 0,
@@ -5400,7 +5342,7 @@
 "tf": "4h",
 "titulo": "CUNHA DE ALTA ROMPENDO PARA BAIXO · 4h",
 "tp": 0,
-"visto": 1798849500
+"visto": 1798849800
 },
 {
 "acerto": 0,
@@ -5429,7 +5371,7 @@
 "tf": "4h",
 "titulo": "EXAUSTÃO NO FUNDO (QUEDA DE 15%+) · 4h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798849500
+"visto": 1798849800
 },
 {
 "acerto": 0,
@@ -5458,7 +5400,7 @@
 "tf": "4h",
 "titulo": "CUNHA DE ALTA ROMPENDO PARA BAIXO · 4h",
 "tp": 0,
-"visto": 1798849500
+"visto": 1798849800
 },
 {
 "acerto": 0,
@@ -5487,7 +5429,7 @@
 "tf": "4h",
 "titulo": "CUNHA DE ALTA ROMPENDO PARA BAIXO · 4h",
 "tp": 0,
-"visto": 1798849500
+"visto": 1798849800
 },
 {
 "acerto": 0,
@@ -5517,7 +5459,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 0,
-"visto": 1798849500
+"visto": 1798849800
 }
 ],
 "avisado": true,
@@ -5527,6 +5469,72 @@
 "avisado5": true,
 "avisado6": true,
 "fechadas": [
+{
+"acerto": 0,
+"casas": 6,
+"combo": "Bandeira de baixa · toque no 38,2% e fecha a favor",
+"conf": "BTC abaixo da média de 50 dias · moeda abaixo da média de 50 dias · MACD negativo",
+"entrada": 0.06721,
+"fim": "Take 3",
+"lado": "b",
+"n": 1,
+"nome": "0G",
+"nomes_takes": [
+"1R",
+"2R",
+"3R"
+],
+"r": 1.96,
+"saida": 0.060894860811877116,
+"stop": 0.06721,
+"stop0": 0.06931504639604097,
+"sym": "0GUSDT",
+"t": 1798819243,
+"takes": [
+0.06510495360395904,
+0.06299990720791808,
+0.060894860811877116
+],
+"teste": "No teste (18 meses, BTC em baixa): Take 1 57% (56–57% por período) · Take 3 29%",
+"tf": "4h",
+"tf_fim": 1798849970,
+"titulo": "BANDEIRA DE BAIXA · REPIQUE NO 38,2% · 4h",
+"tp": 3,
+"visto": 1798849800
+},
+{
+"acerto": 0,
+"casas": 6,
+"combo": "Exaustão · venda depois do pavio (1h)",
+"conf": "Pavio grande no topo depois de subida forte · vela seguinte não passou o pavio e fechou vermelha, perto da mínima",
+"entrada": 0.08707,
+"fim": "Take 3",
+"lado": "b",
+"n": 1,
+"nome": "KNC",
+"nomes_takes": [
+"1R",
+"1,5R",
+"2R"
+],
+"r": 1.45,
+"saida": 0.08287313165951506,
+"stop": 0.08707,
+"stop0": 0.08916843417024246,
+"sym": "KNCUSDT",
+"t": 1798711204,
+"takes": [
+0.08497156582975753,
+0.08392234874463629,
+0.08287313165951506
+],
+"teste": "No teste (18 meses): correção de 38,2% em 67% das vezes (sorteio 60%) · ganho médio pequeno",
+"tf": "1h",
+"tf_fim": 1798849970,
+"titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
+"tp": 3,
+"visto": 1798849800
+},
 {
 "acerto": 0,
 "casas": 5,
