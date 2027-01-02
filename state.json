@@ -2,6 +2,7 @@
 "alertas": {
 "cripto:BANANAUSDT": "c",
 "cripto:STARUSDT": "c",
+"tradfi:ANDURILUSDT": "c",
 "tradfi:NECUSDT": "maxc",
 "tradfi:RBRKUSDT": "c",
 "tradfi:TLTUSDT": "maxv",
@@ -8235,6 +8236,18 @@
 {
 "e": "c",
 "m": "TradFi",
+"n": "ANDURIL",
+"r": [
+81.7,
+53.7,
+49.1,
+59.0
+],
+"t": "2027-01-02T13:47-03:00"
+},
+{
+"e": "c",
+"m": "TradFi",
 "n": "XLI",
 "r": [
 82.2,
@@ -11849,19 +11862,6 @@
 ],
 "t": "2026-12-29T06:30-03:00",
 "x": "1h +40,3% em 11h, volume 8,4x · 5m RSI 25,6 (1ª sobrevenda) · base 0,003914"
-},
-{
-"e": "eb",
-"m": "Cripto",
-"n": "STBL",
-"r": [
-40.0,
-56.9,
-73.0,
-75.0
-],
-"t": "2026-12-29T06:22-03:00",
-"x": "Base do diário · RSI 1h 73,0 + RSI 5m 71,8"
 }
 ],
 "iniciado": true,
