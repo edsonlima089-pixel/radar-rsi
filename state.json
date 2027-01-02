@@ -5,9 +5,9 @@
 "tradfi:NECUSDT": "maxc",
 "tradfi:RBRKUSDT": "c",
 "tradfi:TLTUSDT": "maxv",
+"tradfi:TMFUSDT": "maxv",
 "tradfi:XBIUSDT": "maxv",
-"tradfi:XLEUSDT": "maxc",
-"tradfi:XLIUSDT": "c"
+"tradfi:XLEUSDT": "maxc"
 },
 "bases": {
 "cripto:BBUSDT|1d": "b",
@@ -8072,6 +8072,18 @@
 },
 "historico": [
 {
+"e": "maxv",
+"m": "TradFi",
+"n": "TMF",
+"r": [
+20.0,
+18.0,
+19.6,
+25.5
+],
+"t": "2027-01-02T03:47-03:00"
+},
+{
 "e": "c",
 "m": "TradFi",
 "n": "XLI",
@@ -11731,19 +11743,6 @@
 ],
 "t": "2026-12-29T00:13-03:00",
 "x": "Base do diário · RSI 1h 76,1 · -0,2% da média 12"
-},
-{
-"e": "bb",
-"m": "Cripto",
-"n": "XVS",
-"r": [
-52.8,
-51.8,
-70.1,
-78.1
-],
-"t": "2026-12-29T00:13-03:00",
-"x": "Base do diário · RSI 1h 70,1 · -0,1% da média 12"
 }
 ],
 "iniciado": true,
