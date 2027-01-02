@@ -8,8 +8,7 @@
 "tradfi:TLTUSDT": "maxv",
 "tradfi:TMFUSDT": "v",
 "tradfi:XBIUSDT": "maxv",
-"tradfi:XLEUSDT": "maxc",
-"tradfi:XLIUSDT": "c"
+"tradfi:XLEUSDT": "maxc"
 },
 "bases": {
 "cripto:BBUSDT|1d": "b",
