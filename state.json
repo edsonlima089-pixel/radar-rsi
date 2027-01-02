@@ -6,8 +6,7 @@
 "tradfi:RBRKUSDT": "c",
 "tradfi:TLTUSDT": "maxv",
 "tradfi:XBIUSDT": "maxv",
-"tradfi:XLEUSDT": "maxc",
-"tradfi:XLIUSDT": "c"
+"tradfi:XLEUSDT": "maxc"
 },
 "bases": {
 "cripto:BBUSDT|1d": "b",
