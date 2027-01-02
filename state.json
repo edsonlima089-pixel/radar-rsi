@@ -5,7 +5,8 @@
 "tradfi:RBRKUSDT": "c",
 "tradfi:TLTUSDT": "maxv",
 "tradfi:XBIUSDT": "maxv",
-"tradfi:XLEUSDT": "maxc"
+"tradfi:XLEUSDT": "maxc",
+"tradfi:XLIUSDT": "c"
 },
 "bases": {
 "cripto:BBUSDT|1d": "b",
@@ -4115,7 +4116,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 2,
-"visto": 1798869000
+"visto": 1798869300
 },
 {
 "acerto": 0,
@@ -4144,7 +4145,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 1,
-"visto": 1798869000
+"visto": 1798869300
 },
 {
 "acerto": 0,
@@ -4173,7 +4174,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 1,
-"visto": 1798869000
+"visto": 1798869300
 },
 {
 "acerto": 0,
@@ -4202,7 +4203,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 1,
-"visto": 1798869000
+"visto": 1798869300
 },
 {
 "acerto": 0,
@@ -4231,7 +4232,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 1,
-"visto": 1798869000
+"visto": 1798869300
 },
 {
 "acerto": 0,
@@ -4260,7 +4261,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798869000
+"visto": 1798869300
 },
 {
 "acerto": 0,
@@ -4289,7 +4290,7 @@
 "tf": "4h",
 "titulo": "EXAUSTÃO NO FUNDO (QUEDA DE 15%+) · 4h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798869000
+"visto": 1798869300
 },
 {
 "acerto": 0,
@@ -4318,7 +4319,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 0,
-"visto": 1798869000
+"visto": 1798869300
 },
 {
 "acerto": 0,
@@ -4347,7 +4348,7 @@
 "tf": "4h",
 "titulo": "EXAUSTÃO NO FUNDO (QUEDA DE 15%+) · 4h · EXPERIMENTAL",
 "tp": 2,
-"visto": 1798869000
+"visto": 1798869300
 },
 {
 "acerto": 0,
@@ -4376,7 +4377,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 2,
-"visto": 1798869000
+"visto": 1798869300
 },
 {
 "acerto": 0,
@@ -4405,7 +4406,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 1,
-"visto": 1798869000
+"visto": 1798869300
 },
 {
 "acerto": 0,
@@ -4435,7 +4436,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 1,
-"visto": 1798869000
+"visto": 1798869300
 },
 {
 "acerto": 0,
@@ -4465,7 +4466,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 1,
-"visto": 1798869000
+"visto": 1798869300
 },
 {
 "acerto": 0,
@@ -4495,7 +4496,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 1,
-"visto": 1798869000
+"visto": 1798869300
 },
 {
 "acerto": 0,
@@ -4524,7 +4525,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798869000
+"visto": 1798869300
 },
 {
 "acerto": 0,
@@ -4553,7 +4554,7 @@
 "tf": "4h",
 "titulo": "BANDEIRA DE BAIXA · REPIQUE NO 38,2% · 4h",
 "tp": 1,
-"visto": 1798869000
+"visto": 1798869300
 },
 {
 "acerto": 0,
@@ -4582,7 +4583,7 @@
 "tf": "4h",
 "titulo": "BANDEIRA DE BAIXA · REPIQUE NO 38,2% · 4h",
 "tp": 2,
-"visto": 1798869000
+"visto": 1798869300
 },
 {
 "acerto": 0,
@@ -4611,7 +4612,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798869000
+"visto": 1798869300
 },
 {
 "acerto": 0,
@@ -4640,7 +4641,7 @@
 "tf": "4h",
 "titulo": "BANDEIRA DE BAIXA · REPIQUE NO 38,2% · 4h",
 "tp": 2,
-"visto": 1798869000
+"visto": 1798869300
 },
 {
 "acerto": 0,
@@ -4669,7 +4670,7 @@
 "tf": "4h",
 "titulo": "BANDEIRA DE BAIXA · REPIQUE NO 38,2% · 4h",
 "tp": 1,
-"visto": 1798869000
+"visto": 1798869300
 },
 {
 "acerto": 0,
@@ -4698,7 +4699,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 2,
-"visto": 1798869000
+"visto": 1798869300
 },
 {
 "acerto": 0,
@@ -4727,7 +4728,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 1,
-"visto": 1798869000
+"visto": 1798869300
 },
 {
 "acerto": 0,
@@ -4756,7 +4757,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798869000
+"visto": 1798869300
 },
 {
 "acerto": 0,
@@ -4785,7 +4786,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 2,
-"visto": 1798869000
+"visto": 1798869300
 },
 {
 "acerto": 0,
@@ -4815,7 +4816,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 1,
-"visto": 1798869000
+"visto": 1798869300
 },
 {
 "acerto": 0,
@@ -4845,7 +4846,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 2,
-"visto": 1798869000
+"visto": 1798869300
 },
 {
 "acerto": 0,
@@ -4874,7 +4875,7 @@
 "tf": "4h",
 "titulo": "BANDEIRA DE BAIXA · REPIQUE NO 38,2% · 4h",
 "tp": 2,
-"visto": 1798869000
+"visto": 1798869300
 },
 {
 "acerto": 0,
@@ -4903,7 +4904,7 @@
 "tf": "4h",
 "titulo": "BANDEIRA DE BAIXA · REPIQUE NO 38,2% · 4h",
 "tp": 0,
-"visto": 1798869000
+"visto": 1798869300
 },
 {
 "acerto": 0,
@@ -4932,7 +4933,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 1,
-"visto": 1798869000
+"visto": 1798869300
 },
 {
 "acerto": 0,
@@ -4961,7 +4962,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798869000
+"visto": 1798869300
 },
 {
 "acerto": 0,
@@ -4990,7 +4991,7 @@
 "tf": "4h",
 "titulo": "CUNHA DE ALTA ROMPENDO PARA BAIXO · 4h",
 "tp": 2,
-"visto": 1798869000
+"visto": 1798869300
 },
 {
 "acerto": 0,
@@ -5019,7 +5020,7 @@
 "tf": "4h",
 "titulo": "CUNHA DE ALTA ROMPENDO PARA BAIXO · 4h",
 "tp": 1,
-"visto": 1798869000
+"visto": 1798869300
 },
 {
 "acerto": 0,
@@ -5048,7 +5049,7 @@
 "tf": "4h",
 "titulo": "CUNHA DE ALTA ROMPENDO PARA BAIXO · 4h",
 "tp": 1,
-"visto": 1798869000
+"visto": 1798869300
 },
 {
 "acerto": 0,
@@ -5077,7 +5078,7 @@
 "tf": "4h",
 "titulo": "CUNHA DE ALTA ROMPENDO PARA BAIXO · 4h",
 "tp": 0,
-"visto": 1798869000
+"visto": 1798869300
 },
 {
 "acerto": 0,
@@ -5106,7 +5107,7 @@
 "tf": "4h",
 "titulo": "EXAUSTÃO NO FUNDO (QUEDA DE 15%+) · 4h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798869000
+"visto": 1798869300
 },
 {
 "acerto": 0,
@@ -5135,7 +5136,7 @@
 "tf": "4h",
 "titulo": "CUNHA DE ALTA ROMPENDO PARA BAIXO · 4h",
 "tp": 0,
-"visto": 1798869000
+"visto": 1798869300
 },
 {
 "acerto": 0,
@@ -5164,7 +5165,7 @@
 "tf": "4h",
 "titulo": "CUNHA DE ALTA ROMPENDO PARA BAIXO · 4h",
 "tp": 0,
-"visto": 1798869000
+"visto": 1798869300
 },
 {
 "acerto": 0,
@@ -5194,7 +5195,7 @@
 "tf": "4h",
 "titulo": "VENDA NO REPIQUE DE 61,8% (FIBONACCI) · 4h",
 "tp": 0,
-"visto": 1798869000
+"visto": 1798869300
 },
 {
 "acerto": 0,
@@ -5223,7 +5224,7 @@
 "tf": "4h",
 "titulo": "CUNHA DE ALTA ROMPENDO PARA BAIXO · 4h",
 "tp": 1,
-"visto": 1798869000
+"visto": 1798869300
 },
 {
 "acerto": 0,
@@ -5252,7 +5253,7 @@
 "tf": "4h",
 "titulo": "CUNHA DE ALTA ROMPENDO PARA BAIXO · 4h",
 "tp": 0,
-"visto": 1798869000
+"visto": 1798869300
 },
 {
 "acerto": 0,
@@ -5281,7 +5282,7 @@
 "tf": "4h",
 "titulo": "CUNHA DE ALTA ROMPENDO PARA BAIXO · 4h",
 "tp": 0,
-"visto": 1798869000
+"visto": 1798869300
 },
 {
 "acerto": 0,
@@ -5310,7 +5311,7 @@
 "tf": "1h",
 "titulo": "EXAUSTÃO NO TOPO · 1h · EXPERIMENTAL",
 "tp": 0,
-"visto": 1798869000
+"visto": 1798869300
 }
 ],
 "avisado": true,
@@ -8065,6 +8066,18 @@
 }
 },
 "historico": [
+{
+"e": "c",
+"m": "TradFi",
+"n": "XLI",
+"r": [
+81.5,
+53.4,
+39.5,
+38.1
+],
+"t": "2027-01-02T02:55-03:00"
+},
 {
 "e": "c",
 "m": "Cripto",
@@ -11727,18 +11740,6 @@
 43.3
 ],
 "t": "2026-12-29T00:09-03:00"
-},
-{
-"e": "c",
-"m": "Cripto",
-"n": "MAGMA",
-"r": [
-80.1,
-74.9,
-57.7,
-38.0
-],
-"t": "2026-12-29T00:01-03:00"
 }
 ],
 "iniciado": true,
