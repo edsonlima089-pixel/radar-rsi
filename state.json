@@ -1,13 +1,13 @@
 {
 "alertas": {
 "cripto:BANANAUSDT": "c",
+"cripto:STARUSDT": "c",
 "tradfi:NECUSDT": "maxc",
 "tradfi:RBRKUSDT": "c",
 "tradfi:TLTUSDT": "maxv",
 "tradfi:TMFUSDT": "maxv",
 "tradfi:XBIUSDT": "maxv",
-"tradfi:XLEUSDT": "maxc",
-"tradfi:XLIUSDT": "c"
+"tradfi:XLEUSDT": "maxc"
 },
 "bases": {
 "cripto:BBUSDT|1d": "b",
@@ -8233,6 +8233,18 @@
 "historico": [
 {
 "e": "c",
+"m": "Cripto",
+"n": "STAR",
+"r": [
+80.7,
+68.8,
+59.7,
+48.3
+],
+"t": "2027-01-02T13:11-03:00"
+},
+{
+"e": "c",
 "m": "TradFi",
 "n": "XLI",
 "r": [
@@ -11852,19 +11864,6 @@
 ],
 "t": "2026-12-29T06:18-03:00",
 "x": "Base do diário · RSI 1h 71,3 · -0,2% da média 12"
-},
-{
-"e": "eb",
-"m": "Cripto",
-"n": "B",
-"r": [
-45.5,
-54.9,
-72.1,
-77.9
-],
-"t": "2026-12-29T06:10-03:00",
-"x": "Base do diário · RSI 1h 72,1 + RSI 5m 78,5"
 }
 ],
 "iniciado": true,
