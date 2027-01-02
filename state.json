@@ -7,7 +7,8 @@
 "tradfi:TLTUSDT": "maxv",
 "tradfi:TMFUSDT": "maxv",
 "tradfi:XBIUSDT": "maxv",
-"tradfi:XLEUSDT": "maxc"
+"tradfi:XLEUSDT": "maxc",
+"tradfi:XLIUSDT": "c"
 },
 "bases": {
 "cripto:BBUSDT|1d": "b",
@@ -8076,6 +8077,18 @@
 },
 "historico": [
 {
+"e": "c",
+"m": "TradFi",
+"n": "XLI",
+"r": [
+80.4,
+53.0,
+39.8,
+39.9
+],
+"t": "2027-01-02T04:27-03:00"
+},
+{
 "e": "maxv",
 "m": "TradFi",
 "n": "TMF",
@@ -11731,19 +11744,6 @@
 45.9
 ],
 "t": "2026-12-29T01:10-03:00"
-},
-{
-"e": "ba",
-"m": "Cripto",
-"n": "SKYAI",
-"r": [
-46.9,
-29.4,
-30.3,
-37.9
-],
-"t": "2026-12-29T01:01-03:00",
-"x": "Base do semanal · RSI 4h 29,4 · +5,7% da média 12"
 }
 ],
 "iniciado": true,
